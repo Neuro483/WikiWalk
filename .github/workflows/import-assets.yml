@@ -39,7 +39,22 @@ jobs:
         run: |
           mkdir -p asset-library
           unzip -q /tmp/wiki-assets/assets.zip -d asset-library
-          if find asset-library -type f -size +100M | grep .; then exit 1; fi
+          while IFS= read -r -d '' file; do
+            split -b 50M -d -a 3 "$file" "$file.wiki-part-"
+            rm -- "$file"
+          done < <(find asset-library -type f -size +95M -print0)
+          cat > asset-library/restore-large-files.sh <<'EOF'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          cd "$(dirname "$0")"
+          while IFS= read -r -d '' first; do
+            target="${first%.wiki-part-000}"
+            cat -- "$target".wiki-part-* > "$target.tmp"
+            mv -- "$target.tmp" "$target"
+          done < <(find . -type f -name '*.wiki-part-000' -print0)
+          EOF
+          chmod +x asset-library/restore-large-files.sh
+          printf '%s\n' 'Run bash asset-library/restore-large-files.sh after cloning to restore large original models. Keep the split parts tracked; do not commit restored files.' > asset-library/RESTORE.md
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add asset-library
