@@ -420,3 +420,6 @@ RISD Nature Lab · Giant Isopod (Bathynomus giganteus), 3D-скан · CC BY 4.0
 Poly Haven · Rock Boulder Dry, Rock Boulder Cracked, Potsdamer Platz (панорама) · CC0 · https://polyhaven.com
 Aad van der Drift · Berlin Mauer, 1 и 28 декабря 1989 · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:0569_1989_BERLIN_Mauer_(1_december)_(14122017318).jpg · https://commons.wikimedia.org/wiki/File:0589_1989_Berlin_Mauer_(28_dec)_(14121995340).jpg
 Люди на площади вырезаны из снимка U.S. Department of Defense 14.11.1989 (NARA 6460115), public domain.
+
+22.12 · Фотолаборатория
+Сорок снимков сельских почтовых ящиков, CC BY 2.0 и CC0: авторы и ссылки перечислены в art/claude/darkroom/SOURCES.md.

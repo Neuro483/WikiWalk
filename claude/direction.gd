@@ -29,6 +29,8 @@ var gallery_checker:ShaderMaterial
 var gallery_letter:Node3D
 var bare_frames=[]
 var fading_lamp: OmniLight3D
+var post_lamp: OmniLight3D
+var darkroom:Node3D
 func prepare(world,st):
  w=world
  studio=st
@@ -90,7 +92,7 @@ func gallery():
  labels.append([signboard,signboard.position])
  witness=w.text3(Vector3(4,2.77,-2.),"Лиллиан Маунтвайзел\n1942 — 1973",.004,"ffedc5")
  witness.layers=0
- w.light(Vector3(4,3.,-.3),"ffba65",2.5,5)
+ post_lamp=w.light(Vector3(4,3.,-.3),"ffba65",2.5,5)
  w.env.fog_density=.016
  # Once the encyclopaedia drops the captions and portraits the corridor still
  # has material traces. Its surviving slabs lead to the last postal exhibit.
@@ -111,6 +113,9 @@ func gallery():
  post_return=preload("res://press/post_return1116.gd").new()
  add_child(post_return)
  post_return.mount(w)
+ darkroom=preload("res://press/claude/darkroom.gd").new()
+ add_child(darkroom)
+ darkroom.setup(w,studio)
 func _gallery_loan_and_letter():
  gallery_loan=Node3D.new()
  add_child(gallery_loan)
@@ -206,6 +211,14 @@ func unwrite(cam,t):
  post.visible=true
  fountain_office.sample(t)
  mount_observation.sample(t,true)
+ darkroom.sample(t)
+ mount_observation.late_strip.hide()
+ var red_hour:=smoothstep(286.6,287.4,t)*(1.-smoothstep(294.72,294.90,t))
+ post_lamp.light_energy=lerpf(2.5,.12,red_hour)
+ fading_lamp.light_energy*=1.-.93*red_hour
+ post_return.visible=post_return.visible and t<296.3
+ if not w.has_meta("day_sun"):w.set_meta("day_sun",w.sun.light_energy)
+ w.sun.light_energy=float(w.get_meta("day_sun"))*(1.-.90*red_hour)
  var target=Vector3(4,1.55,-1.49)
  # The fountain and editorial bay share the same courtyard. Let the
  # already-audible water turn our head before the warm desk draws us in.
