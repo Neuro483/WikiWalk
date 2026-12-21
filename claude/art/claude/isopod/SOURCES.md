@@ -1,0 +1,4 @@
+# Каменная вошь
+- `isopod.glb`, `isopod_relief.png`, `isopod_mask.png`: скан гигантского изопода *Bathynomus giganteus*, [Giant Isopod.stl](https://commons.wikimedia.org/wiki/File:Giant_Isopod.stl), RISD Nature Lab, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Из 500 012 треугольников оставлено 12 000; рельеф панциря запечён с исходного скана; у лап и усиков записаны веса для походки. Форма животного не менялась.
+- `rock_boulder_dry.jpg`, `rock_boulder_cracked.jpg`: [Poly Haven](https://polyhaven.com/a/rock_boulder_dry), [Poly Haven](https://polyhaven.com/a/rock_boulder_cracked), CC0. Уменьшены до 512 px.
+- `berlin_wall_1989.jpg`: Aad van der Drift, [0569 1989 BERLIN Mauer (1 december)](https://commons.wikimedia.org/wiki/File:0569_1989_BERLIN_Mauer_(1_december)_(14122017318).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Два фрагмента стены без людей.

@@ -3,6 +3,8 @@ extends Node3D
 const Surface=preload("res://art/surface914/surfaces.gd")
 const TILE=Vector3(6.11,.029,-10.98)
 var actor:Node3D
+var scan_body:MeshInstance3D
+var meal:Node3D
 var head:Node3D
 var lamp:OmniLight3D
 var legs:Array[Node3D]=[]
@@ -106,6 +108,14 @@ func prepare(w:Node3D,opening_louse:Node3D,opening_head:Node3D,opening_stone:Nod
    var leg=actor.get_child(j*7+k) as Node3D
    legs.append(leg)
    leg_pose.append(leg.rotation)
+ scan_body=load("res://press/claude/stone_louse.gd").dress(actor,"path",opening_head.get_index())
+ # The loose board read as wood. The animal now eats the paving it stands on.
+ for n in get_children():
+  if n is MeshInstance3D:n.hide()
+ meal=load("res://press/claude/bite.gd").new()
+ add_child(meal)
+ meal.setup(.34,Color("93a7a4"),Color("7f8f98"),30,4.)
+ meal.position=Vector3(6.66,.047 if connected else .056,-10.86)
 
 func pool(p:Vector3,color:String,energy:float,radius:float)->OmniLight3D:
  var l:=OmniLight3D.new()
@@ -131,7 +141,7 @@ func sample(film:Node,t:float,connected:bool=false,place_camera:bool=true):
   actor.position.x+=1.17*(1.-ingress)
   actor.position.z+=.34*(1.-ingress)-2.46*smoothstep(967.71,971.62,t)
   actor.position.x+=1.02*smoothstep(968.33,971.62,t)
-  actor.position.y-=.034
+  actor.position.y-=.068
  actor.position.z+=.15*(1.-smoothstep(958.68,960.12,t))
  actor.rotation=Vector3(0,PI/2-.44*pause+.14*sin(run*PI),.053*pause)
  head.rotation.x=.21*pause-.072*sin(t*12.)*(1.-pause)
@@ -139,6 +149,10 @@ func sample(film:Node,t:float,connected:bool=false,place_camera:bool=true):
   var phase:=t*16. if not connected else (actor.position.x*36. + actor.position.z*18.)
   var f=sin(phase+i*.72)*(1.-pause)
   legs[i].rotation=leg_pose[i]+Vector3(.14*f,.025*f,.11*f)
+ if scan_body!=null:
+  var walked:float=(actor.position.x+.55*actor.position.z)/actor.scale.x
+  scan_body.pose(t,walked,.16*pause+.12*pause*sin(t*11.)*smoothstep(961.,961.6,t)-.03*sin(t*3.),.10*sin(t*1.3),maxf(.3,pause))
+ if meal!=null:meal.sample(t,smoothstep(960.1,964.7,t),.34,960.2,964.7)
  chip.position=TILE+Vector3(.027,.007+.009*pause,.096+.062*smoothstep(964.44,964.82,t))
  chip.rotation.y=-.075-.19*smoothstep(964.44,964.82,t)
  lamp.position.x=scan.x

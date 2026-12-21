@@ -21,6 +21,11 @@ var spine=[]
 var masonry=[]
 var paper
 var bug
+const STONE_LOUSE=preload("res://press/claude/stone_louse.gd")
+const LOUSE_WALK=preload("res://press/claude/louse_walk.gd")
+var street_scan:MeshInstance3D
+var vessel_scan:MeshInstance3D
+var louse_meal:Node3D
 var scanning=false
 var reading_page=false
 var page_right_gesture=false
@@ -600,6 +605,12 @@ func setup_take():
  edition(setlist[6])
  if is_instance_valid(bug) and is_instance_valid(head):
   preload("res://press/early_louse919.gd").finish(bug,head.get_index())
+  street_scan=STONE_LOUSE.dress(bug,"street",head.get_index())
+  louse_meal=preload("res://press/claude/louse_meal.gd").new()
+  setlist[2].add_child(louse_meal)
+  louse_meal.setup()
+  for old in cracks:old.hide()
+  for old in shreds:old[0].hide()
  detail_intro()
  early_periphery.city(self,setlist[2])
  early_periphery.library(self,setlist[6])
@@ -946,14 +957,17 @@ func vein(g):
     rail.set_uv(Vector2(idx.x/16.,idx.y/3.))
     rail.add_vertex(Vector3(cos(angle)*section.x*wave,-.016+sin(angle)*section.y*wave,section.z+.006*cos(angle*3.1)*(1.-idx.y/4.)))
  rail.generate_normals()
- prop(vessel_head,rail.commit(),Vector3.ZERO,tunnel_material)
+ var gullet=prop(vessel_head,rail.commit(),Vector3.ZERO,tunnel_material)
  var back=orb(vessel_head,0,-.017,.120,.148,.111,.011,"120916")
+ for n in [gullet,back]:n.set_meta("keep",true)
  back.material_override=ink(Color("160b16"))
  vessel_probe=grp(vessel_head,Vector3(0,-.015,.171))
  vessel_jaws=[vessel_head.get_child(3),vessel_head.get_child(6)]
  for jaw in vessel_jaws:vessel_jaw_base.append(jaw.position)
+ vessel_scan=STONE_LOUSE.dress(b,"vessel",head.get_index())
  preserve_914_look=false
 var gnawers=[]
+var berlin_square:Node3D
 func berlin(g):
  scavenger1405=preload("res://press/micro1405.gd").new()
  g.add_child(scavenger1405)
@@ -970,7 +984,6 @@ func berlin(g):
   box(g,1.13*side,1.57,8.06,.31,3.19,.47,"514153","mossy_brick")
  box(g,0,3.13,9.69,3.41,.45,3.28,"30263a","mossy_brick")
  box(g,0,-.151,9.91,3.42,.28,4.0,"483747","stone_floor")
- for i in 11:box(g,0,-.11,9-3*i,22,.22,2.99,"999caf","stone_floor")
  for i in range(-9,10):
   for j in 9:
    var b=box(g,i*1.13+.56*(j%2),j*.52+.26,-4,1.117,.51,.51,["dec3a8","abb6be","ccc9b8"][posmod(i+j,3)],"mossy_brick")
@@ -987,9 +1000,10 @@ func berlin(g):
   g.add_child(moth)
   moth.scale=Vector3.ONE*(.53+i*.06)
   gnawers.append(moth)
- for s in [-1,1]:
-  box(g,s*6,4,-11,5,8,6,"916484","mossy_brick")
-  glow(g,Vector3(s*3,2,-6),"ffa04f",6,7)
+ for s in [-1,1]:glow(g,Vector3(s*3,2,-6),"ffc79a",2.2,7)
+ berlin_square=preload("res://press/claude/berlin_square.gd").new()
+ g.add_child(berlin_square)
+ berlin_square.setup(gnawers,masonry)
  var folio_photo:=preload("res://art/dictionary915/hughes_1903_v2_scan-023.jpg")
  # A proper printed exhibit, then the same scan on the physical dictionary leaf.
  box(g,0,2.6,-16.10,3.35,4.64,.17,"644636","old_wood_floor")
@@ -1104,7 +1118,7 @@ func draw_take(t):
   lightning+=maxf(0.,1.-abs(stroke-t)*8.)
  if n==2:c=c.lerp(Color("363052"),smoothstep(49.48,50.65,t))
  if n==3:c=Color("363052").lerp(c,smoothstep(50.65,51.61,t))
- if n==5:c=Color("170d1b").lerp(Color("b88273"),smoothstep(78.50,79.48,t))
+ if n==5:c=Color("170d1b").lerp(Color("c9b6b4"),smoothstep(78.50,79.48,t))
  env.background_color=c.lerp(Color.WHITE,lightning*.73)
  env.fog_light_color=env.background_color
  env.fog_depth_end=22 if n==0 else 41
@@ -1177,6 +1191,9 @@ func draw_take(t):
    var current=smoothstep(73.40,77.82,t)
    var mouth_arrival=smoothstep(76.13,78.158,t)
    vessel_head.rotation.y=.095*sin(t*2.35)*(1.-mouth_arrival)
+   # It clings to the stone in the current and chews; then the stone face opens.
+   vessel_scan.pose(t,t*.09+.05*sin(t*.9),0.,vessel_head.rotation.y,1.-smoothstep(75.6,76.6,t))
+   vessel_scan.mouth(lerpf(.30+.16*maxf(0.,sin(t*5.1)),1.04,smoothstep(75.0,77.0,t)))
    for i in vessel_jaws.size():
     var side=-1. if i==0 else 1.
     vessel_jaws[i].position=vessel_jaw_base[i]+Vector3(side*.069*mouth_arrival,-.030*mouth_arrival,0.)
@@ -1206,7 +1223,9 @@ func draw_take(t):
    for j in spine.size():spine[j].scale=Vector3.ONE*(1.+.025*sin(u*5.6-j*.55))
   5:
    var u=t-78.16
-   var from=Vector3(2.4*cos(.59*u),1.67+.12*sin(5*u),6-1.85*u)
+   # Keep to the right-hand side of the breach: the people of 1989 stay standing on the left.
+   var aside:=lerpf(lerpf(2.4*cos(.59*u),3.12,smoothstep(1.35,4.7,u)),1.15,smoothstep(5.7,7.5,u))
+   var from=Vector3(aside,1.67+.12*sin(5*u)*(1.-.5*smoothstep(4.,5.5,u)),6-1.85*u)
    var aim=Vector3(0,2,-6-u)
    # Once the wall falls, its documentary panel is the next page, not another portal.
    var read=smoothstep(85.40,87.36,t)
@@ -1218,13 +1237,7 @@ func draw_take(t):
    # The camera clears the masonry frame before the retained inner gate opens.
    berlin_shutter.rotation.y=1.48*smoothstep(.14,.74,u)
    berlin_shutter.visible=u<1.53
-   for j in gnawers.size():
-    var moth=gnawers[j]
-    var f=smoothstep(.04+j*.16,3.83+j*.16,u)
-    moth.position=Vector3((j-2.)*(1.9-1.6*sin(f*PI)),.02,-1.8-f*6.7)
-    moth.rotation.y=PI+.43*sin(f*TAU+j)
-    moth.get_child(head.get_index()).rotation.x=.38*sin(t*19+j)
-    moth.visible=f<.94
+   berlin_square.sample(t)
    for a in masonry:
     var p=a[1]
     var f=smoothstep(1.5,4.6,u-.19*abs(p.x)-.24*p.y)
@@ -1382,13 +1395,7 @@ func street(t,market_walk:bool=false):
  if t>=32:
   var f=smoothstep(32.,43.,t)
   bug.visible=true
-  bug.position=Vector3(.79*sin(t*2),.04+.04*sin(t*12),-32.-5.4*f)
-  bug.rotation.y=sin(t*1.4)*.36
-  bug.get_child(head.get_index()).rotation.x=.34*sin(t*16)
-  for j in 7:
-   for side in 2:
-    var k=j*7+3+side*2
-    bug.get_child(k+1).rotation.x=.51*sin(t*12+j*2+side*PI)
+  LOUSE_WALK.place(bug,street_scan,t)
   p=Vector3(1.83*cos(t*.91),1.74-f*.91,-28.3-f*6.6)
   aim=bug.position+Vector3.UP*.43
   if t<33.2:
@@ -1408,26 +1415,12 @@ func street(t,market_walk:bool=false):
   if not market_walk:
    # The louse is already moving out of the mist on the same road. Keep
    # the timed camera discovery at 32.00, but do not switch on its body.
-   var approach:=smoothstep(27.15,32.0,t)
    bug.visible=true
-   bug.position=Vector3(1.46+( .79*sin(t*2.)-1.46)*approach,.04+.04*sin(t*12.),lerpf(-62.0,-32.0,approach))
-   bug.rotation.y=sin(t*1.4)*.36
-   bug.get_child(head.get_index()).rotation.x=.34*sin(t*16)
-   for j in 7:
-    for side in 2:
-     var k=j*7+3+side*2
-     bug.get_child(k+1).rotation.x=.51*sin(t*12+j*2+side*PI)
+   LOUSE_WALK.place(bug,street_scan,t)
   else:
    bug.visible=false
  # Debris belongs to this single event, even on a seek before the attacker arrives.
- for a in shreds:
-  var begin=44.52+.78*fposmod(a[1],1.3)
-  a[0].visible=t>=begin and t<49.
-  if not a[0].visible:continue
-  var progress=clampf((t-begin)/(1.10+.52*fposmod(a[1],.97)),0.,1.)
-  var base=Vector3(.79*sin(begin*2),0.,-37.4)
-  a[0].position=base+Vector3(sin(a[1]*9)*progress,.033+1.97*progress*(1.-progress),.95+progress*cos(a[1]*16))
-  a[0].rotation.x=progress*4.
+ louse_meal.sample(t)
  if t<19.52:
   var fall:=clampf(t-17.8,0.,1.05)
   var recovering:=smoothstep(18.92,19.52,t)
@@ -1442,9 +1435,8 @@ func street(t,market_walk:bool=false):
   aim=point_on_pitch(p,traits.x).lerp(aim,recovering)
   roll=lerpf(traits.y,roll,recovering)
  frame(p,aim,69.+run*5,roll)
- for i in cracks.size():cracks[i].visible=t>44.52+i*.056 and t<49.1
  for a in slabs:
-  var d=max(0.,t-48.84-a[1].distance_to(Vector3(0,0,-37.4))*.094)
+  var d=max(0.,t-48.84-a[1].distance_to(Vector3(.1,0,-38.8))*.094)
   a[0].position=a[1]+Vector3(0,-5.4*d*d,0)
   a[0].rotation.x=d*sin(a[1].x+1)*2.1
  bug.position.y-=5.4*pow(maxf(0,t-49.),2)

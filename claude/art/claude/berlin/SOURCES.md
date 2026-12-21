@@ -1,0 +1,5 @@
+# Потсдамер-плац
+- `potsdamer_platz_today.jpg`: [Poly Haven, Potsdamer Platz](https://polyhaven.com/a/potsdamer_platz), CC0. Уменьшено до 6144 px, улица повёрнута по оси камеры; скамья и два столба у объектива закрыты соседними участками того же снимка.
+- `crowd1989.png`: обтравка из [A crowd of West German citizens gathers at the newly created opening in the Berlin Wall at Potsdamer Platz, 11/14/1989](https://commons.wikimedia.org/wiki/File:A_crowd_of_West_German_citizens_gathers_at_the_newly_created_opening_in_the_Berlin_Wall_at_Potsdamer_Platz.jpg), U.S. Department of Defense, [NARA 6460115](https://catalog.archives.gov/id/6460115), public domain.
+- `wall_1dec1989.jpg`: Aad van der Drift, [0569 1989 BERLIN Mauer (1 december)](https://commons.wikimedia.org/wiki/File:0569_1989_BERLIN_Mauer_(1_december)_(14122017318).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), кадрировано.
+- `wall_28dec1989.jpg`: Aad van der Drift, [0589 1989 Berlin Mauer (28 dec)](https://commons.wikimedia.org/wiki/File:0589_1989_Berlin_Mauer_(28_dec)_(14121995340).jpg), CC BY 2.0, перспектива выпрямлена.
