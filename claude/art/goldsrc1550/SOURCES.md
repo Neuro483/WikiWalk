@@ -1,0 +1,6 @@
+# Half-Life: Uplink
+Actual GoldSrc v10 models (not fan sculpts), with original textures, extracted as data from the freely published Valve 1999 Uplink demo. Source project archive mirror: https://sourceforge.net/projects/freecs-1-5/files/demo-files/valve/ ; archive record: https://sourceforge.net/projects/freecs-1-5/files/demo-files/valve/uplink.zip/download ; two independently downloaded byte streams had SHA-256 0a64a92f8903e93ad43543d8a494a3b040c41313262156f8811a32b21dbd5290, ZIP CRC checked.
+- `models/headcrab.mdl`, `models/headcrabt.mdl`; true mesh, skin and original walk sequence, decoded onto imported rig. World translation and rotation for the catacomb wall are authored in Godot.
+- `models/w_crowbar.mdl`, `models/w_crowbart.mdl`; true world item and its original texture.
+- Geometry and textures imported with Blender 4.3.2 and SourceIO 5.4.7 https://github.com/REDxEYE/SourceIO/releases/tag/5.4.7 then exported to self-contained local GLB.
+Source code reference naming the original model: https://github.com/ValveSoftware/halflife/blob/master/dlls/headcrab.cpp . © Valve. Free demo availability is not a blanket grant to redistribute its game art; no public distribution rights are asserted.
