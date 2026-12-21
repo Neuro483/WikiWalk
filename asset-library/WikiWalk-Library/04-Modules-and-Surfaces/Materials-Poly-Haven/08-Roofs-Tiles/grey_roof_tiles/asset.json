@@ -1,0 +1,35 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Grey Roof Tiles",
+  "id": "grey_roof_tiles",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/grey_roof_tiles",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "outdoor",
+    "man made",
+    "clean",
+    "grey",
+    "moss",
+    "damp",
+    "mosscovered",
+    "ceramic tiles",
+    "overlapping",
+    "weathered",
+    "overlapping tiles",
+    "roofing material",
+    "roof tiles",
+    "traditional roof tiles"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/grey_roof_tiles/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

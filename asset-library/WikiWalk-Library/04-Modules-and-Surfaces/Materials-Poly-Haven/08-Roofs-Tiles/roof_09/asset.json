@@ -1,0 +1,52 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Roof 09",
+  "id": "roof_09",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/roof_09",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "man made",
+    "outdoor",
+    "dirty",
+    "ceramic",
+    "old",
+    "worn",
+    "tiles",
+    "roofing material",
+    "roof",
+    "clay tiles",
+    "overlapping tiles",
+    "discolored",
+    "traditional roofing ",
+    "tile roofing",
+    "weather-beaten"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/roof_09/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/roof_09/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/roof_09/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

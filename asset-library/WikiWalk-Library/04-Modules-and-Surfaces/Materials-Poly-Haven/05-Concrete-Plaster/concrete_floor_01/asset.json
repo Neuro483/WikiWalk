@@ -1,0 +1,33 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Concrete Floor 01",
+  "id": "concrete_floor_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/concrete_floor_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "concrete",
+    "clean",
+    "plaster-concrete",
+    "man made",
+    "outdoor",
+    "rough",
+    "park",
+    "cement",
+    "rough  ",
+    "stone embedded",
+    "gravel embedded",
+    "weathered",
+    "granular"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/concrete_floor_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_01/concrete_floor_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Concrete Wall 003",
+  "id": "concrete_wall_003",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/concrete_wall_003",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "wall",
+    "concrete",
+    "plaster",
+    "outdoor",
+    "dirty",
+    "plaster-concrete",
+    "worn",
+    "painted",
+    "discolored",
+    "yellow",
+    "white",
+    "weathered",
+    "cracked",
+    "scratched",
+    "chipped",
+    "rough"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/concrete_wall_003/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

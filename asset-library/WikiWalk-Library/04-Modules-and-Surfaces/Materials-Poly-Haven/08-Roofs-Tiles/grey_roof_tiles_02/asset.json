@@ -1,0 +1,36 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Grey Roof Tiles 02",
+  "id": "grey_roof_tiles_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/grey_roof_tiles_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "outdoor",
+    "man made",
+    "clean",
+    "slates",
+    "moss",
+    "tiles",
+    "cottage",
+    "roofing material",
+    "lichen",
+    "housing material",
+    "gray",
+    "traditional roof tiles",
+    "tiled roofing",
+    "gray roof",
+    "storm clips "
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/grey_roof_tiles_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

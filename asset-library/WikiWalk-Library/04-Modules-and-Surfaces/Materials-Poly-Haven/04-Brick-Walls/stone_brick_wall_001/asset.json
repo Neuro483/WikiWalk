@@ -1,0 +1,30 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Stone Brick Wall 001",
+  "id": "stone_brick_wall_001",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/stone_brick_wall_001",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "wall",
+    "brick",
+    "stones",
+    "bricks",
+    "blocks",
+    "castle",
+    "fort",
+    "dungeon",
+    "dark"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/stone_brick_wall_001/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_brick_wall_001/stone_brick_wall_001_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

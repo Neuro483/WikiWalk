@@ -1,0 +1,40 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Rough Block Wall",
+  "id": "rough_block_wall",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rough_block_wall",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "outdoor",
+    "brick",
+    "wall",
+    "rough",
+    "uneven",
+    "stone",
+    "blocks",
+    "patterned",
+    "weathered",
+    "jagged",
+    "precast",
+    "cast stone blocks",
+    "exterior",
+    "dungeon",
+    "fortress walls",
+    "stonework",
+    "masonry",
+    "cladding",
+    "rock facade"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/rough_block_wall/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_block_wall/rough_block_wall_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

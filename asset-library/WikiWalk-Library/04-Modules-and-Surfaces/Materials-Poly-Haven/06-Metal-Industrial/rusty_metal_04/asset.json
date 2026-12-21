@@ -1,0 +1,35 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Rusty Metal 04",
+  "id": "rusty_metal_04",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/rusty_metal_04",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "metal",
+    "metal sheet",
+    "rusted",
+    "rusty",
+    "rust",
+    "steel",
+    "oxidized",
+    "corrosion",
+    "oxidized metal",
+    "corroded",
+    "iron",
+    "metallic",
+    "steel sheeting",
+    "corroded metal sheet"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/rusty_metal_04/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_04/rusty_metal_04_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

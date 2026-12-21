@@ -1,0 +1,51 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Gravel Embedded Concrete",
+  "id": "gravel_embedded_concrete",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/gravel_embedded_concrete",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "plaster-concrete",
+    "concrete",
+    "floor",
+    "pavement",
+    "rough",
+    "cement",
+    "gravel",
+    "coarse",
+    "stony",
+    "gravelly",
+    "cemented floor",
+    "gravelly ground",
+    "gritty"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/gravel_embedded_concrete/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_embedded_concrete/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_embedded_concrete/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

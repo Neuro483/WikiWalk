@@ -1,0 +1,38 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Factory Brick",
+  "id": "factory_brick",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/factory_brick",
+  "license": "CC0 1.0",
+  "tags": [
+    "brick",
+    "man made",
+    "clean",
+    "indoor",
+    "outdoor",
+    "brown",
+    "fatory",
+    "bricks",
+    "weathered",
+    "brick wall",
+    "worndown",
+    "rough",
+    "industrial",
+    "red brick",
+    "exterior",
+    "walling",
+    "exposed brick",
+    "facebrick"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/factory_brick/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

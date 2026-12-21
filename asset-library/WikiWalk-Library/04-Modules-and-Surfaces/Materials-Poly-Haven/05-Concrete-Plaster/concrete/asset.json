@@ -1,0 +1,30 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Concrete",
+  "id": "concrete",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/concrete",
+  "license": "CC0 1.0",
+  "tags": [
+    "plaster-concrete",
+    "man made",
+    "dirty",
+    "outdoor",
+    "wall",
+    "concrete",
+    "bare",
+    "old",
+    "weathered",
+    "panels"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/concrete/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete/concrete_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Concrete Layers 02",
+  "id": "concrete_layers_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/concrete_layers_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "concrete",
+    "plaster-concrete",
+    "worn",
+    "chipped",
+    "rough",
+    "weathered",
+    "cracked",
+    "damaged",
+    "wall",
+    "discolored",
+    "dirty",
+    "dry",
+    "grey",
+    "plastered",
+    "plaster"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/concrete_layers_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

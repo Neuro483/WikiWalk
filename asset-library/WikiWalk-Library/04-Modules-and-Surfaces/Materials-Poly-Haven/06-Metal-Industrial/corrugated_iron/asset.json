@@ -1,0 +1,38 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Corrugated Iron",
+  "id": "corrugated_iron",
+  "author": "Jenelle van Heerden, Dimitrios Savva",
+  "source": "https://polyhaven.com/a/corrugated_iron",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "roofing",
+    "wall",
+    "metal",
+    "corrugated",
+    "roof",
+    "steel",
+    "metallic",
+    "sheet",
+    "metal sheet",
+    "weathered",
+    "rusty",
+    "iron",
+    "galvanized",
+    "corrugation",
+    "steel sheeting",
+    "rust",
+    "corrugated iron"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/corrugated_iron/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron/corrugated_iron_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

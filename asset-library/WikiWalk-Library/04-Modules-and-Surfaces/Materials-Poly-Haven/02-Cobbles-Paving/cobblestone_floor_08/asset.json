@@ -1,0 +1,45 @@
+{
+  "category": "02-Cobbles-Paving",
+  "title": "Cobblestone Floor 08",
+  "id": "cobblestone_floor_08",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/cobblestone_floor_08",
+  "license": "CC0 1.0",
+  "tags": [
+    "road",
+    "floor",
+    "man made",
+    "dirty",
+    "cobblestone",
+    "smooth",
+    "old",
+    "moss",
+    "pavement"
+  ],
+  "local": [
+    {
+      "path": "02-Cobbles-Paving/cobblestone_floor_08/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "02-Cobbles-Paving/cobblestone_floor_08/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "02-Cobbles-Paving/cobblestone_floor_08/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

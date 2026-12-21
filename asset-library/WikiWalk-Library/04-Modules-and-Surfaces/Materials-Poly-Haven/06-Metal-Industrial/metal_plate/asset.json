@@ -1,0 +1,50 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Metal Plate",
+  "id": "metal_plate",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/metal_plate",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "floor",
+    "man made",
+    "indoor",
+    "outdoor",
+    "dirty",
+    "bare",
+    "painted",
+    "rusty",
+    "pattern",
+    "iron",
+    "factory",
+    "industrial",
+    "steel"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/metal_plate/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/metal_plate/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/metal_plate/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

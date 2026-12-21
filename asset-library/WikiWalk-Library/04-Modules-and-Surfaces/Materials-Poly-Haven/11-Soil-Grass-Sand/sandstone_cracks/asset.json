@@ -1,0 +1,49 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Sandstone Cracks",
+  "id": "sandstone_cracks",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/sandstone_cracks",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "floor",
+    "natural",
+    "man made",
+    "outdoor",
+    "road",
+    "terrain",
+    "rough",
+    "dirt",
+    "ground",
+    "sandstone",
+    "cracked",
+    "plaster"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/sandstone_cracks/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "11-Soil-Grass-Sand/sandstone_cracks/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "11-Soil-Grass-Sand/sandstone_cracks/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

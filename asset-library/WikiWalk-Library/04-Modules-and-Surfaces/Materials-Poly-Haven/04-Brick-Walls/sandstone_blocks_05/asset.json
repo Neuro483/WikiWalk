@@ -1,0 +1,30 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Sandstone Blocks 05",
+  "id": "sandstone_blocks_05",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/sandstone_blocks_05",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "man made",
+    "outdoor",
+    "brick",
+    "blocks",
+    "old",
+    "rough",
+    "uneven",
+    "large",
+    "sandstone"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/sandstone_blocks_05/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_05/sandstone_blocks_05_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

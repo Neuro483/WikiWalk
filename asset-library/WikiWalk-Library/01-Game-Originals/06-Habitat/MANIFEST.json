@@ -1,0 +1,370 @@
+[
+  {
+    "asset": "bboard",
+    "role": "Доска объявлений",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/bboard.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/bboard.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "3ce0ba7e944bb29651320f16a94d1ce856cc060174f7279b70f42f03611b3fb7",
+    "frames": [
+      {
+        "file": "Habitat/png/bboard-00.png",
+        "source_state": 0,
+        "width": 128,
+        "height": 61
+      },
+      {
+        "file": "Habitat/png/bboard-01.png",
+        "source_state": 1,
+        "width": 128,
+        "height": 41
+      },
+      {
+        "file": "Habitat/png/bboard-02.png",
+        "source_state": 2,
+        "width": 128,
+        "height": 21
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": false,
+        "startState": 1,
+        "endState": 1
+      },
+      {
+        "cycle": false,
+        "startState": 2,
+        "endState": 2
+      }
+    ]
+  },
+  {
+    "asset": "copier",
+    "role": "Копир",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/copier.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/copier.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "9e53db87b5dab4482430cd8b354ba58e6fee477458a24dd39b9eac8471c436fc",
+    "frames": [
+      {
+        "file": "Habitat/png/copier-00.png",
+        "source_state": 0,
+        "width": 88,
+        "height": 54
+      },
+      {
+        "file": "Habitat/png/copier-01.png",
+        "source_state": 1,
+        "width": 80,
+        "height": 52
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": true,
+        "startState": 0,
+        "endState": 1
+      }
+    ]
+  },
+  {
+    "asset": "camera0",
+    "role": "Фотокамера",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/camera0.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/camera0.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "d0fb4b1103d674c037fd446fcde7806c5a734fef2e69dccc0990584f4d60e3c8",
+    "frames": [
+      {
+        "file": "Habitat/png/camera0-00.png",
+        "source_state": 0,
+        "width": 40,
+        "height": 19
+      },
+      {
+        "file": "Habitat/png/camera0-01.png",
+        "source_state": 1,
+        "width": 48,
+        "height": 50
+      },
+      {
+        "file": "Habitat/png/camera0-02.png",
+        "source_state": 2,
+        "width": 40,
+        "height": 36
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": false,
+        "startState": 1,
+        "endState": 1
+      },
+      {
+        "cycle": false,
+        "startState": 2,
+        "endState": 2
+      }
+    ]
+  },
+  {
+    "asset": "cat",
+    "role": "Кот",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/cat.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/cat.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "36c9660407503db9378750053335f60991006147b381ae35e50f1c4f80cc0127",
+    "frames": [
+      {
+        "file": "Habitat/png/cat-00.png",
+        "source_state": 0,
+        "width": 72,
+        "height": 17
+      },
+      {
+        "file": "Habitat/png/cat-01.png",
+        "source_state": 1,
+        "width": 64,
+        "height": 22
+      },
+      {
+        "file": "Habitat/png/cat-02.png",
+        "source_state": 2,
+        "width": 64,
+        "height": 21
+      }
+    ],
+    "animations": [
+      {
+        "cycle": true,
+        "startState": 0,
+        "endState": 2
+      }
+    ]
+  },
+  {
+    "asset": "mbox",
+    "role": "Почтовый ящик",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/mbox.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/mbox.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "13a4e0abe12c88ffcd16609a5c921c08be81057dc96dbd56a4c725746da81836",
+    "frames": [
+      {
+        "file": "Habitat/png/mbox-00.png",
+        "source_state": 0,
+        "width": 40,
+        "height": 43
+      },
+      {
+        "file": "Habitat/png/mbox-01.png",
+        "source_state": 1,
+        "width": 40,
+        "height": 53
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": false,
+        "startState": 1,
+        "endState": 1
+      }
+    ]
+  },
+  {
+    "asset": "juke",
+    "role": "Музыкальный автомат",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/juke.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/juke.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "8af37ee10533a9011cc0ab9aff71ffff16a8bce153bd9ba8bf10136f96d2a6c7",
+    "frames": [
+      {
+        "file": "Habitat/png/juke-00.png",
+        "source_state": 0,
+        "width": 48,
+        "height": 61
+      }
+    ],
+    "animations": []
+  },
+  {
+    "asset": "peng",
+    "role": "Пингвин",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/peng.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/peng.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "fdcab0061b8c58b6238de3d3396b464f7459233d1b8c7bece3dc2a8a4d2d0b9d",
+    "frames": [
+      {
+        "file": "Habitat/png/peng-00.png",
+        "source_state": 0,
+        "width": 40,
+        "height": 33
+      },
+      {
+        "file": "Habitat/png/peng-01.png",
+        "source_state": 1,
+        "width": 48,
+        "height": 33
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": true,
+        "startState": 0,
+        "endState": 1
+      }
+    ]
+  },
+  {
+    "asset": "tele0",
+    "role": "Телепорт",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/tele0.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/tele0.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "550f5e0dfb578645718a89d89a6610a354982977d3e2be26b86556835d12f074",
+    "frames": [
+      {
+        "file": "Habitat/png/tele0-00.png",
+        "source_state": 0,
+        "width": 48,
+        "height": 28
+      }
+    ],
+    "animations": []
+  },
+  {
+    "asset": "newsstand0",
+    "role": "Газетный киоск",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/newsstand0.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/newsstand0.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "addcf221a8eff0ec968da03b51b709ad5ba8596514996651dc5acb8f03c56799",
+    "frames": [
+      {
+        "file": "Habitat/png/newsstand0-00.png",
+        "source_state": 0,
+        "width": 56,
+        "height": 52
+      },
+      {
+        "file": "Habitat/png/newsstand0-01.png",
+        "source_state": 1,
+        "width": 56,
+        "height": 36
+      },
+      {
+        "file": "Habitat/png/newsstand0-02.png",
+        "source_state": 2,
+        "width": 56,
+        "height": 52
+      },
+      {
+        "file": "Habitat/png/newsstand0-03.png",
+        "source_state": 3,
+        "width": 56,
+        "height": 52
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": false,
+        "startState": 1,
+        "endState": 1
+      },
+      {
+        "cycle": false,
+        "startState": 2,
+        "endState": 2
+      },
+      {
+        "cycle": false,
+        "startState": 3,
+        "endState": 3
+      }
+    ]
+  },
+  {
+    "asset": "filecabinet",
+    "role": "Шкаф картотеки",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/filecabinet.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/filecabinet.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "c6c15d886ce9afc1211d4673489b86883b69afae1fd4b8e5290927f193fe44b1",
+    "frames": [
+      {
+        "file": "Habitat/png/filecabinet-00.png",
+        "source_state": 0,
+        "width": 48,
+        "height": 30
+      },
+      {
+        "file": "Habitat/png/filecabinet-01.png",
+        "source_state": 1,
+        "width": 56,
+        "height": 32
+      }
+    ],
+    "animations": [
+      {
+        "cycle": false,
+        "startState": 0,
+        "endState": 0
+      },
+      {
+        "cycle": false,
+        "startState": 1,
+        "endState": 1
+      }
+    ]
+  },
+  {
+    "asset": "phone1",
+    "role": "Телефон",
+    "original_binary_url": "https://raw.githubusercontent.com/Museum-of-Art-and-Digital-Entertainment/habitat/master/aric/mic/Gr/Prop/phone1.bin",
+    "inspector": "https://frandallfarmer.github.io/neohabitat-doc/inspector/detail.html?f=props/phone1.bin",
+    "archive_and_catalogue_binary_identical": true,
+    "sha256": "048ab5593440a5e65fc016ebaa955957dd2c4a8a3256c2669198ff1147c8fe1a",
+    "frames": [
+      {
+        "file": "Habitat/png/phone1-00.png",
+        "source_state": 0,
+        "width": 24,
+        "height": 14
+      }
+    ],
+    "animations": []
+  }
+]

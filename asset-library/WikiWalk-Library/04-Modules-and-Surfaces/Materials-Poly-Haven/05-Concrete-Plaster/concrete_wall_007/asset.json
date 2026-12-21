@@ -1,0 +1,41 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Concrete Wall 007",
+  "id": "concrete_wall_007",
+  "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/concrete_wall_007",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "wall",
+    "plaster-concrete",
+    "concrete",
+    "plaster",
+    "rough",
+    "old",
+    "weathered",
+    "worn",
+    "damaged",
+    "chipped",
+    "discolored",
+    "cracked",
+    "stained",
+    "dirty",
+    "dry",
+    "scratched",
+    "plastered",
+    "cement",
+    "grey"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/concrete_wall_007/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_007/concrete_wall_007_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

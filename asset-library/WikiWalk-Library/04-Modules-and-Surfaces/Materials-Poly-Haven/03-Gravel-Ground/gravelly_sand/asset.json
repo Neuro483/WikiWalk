@@ -1,0 +1,48 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Gravelly Sand",
+  "id": "gravelly_sand",
+  "author": "Dario Barresi",
+  "source": "https://polyhaven.com/a/gravelly_sand",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "natural",
+    "terrain",
+    "sand",
+    "gravel",
+    "collection: namaqualand",
+    "stony",
+    "ground",
+    "dirt",
+    "coarse",
+    "debris",
+    "dusty"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/gravelly_sand/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravelly_sand/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravelly_sand/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

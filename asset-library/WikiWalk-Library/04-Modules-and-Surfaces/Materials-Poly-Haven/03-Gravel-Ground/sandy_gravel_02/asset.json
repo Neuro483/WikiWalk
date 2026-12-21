@@ -1,0 +1,33 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Sandy Gravel 02",
+  "id": "sandy_gravel_02",
+  "author": "Dario Barresi",
+  "source": "https://polyhaven.com/a/sandy_gravel_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "terrain",
+    "natural",
+    "sand",
+    "gravel",
+    "collection: namaqualand",
+    "stony",
+    "gravelly",
+    "dusty",
+    "desert",
+    "ground",
+    "pebbles",
+    "debris"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/sandy_gravel_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandy_gravel_02/sandy_gravel_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

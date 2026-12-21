@@ -1,0 +1,38 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Brown Mud Rocks 01",
+  "id": "brown_mud_rocks_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "gravel",
+    "mud",
+    "moss",
+    "stones",
+    "forest",
+    "rocks",
+    "loose stones",
+    "plants",
+    "weeds",
+    "scattered weeds",
+    "plant debris",
+    "riverbank",
+    "organic matter",
+    "rocky soil",
+    "wet ground"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/brown_mud_rocks_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

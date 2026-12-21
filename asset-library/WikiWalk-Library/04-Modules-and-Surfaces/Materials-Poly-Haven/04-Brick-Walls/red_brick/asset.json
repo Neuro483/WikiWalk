@@ -1,0 +1,44 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Red Brick",
+  "id": "red_brick",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/red_brick",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "brick",
+    "man made",
+    "bricks",
+    "red brick",
+    "brick wall",
+    "rough",
+    "exterior"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/red_brick/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/red_brick/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/red_brick/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

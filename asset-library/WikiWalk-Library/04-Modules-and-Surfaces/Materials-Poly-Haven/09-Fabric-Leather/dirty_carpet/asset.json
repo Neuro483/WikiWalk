@@ -1,0 +1,28 @@
+{
+  "category": "09-Fabric-Leather",
+  "title": "Dirty Carpet",
+  "id": "dirty_carpet",
+  "author": "Rohit Seervi",
+  "source": "https://polyhaven.com/a/dirty_carpet",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "fabric",
+    "carpet",
+    "dirty",
+    "textile ",
+    "rug",
+    "discolored",
+    "faded"
+  ],
+  "local": [
+    {
+      "path": "09-Fabric-Leather/dirty_carpet/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

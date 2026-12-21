@@ -1,0 +1,46 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Ceramic Roof 01",
+  "id": "ceramic_roof_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/ceramic_roof_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "outdoor",
+    "man made",
+    "dirty",
+    "ceramic",
+    "tiles",
+    "roof",
+    "old",
+    "city",
+    "moss"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/ceramic_roof_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/ceramic_roof_01/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/ceramic_roof_01/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

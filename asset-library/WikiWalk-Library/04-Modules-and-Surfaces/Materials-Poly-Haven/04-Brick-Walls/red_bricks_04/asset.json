@@ -1,0 +1,32 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Red Bricks 04",
+  "id": "red_bricks_04",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/red_bricks_04",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "wall",
+    "brick",
+    "textured",
+    "bricks",
+    "baked",
+    "rough",
+    "uneven",
+    "urban",
+    "clean",
+    "red"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/red_bricks_04/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_bricks_04/red_bricks_04_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

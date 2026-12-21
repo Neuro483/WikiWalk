@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Bush.glb",
+    "source": "Data/Models/Bush.solid",
+    "source_texture": "Data/Textures/Bush.png",
+    "triangles": 10,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Chimney.glb",
+    "source": "Data/Models/Chimney.solid",
+    "source_texture": "Data/Textures/MossRock.jpg",
+    "triangles": 48,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Leaves.glb",
+    "source": "Data/Models/Leaves.solid",
+    "source_texture": "Data/Textures/Tree.png",
+    "triangles": 16,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Platform.glb",
+    "source": "Data/Models/Platform.solid",
+    "source_texture": "Data/Textures/Rock2.jpg",
+    "triangles": 12,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Rock.glb",
+    "source": "Data/Models/Rock.solid",
+    "source_texture": "Data/Textures/Boulder.jpg",
+    "triangles": 30,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "TreeTrunk.glb",
+    "source": "Data/Models/TreeTrunk.solid",
+    "source_texture": "Data/Textures/Tree.png",
+    "triangles": 5,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Tunnel.glb",
+    "source": "Data/Models/Tunnel.solid",
+    "source_texture": "Data/Textures/Rock2.jpg",
+    "triangles": 48,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  },
+  {
+    "file": "Wall.glb",
+    "source": "Data/Models/Wall.solid",
+    "source_texture": "Data/Textures/GrassDirt2.jpg",
+    "triangles": 12,
+    "notes": "Autonomous conversion from official mesh. Y-up and floor pivot; texture pairing for audition; no collision."
+  }
+]

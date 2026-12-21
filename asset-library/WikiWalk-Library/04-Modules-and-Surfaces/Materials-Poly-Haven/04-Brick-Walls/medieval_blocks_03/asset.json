@@ -1,0 +1,46 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Medieval Blocks 03",
+  "id": "medieval_blocks_03",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/medieval_blocks_03",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "brick",
+    "man made",
+    "outdoor",
+    "indoor",
+    "clean",
+    "blocks",
+    "large",
+    "old",
+    "rough"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/medieval_blocks_03/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/medieval_blocks_03/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/medieval_blocks_03/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

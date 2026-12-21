@@ -1,0 +1,34 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Box Profile Metal Sheet",
+  "id": "box_profile_metal_sheet",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/box_profile_metal_sheet",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "outdoor",
+    "roofing",
+    "sheet",
+    "metal sheet",
+    "box profile",
+    "industrial",
+    "corrugated",
+    "steel",
+    "red",
+    "roofing material",
+    "metal roofing sheet",
+    "galvanized steel",
+    "corrugated iron"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/box_profile_metal_sheet/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "category": "02-Cobbles-Paving",
+  "title": "Grassy Cobblestone",
+  "id": "grassy_cobblestone",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/grassy_cobblestone",
+  "license": "CC0 1.0",
+  "tags": [
+    "natural",
+    "sand",
+    "outdoor",
+    "floor",
+    "cobblestone",
+    "ground",
+    "dirt",
+    "rock",
+    "grass",
+    "dirty",
+    "path",
+    "trampled",
+    "pathway"
+  ],
+  "local": [
+    {
+      "path": "02-Cobbles-Paving/grassy_cobblestone/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "02-Cobbles-Paving/grassy_cobblestone/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "02-Cobbles-Paving/grassy_cobblestone/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

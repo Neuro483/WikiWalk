@@ -1,0 +1,33 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Medieval Red Brick",
+  "id": "medieval_red_brick",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/medieval_red_brick",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "brick",
+    "man made",
+    "concrete",
+    "medieval",
+    "red",
+    "bricks",
+    "red brick",
+    "walling",
+    "building material",
+    "structural",
+    "textured",
+    "fired brick"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/medieval_red_brick/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_red_brick/medieval_red_brick_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Plastered Wall",
+  "id": "plastered_wall",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/plastered_wall",
+  "license": "CC0 1.0",
+  "tags": [
+    "wall",
+    "plaster",
+    "rough",
+    "concrete",
+    "discolored",
+    "damaged",
+    "scratched",
+    "plastered",
+    "exterior",
+    "worn",
+    "chipped"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/plastered_wall/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

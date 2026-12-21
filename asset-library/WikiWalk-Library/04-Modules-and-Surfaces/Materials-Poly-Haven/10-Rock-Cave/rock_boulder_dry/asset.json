@@ -1,0 +1,35 @@
+{
+  "category": "10-Rock-Cave",
+  "title": "Rock Boulder Dry",
+  "id": "rock_boulder_dry",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/rock_boulder_dry",
+  "license": "CC0 1.0",
+  "tags": [
+    "rock",
+    "outdoor",
+    "natural",
+    "terrain",
+    "weathered",
+    "chipped",
+    "rocks",
+    "boulder",
+    "stone",
+    "flat",
+    "damaged",
+    "eroded",
+    "cracked",
+    "rough",
+    "uneven"
+  ],
+  "local": [
+    {
+      "path": "10-Rock-Cave/rock_boulder_dry/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_boulder_dry/rock_boulder_dry_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

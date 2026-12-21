@@ -1,0 +1,32 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Dark Wood",
+  "id": "dark_wood",
+  "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/dark_wood",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "indoor",
+    "brown",
+    "wooden",
+    "cabinet",
+    "mahogany",
+    "dark cherry",
+    "cherry wood",
+    "grain",
+    "hardwood",
+    "satin finish",
+    "smooth"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/dark_wood/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

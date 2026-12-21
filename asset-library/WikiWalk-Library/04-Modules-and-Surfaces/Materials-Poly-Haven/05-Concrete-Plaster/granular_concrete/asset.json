@@ -1,0 +1,30 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Granular Concrete",
+  "id": "granular_concrete",
+  "author": "Dario Barresi, Michael Jenkins",
+  "source": "https://polyhaven.com/a/granular_concrete",
+  "license": "CC0 1.0",
+  "tags": [
+    "concrete",
+    "man made",
+    "floor",
+    "plaster-concrete",
+    "rough",
+    "stones",
+    "rock",
+    "gravel",
+    "dirt",
+    "ground"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/granular_concrete/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granular_concrete/granular_concrete_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

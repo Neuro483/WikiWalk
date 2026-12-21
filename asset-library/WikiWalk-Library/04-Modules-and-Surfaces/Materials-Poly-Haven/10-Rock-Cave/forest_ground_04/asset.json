@@ -1,0 +1,37 @@
+{
+  "category": "10-Rock-Cave",
+  "title": "Forest Ground 04",
+  "id": "forest_ground_04",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "source": "https://polyhaven.com/a/forest_ground_04",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "natural",
+    "terrain",
+    "rock",
+    "collection: pine_forest",
+    "collection: verdant_trail",
+    "rough",
+    "uneven",
+    "stones",
+    "ground",
+    "forest",
+    "dry",
+    "brown",
+    "gravel",
+    "debris",
+    "nature",
+    "dirt"
+  ],
+  "local": [
+    {
+      "path": "10-Rock-Cave/forest_ground_04/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

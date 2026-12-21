@@ -1,0 +1,28 @@
+{
+  "category": "02-Cobbles-Paving",
+  "title": "Cobblestone 01",
+  "id": "cobblestone_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/cobblestone_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "man made",
+    "outdoor",
+    "dirty",
+    "cobblestone",
+    "old",
+    "garden",
+    "moss"
+  ],
+  "local": [
+    {
+      "path": "02-Cobbles-Paving/cobblestone_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_01/cobblestone_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

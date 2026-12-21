@@ -1,0 +1,29 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Factory Wall",
+  "id": "factory_wall",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/factory_wall",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "outdoor",
+    "wall",
+    "clean",
+    "roofing",
+    "man made",
+    "fence",
+    "industrial",
+    "corrugated"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/factory_wall/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_wall/factory_wall_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

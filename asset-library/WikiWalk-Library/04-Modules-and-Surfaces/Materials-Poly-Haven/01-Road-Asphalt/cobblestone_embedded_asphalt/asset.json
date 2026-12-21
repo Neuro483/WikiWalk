@@ -1,0 +1,33 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Cobblestone Embedded Asphalt",
+  "id": "cobblestone_embedded_asphalt",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "man made",
+    "asphalt",
+    "rocks",
+    "rocky",
+    "stone",
+    "coarse",
+    "gravelly",
+    "gravelly ground",
+    "gritty texture",
+    "rough",
+    "gravelly texture",
+    "rugged"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/cobblestone_embedded_asphalt/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

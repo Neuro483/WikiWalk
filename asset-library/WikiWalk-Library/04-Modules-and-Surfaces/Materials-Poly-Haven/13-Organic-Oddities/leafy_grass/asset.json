@@ -1,0 +1,33 @@
+{
+  "category": "13-Organic-Oddities",
+  "title": "Leafy Grass",
+  "id": "leafy_grass",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/leafy_grass",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "floor",
+    "grass",
+    "green",
+    "nature",
+    "ground",
+    "foliage",
+    "leaves",
+    "plants",
+    "outdoors",
+    "twigs",
+    "sticks",
+    "trampled"
+  ],
+  "local": [
+    {
+      "path": "13-Organic-Oddities/leafy_grass/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

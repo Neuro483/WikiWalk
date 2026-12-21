@@ -1,0 +1,32 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Rough Wood",
+  "id": "rough_wood",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rough_wood",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "natural",
+    "outdoor",
+    "rough",
+    "weathered",
+    "old",
+    "uneven",
+    "aged",
+    "cracked",
+    "natural grain",
+    "natural wood",
+    "timber"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/rough_wood/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

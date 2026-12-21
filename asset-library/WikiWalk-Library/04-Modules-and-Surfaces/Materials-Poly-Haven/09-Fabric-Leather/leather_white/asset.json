@@ -1,0 +1,30 @@
+{
+  "category": "09-Fabric-Leather",
+  "title": "Leather White",
+  "id": "leather_white",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/leather_white",
+  "license": "CC0 1.0",
+  "tags": [
+    "fabric",
+    "leather",
+    "white",
+    "smooth",
+    "new",
+    "even",
+    "textile ",
+    "upholstery",
+    "fashion",
+    "animal-hide"
+  ],
+  "local": [
+    {
+      "path": "09-Fabric-Leather/leather_white/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_white/leather_white_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

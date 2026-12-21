@@ -1,0 +1,33 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Brown Planks 03",
+  "id": "brown_planks_03",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_planks_03",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "man made",
+    "indoor",
+    "outdoor",
+    "clean",
+    "wall",
+    "planks",
+    "untreated",
+    "boat",
+    "costal",
+    "dry",
+    "old",
+    "withered"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/brown_planks_03/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_03/brown_planks_03_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

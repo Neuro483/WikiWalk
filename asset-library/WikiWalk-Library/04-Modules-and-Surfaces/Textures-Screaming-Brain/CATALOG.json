@@ -1,0 +1,3434 @@
+[
+  {
+    "title": "Photoreal_Concrete_01-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_01-128x128-8a12953.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_02-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_02-128x128-0fa088c.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_03-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_03-128x128-c283604.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_04-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_04-128x128-006c463.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_05-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_05-128x128-a42e757.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_06-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_06-128x128-9b7ce67.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_07-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_07-128x128-387cf40.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Concrete_08-128x128",
+    "path": "pack-1/brick-wall/photoreal_concrete_08-128x128-7f6671b.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Concrete/Photoreal_Concrete_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_01-128x128",
+    "path": "pack-1/mixed/photoreal_fire_01-128x128-b690e8c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_02-128x128",
+    "path": "pack-1/mixed/photoreal_fire_02-128x128-e978ed7.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_03-128x128",
+    "path": "pack-1/mixed/photoreal_fire_03-128x128-e95ab42.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_04-128x128",
+    "path": "pack-1/mixed/photoreal_fire_04-128x128-3c1a44c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_05-128x128",
+    "path": "pack-1/mixed/photoreal_fire_05-128x128-33e25ab.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_06-128x128",
+    "path": "pack-1/mixed/photoreal_fire_06-128x128-03e8bf7.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_07-128x128",
+    "path": "pack-1/mixed/photoreal_fire_07-128x128-60b3432.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Fire_08-128x128",
+    "path": "pack-1/mixed/photoreal_fire_08-128x128-fad4010.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Fire/Photoreal_Fire_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_01-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_01-128x128-3c3d7e9.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_02-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_02-128x128-0b3f720.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_03-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_03-128x128-dc21627.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_04-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_04-128x128-2f503c9.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_05-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_05-128x128-3ae5e60.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_06-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_06-128x128-3a2665d.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_07-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_07-128x128-c7d28b9.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Grass_08-128x128",
+    "path": "pack-1/ground-nature/photoreal_grass_08-128x128-8f35e11.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Grass/Photoreal_Grass_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_01-128x128",
+    "path": "pack-1/mixed/photoreal_ice_01-128x128-43c81a3.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_02-128x128",
+    "path": "pack-1/mixed/photoreal_ice_02-128x128-4fab0e2.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_03-128x128",
+    "path": "pack-1/mixed/photoreal_ice_03-128x128-0c197da.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_04-128x128",
+    "path": "pack-1/mixed/photoreal_ice_04-128x128-08cc0d1.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_05-128x128",
+    "path": "pack-1/mixed/photoreal_ice_05-128x128-a8b4c3f.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_06-128x128",
+    "path": "pack-1/mixed/photoreal_ice_06-128x128-d79ebdb.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_07-128x128",
+    "path": "pack-1/mixed/photoreal_ice_07-128x128-9a33acf.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Ice_08-128x128",
+    "path": "pack-1/mixed/photoreal_ice_08-128x128-98684b0.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Ice/Photoreal_Ice_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_01-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_01-128x128-3cfd683.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_02-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_02-128x128-2dbd1c9.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_03-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_03-128x128-a308dad.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_04-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_04-128x128-7e01b27.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_05-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_05-128x128-bc0c80c.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_06-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_06-128x128-776c528.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_07-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_07-128x128-71f6b08.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Metal_08-128x128",
+    "path": "pack-1/metal-industrial/photoreal_metal_08-128x128-b212cd8.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Metal/Photoreal_Metal_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_01-128x128",
+    "path": "pack-1/stone/photoreal_stone_01-128x128-07b3844.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_02-128x128",
+    "path": "pack-1/stone/photoreal_stone_02-128x128-7d552fd.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_03-128x128",
+    "path": "pack-1/stone/photoreal_stone_03-128x128-60939ca.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_04-128x128",
+    "path": "pack-1/stone/photoreal_stone_04-128x128-317425a.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_05-128x128",
+    "path": "pack-1/stone/photoreal_stone_05-128x128-75e934c.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_06-128x128",
+    "path": "pack-1/stone/photoreal_stone_06-128x128-6ce5e1f.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_07-128x128",
+    "path": "pack-1/stone/photoreal_stone_07-128x128-a0e4dc4.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Stone_08-128x128",
+    "path": "pack-1/stone/photoreal_stone_08-128x128-c4eb549.jpg",
+    "category": "stone",
+    "original_path": "128x128/Stone/Photoreal_Stone_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_01-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_01-128x128-5a05b6a.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_02-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_02-128x128-e45eaa9.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_03-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_03-128x128-6f9b486.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_04-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_04-128x128-2d702e5.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_05-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_05-128x128-d64ba42.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_06-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_06-128x128-9f6c351.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_07-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_07-128x128-0b39ce2.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Tile_08-128x128",
+    "path": "pack-1/tiled-floor/photoreal_tile_08-128x128-29a10cf.jpg",
+    "category": "tiled-floor",
+    "original_path": "128x128/Tile/Photoreal_Tile_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_01-128x128",
+    "path": "pack-1/mixed/photoreal_trees_01-128x128-1d3563c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_02-128x128",
+    "path": "pack-1/mixed/photoreal_trees_02-128x128-822ec7d.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_03-128x128",
+    "path": "pack-1/mixed/photoreal_trees_03-128x128-04d0cb6.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_04-128x128",
+    "path": "pack-1/mixed/photoreal_trees_04-128x128-b5ba645.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_05-128x128",
+    "path": "pack-1/mixed/photoreal_trees_05-128x128-b2ed281.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_06-128x128",
+    "path": "pack-1/mixed/photoreal_trees_06-128x128-b31d52e.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_07-128x128",
+    "path": "pack-1/mixed/photoreal_trees_07-128x128-89e3866.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Trees_08-128x128",
+    "path": "pack-1/mixed/photoreal_trees_08-128x128-d6d8321.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Trees/Photoreal_Trees_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_01-128x128",
+    "path": "pack-1/wood/photoreal_wood_01-128x128-10b2043.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_02-128x128",
+    "path": "pack-1/wood/photoreal_wood_02-128x128-a5a0504.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_03-128x128",
+    "path": "pack-1/wood/photoreal_wood_03-128x128-ca975ed.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_04-128x128",
+    "path": "pack-1/wood/photoreal_wood_04-128x128-dce0547.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_05-128x128",
+    "path": "pack-1/wood/photoreal_wood_05-128x128-0e21754.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_06-128x128",
+    "path": "pack-1/wood/photoreal_wood_06-128x128-947533d.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_07-128x128",
+    "path": "pack-1/wood/photoreal_wood_07-128x128-3397b37.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Photoreal_Wood_08-128x128",
+    "path": "pack-1/wood/photoreal_wood_08-128x128-32f874b.jpg",
+    "category": "wood",
+    "original_path": "128x128/Wood/Photoreal_Wood_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_01-128x128",
+    "path": "pack-2/ground-nature/ground_01-128x128-7350774.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_02-128x128",
+    "path": "pack-2/ground-nature/ground_02-128x128-b313ae6.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_03-128x128",
+    "path": "pack-2/ground-nature/ground_03-128x128-e5cc3dd.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_04-128x128",
+    "path": "pack-2/ground-nature/ground_04-128x128-1768e54.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_05-128x128",
+    "path": "pack-2/ground-nature/ground_05-128x128-22a5db0.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_06-128x128",
+    "path": "pack-2/ground-nature/ground_06-128x128-90ee40a.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_07-128x128",
+    "path": "pack-2/ground-nature/ground_07-128x128-d4c3487.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_08-128x128",
+    "path": "pack-2/ground-nature/ground_08-128x128-79a4c5e.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_09-128x128",
+    "path": "pack-2/ground-nature/ground_09-128x128-4f7ceab.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_10-128x128",
+    "path": "pack-2/ground-nature/ground_10-128x128-8c573c2.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_11-128x128",
+    "path": "pack-2/ground-nature/ground_11-128x128-75202d5.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_12-128x128",
+    "path": "pack-2/ground-nature/ground_12-128x128-836dc96.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_13-128x128",
+    "path": "pack-2/ground-nature/ground_13-128x128-772f33a.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_14-128x128",
+    "path": "pack-2/ground-nature/ground_14-128x128-abcccab.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_15-128x128",
+    "path": "pack-2/ground-nature/ground_15-128x128-858047a.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_16-128x128",
+    "path": "pack-2/ground-nature/ground_16-128x128-10e62b8.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_17-128x128",
+    "path": "pack-2/ground-nature/ground_17-128x128-768f9bb.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_18-128x128",
+    "path": "pack-2/ground-nature/ground_18-128x128-fb6f3f5.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_19-128x128",
+    "path": "pack-2/ground-nature/ground_19-128x128-1ccea49.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_20-128x128",
+    "path": "pack-2/ground-nature/ground_20-128x128-bfa7cdd.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_21-128x128",
+    "path": "pack-2/ground-nature/ground_21-128x128-540b05c.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_22-128x128",
+    "path": "pack-2/ground-nature/ground_22-128x128-5414cb1.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_23-128x128",
+    "path": "pack-2/ground-nature/ground_23-128x128-3f7ae36.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Ground_24-128x128",
+    "path": "pack-2/ground-nature/ground_24-128x128-6c6256f.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Ground/Ground_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_01-128x128",
+    "path": "pack-2/mixed/misc_01-128x128-160ac96.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_02-128x128",
+    "path": "pack-2/mixed/misc_02-128x128-ae6ab1c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_03-128x128",
+    "path": "pack-2/mixed/misc_03-128x128-2c120d4.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_04-128x128",
+    "path": "pack-2/mixed/misc_04-128x128-e4b4c19.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_05-128x128",
+    "path": "pack-2/mixed/misc_05-128x128-6bd1b8a.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_06-128x128",
+    "path": "pack-2/mixed/misc_06-128x128-b264efc.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_07-128x128",
+    "path": "pack-2/mixed/misc_07-128x128-dfb96a6.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_08-128x128",
+    "path": "pack-2/mixed/misc_08-128x128-b007d39.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_09-128x128",
+    "path": "pack-2/mixed/misc_09-128x128-1557993.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_10-128x128",
+    "path": "pack-2/mixed/misc_10-128x128-99e2bc1.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_11-128x128",
+    "path": "pack-2/mixed/misc_11-128x128-4f187be.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_12-128x128",
+    "path": "pack-2/mixed/misc_12-128x128-3a61fbd.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_13-128x128",
+    "path": "pack-2/mixed/misc_13-128x128-845fbd2.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_14-128x128",
+    "path": "pack-2/mixed/misc_14-128x128-62b0ab7.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_15-128x128",
+    "path": "pack-2/mixed/misc_15-128x128-d9bcaac.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_16-128x128",
+    "path": "pack-2/mixed/misc_16-128x128-da3b191.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_17-128x128",
+    "path": "pack-2/mixed/misc_17-128x128-026f819.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_18-128x128",
+    "path": "pack-2/mixed/misc_18-128x128-0f1690c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_19-128x128",
+    "path": "pack-2/mixed/misc_19-128x128-0b090be.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_20-128x128",
+    "path": "pack-2/mixed/misc_20-128x128-a94b2e4.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_21-128x128",
+    "path": "pack-2/mixed/misc_21-128x128-d9e07bd.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_22-128x128",
+    "path": "pack-2/mixed/misc_22-128x128-103a56b.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_23-128x128",
+    "path": "pack-2/mixed/misc_23-128x128-0d004c8.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Misc_24-128x128",
+    "path": "pack-2/mixed/misc_24-128x128-ce21916.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Misc/Misc_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_01-128x128",
+    "path": "pack-2/stone/pebbles_01-128x128-00cbcfd.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_02-128x128",
+    "path": "pack-2/stone/pebbles_02-128x128-dc2637f.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_03-128x128",
+    "path": "pack-2/stone/pebbles_03-128x128-a0ca9fb.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_04-128x128",
+    "path": "pack-2/stone/pebbles_04-128x128-dbfed3a.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_05-128x128",
+    "path": "pack-2/stone/pebbles_05-128x128-4e4ae31.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_06-128x128",
+    "path": "pack-2/stone/pebbles_06-128x128-4ee70cf.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_07-128x128",
+    "path": "pack-2/stone/pebbles_07-128x128-7be54ea.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_08-128x128",
+    "path": "pack-2/stone/pebbles_08-128x128-2b927e8.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_09-128x128",
+    "path": "pack-2/stone/pebbles_09-128x128-51119c3.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_10-128x128",
+    "path": "pack-2/stone/pebbles_10-128x128-0299567.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_11-128x128",
+    "path": "pack-2/stone/pebbles_11-128x128-1394802.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_12-128x128",
+    "path": "pack-2/stone/pebbles_12-128x128-2f280ea.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_13-128x128",
+    "path": "pack-2/stone/pebbles_13-128x128-9990281.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_14-128x128",
+    "path": "pack-2/stone/pebbles_14-128x128-43fc6b0.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_15-128x128",
+    "path": "pack-2/stone/pebbles_15-128x128-10598a8.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_16-128x128",
+    "path": "pack-2/stone/pebbles_16-128x128-f3f0ab1.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_17-128x128",
+    "path": "pack-2/stone/pebbles_17-128x128-927d20d.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_18-128x128",
+    "path": "pack-2/stone/pebbles_18-128x128-fccd94c.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_19-128x128",
+    "path": "pack-2/stone/pebbles_19-128x128-0929f13.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_20-128x128",
+    "path": "pack-2/stone/pebbles_20-128x128-02c5878.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_21-128x128",
+    "path": "pack-2/stone/pebbles_21-128x128-c60b14d.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_22-128x128",
+    "path": "pack-2/stone/pebbles_22-128x128-643ad16.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_23-128x128",
+    "path": "pack-2/stone/pebbles_23-128x128-d830feb.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Pebbles_24-128x128",
+    "path": "pack-2/stone/pebbles_24-128x128-7506131.jpg",
+    "category": "stone",
+    "original_path": "128x128/Pebbles/Pebbles_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_01-128x128",
+    "path": "pack-2/ground-nature/plant_01-128x128-418d890.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_02-128x128",
+    "path": "pack-2/ground-nature/plant_02-128x128-0b3c8a2.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_03-128x128",
+    "path": "pack-2/ground-nature/plant_03-128x128-c95a201.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_04-128x128",
+    "path": "pack-2/ground-nature/plant_04-128x128-51f5279.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_05-128x128",
+    "path": "pack-2/ground-nature/plant_05-128x128-7e09482.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_06-128x128",
+    "path": "pack-2/ground-nature/plant_06-128x128-9eed866.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_07-128x128",
+    "path": "pack-2/ground-nature/plant_07-128x128-d0d8655.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_08-128x128",
+    "path": "pack-2/ground-nature/plant_08-128x128-a0d32ef.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_09-128x128",
+    "path": "pack-2/ground-nature/plant_09-128x128-0608d34.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_10-128x128",
+    "path": "pack-2/ground-nature/plant_10-128x128-ac707c7.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_11-128x128",
+    "path": "pack-2/ground-nature/plant_11-128x128-0822166.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_12-128x128",
+    "path": "pack-2/ground-nature/plant_12-128x128-ec705c2.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_13-128x128",
+    "path": "pack-2/ground-nature/plant_13-128x128-093fac2.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_14-128x128",
+    "path": "pack-2/ground-nature/plant_14-128x128-f899fe8.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_15-128x128",
+    "path": "pack-2/ground-nature/plant_15-128x128-22793b5.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_16-128x128",
+    "path": "pack-2/ground-nature/plant_16-128x128-7170f5f.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_17-128x128",
+    "path": "pack-2/ground-nature/plant_17-128x128-7a5437a.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_18-128x128",
+    "path": "pack-2/ground-nature/plant_18-128x128-eb5f4fb.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_19-128x128",
+    "path": "pack-2/ground-nature/plant_19-128x128-c1b84c6.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_20-128x128",
+    "path": "pack-2/ground-nature/plant_20-128x128-402aff8.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_21-128x128",
+    "path": "pack-2/ground-nature/plant_21-128x128-9b16ad8.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_22-128x128",
+    "path": "pack-2/ground-nature/plant_22-128x128-e202f97.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_23-128x128",
+    "path": "pack-2/ground-nature/plant_23-128x128-8677277.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Plant_24-128x128",
+    "path": "pack-2/ground-nature/plant_24-128x128-0664f57.jpg",
+    "category": "ground-nature",
+    "original_path": "128x128/Plant/Plant_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_01-128x128",
+    "path": "pack-2/roof/roof_01-128x128-e2f6974.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_02-128x128",
+    "path": "pack-2/roof/roof_02-128x128-7cdc721.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_03-128x128",
+    "path": "pack-2/roof/roof_03-128x128-877ae69.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_04-128x128",
+    "path": "pack-2/roof/roof_04-128x128-2061591.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_05-128x128",
+    "path": "pack-2/roof/roof_05-128x128-ff2cfb9.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_06-128x128",
+    "path": "pack-2/roof/roof_06-128x128-9aeb86c.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_07-128x128",
+    "path": "pack-2/roof/roof_07-128x128-0093446.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_08-128x128",
+    "path": "pack-2/roof/roof_08-128x128-b1a43b2.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_09-128x128",
+    "path": "pack-2/roof/roof_09-128x128-dd2ff69.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_10-128x128",
+    "path": "pack-2/roof/roof_10-128x128-e110ed2.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_11-128x128",
+    "path": "pack-2/roof/roof_11-128x128-3f2dd10.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_12-128x128",
+    "path": "pack-2/roof/roof_12-128x128-ca435af.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_13-128x128",
+    "path": "pack-2/roof/roof_13-128x128-e8a5dd1.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_14-128x128",
+    "path": "pack-2/roof/roof_14-128x128-912a0bf.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_15-128x128",
+    "path": "pack-2/roof/roof_15-128x128-430ce63.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_16-128x128",
+    "path": "pack-2/roof/roof_16-128x128-c495e65.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_17-128x128",
+    "path": "pack-2/roof/roof_17-128x128-156923f.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_18-128x128",
+    "path": "pack-2/roof/roof_18-128x128-0742694.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_19-128x128",
+    "path": "pack-2/roof/roof_19-128x128-36ea421.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_20-128x128",
+    "path": "pack-2/roof/roof_20-128x128-bbe4d31.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_21-128x128",
+    "path": "pack-2/roof/roof_21-128x128-547eeba.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_22-128x128",
+    "path": "pack-2/roof/roof_22-128x128-dd798e1.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_23-128x128",
+    "path": "pack-2/roof/roof_23-128x128-a446a6b.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Roof_24-128x128",
+    "path": "pack-2/roof/roof_24-128x128-62bcc16.jpg",
+    "category": "roof",
+    "original_path": "128x128/Roof/Roof_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_01-128x128",
+    "path": "pack-2/metal-industrial/rust_01-128x128-9faba8e.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_02-128x128",
+    "path": "pack-2/metal-industrial/rust_02-128x128-87cc2f0.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_03-128x128",
+    "path": "pack-2/metal-industrial/rust_03-128x128-1ab4fe0.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_04-128x128",
+    "path": "pack-2/metal-industrial/rust_04-128x128-d7a0a2d.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_05-128x128",
+    "path": "pack-2/metal-industrial/rust_05-128x128-8b5eb59.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_06-128x128",
+    "path": "pack-2/metal-industrial/rust_06-128x128-0cb3632.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_07-128x128",
+    "path": "pack-2/metal-industrial/rust_07-128x128-3fdf589.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_08-128x128",
+    "path": "pack-2/metal-industrial/rust_08-128x128-11e8c46.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_09-128x128",
+    "path": "pack-2/metal-industrial/rust_09-128x128-004e1a6.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_10-128x128",
+    "path": "pack-2/metal-industrial/rust_10-128x128-8928c97.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_11-128x128",
+    "path": "pack-2/metal-industrial/rust_11-128x128-9d60f49.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_12-128x128",
+    "path": "pack-2/metal-industrial/rust_12-128x128-5d0a220.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_13-128x128",
+    "path": "pack-2/metal-industrial/rust_13-128x128-a182f4a.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_14-128x128",
+    "path": "pack-2/metal-industrial/rust_14-128x128-0f3fc34.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_15-128x128",
+    "path": "pack-2/metal-industrial/rust_15-128x128-5a2f4e5.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_16-128x128",
+    "path": "pack-2/metal-industrial/rust_16-128x128-721be48.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_17-128x128",
+    "path": "pack-2/metal-industrial/rust_17-128x128-137e806.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_18-128x128",
+    "path": "pack-2/metal-industrial/rust_18-128x128-c58fbda.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_19-128x128",
+    "path": "pack-2/metal-industrial/rust_19-128x128-8c63e4b.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_20-128x128",
+    "path": "pack-2/metal-industrial/rust_20-128x128-5f69599.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_21-128x128",
+    "path": "pack-2/metal-industrial/rust_21-128x128-0df6d36.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_22-128x128",
+    "path": "pack-2/metal-industrial/rust_22-128x128-c5663d4.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_23-128x128",
+    "path": "pack-2/metal-industrial/rust_23-128x128-37bebd9.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Rust_24-128x128",
+    "path": "pack-2/metal-industrial/rust_24-128x128-68e2212.jpg",
+    "category": "metal-industrial",
+    "original_path": "128x128/Rust/Rust_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_01-128x128",
+    "path": "pack-2/brick-wall/wall_01-128x128-9db7a3a.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_02-128x128",
+    "path": "pack-2/brick-wall/wall_02-128x128-ff32a4d.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_03-128x128",
+    "path": "pack-2/brick-wall/wall_03-128x128-cf09913.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_04-128x128",
+    "path": "pack-2/brick-wall/wall_04-128x128-dbf88da.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_05-128x128",
+    "path": "pack-2/brick-wall/wall_05-128x128-168c6c0.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_06-128x128",
+    "path": "pack-2/brick-wall/wall_06-128x128-b24745b.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_07-128x128",
+    "path": "pack-2/brick-wall/wall_07-128x128-9908f0c.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_08-128x128",
+    "path": "pack-2/brick-wall/wall_08-128x128-e32c3a2.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_09-128x128",
+    "path": "pack-2/brick-wall/wall_09-128x128-f61a8b7.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_10-128x128",
+    "path": "pack-2/brick-wall/wall_10-128x128-7a063a6.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_11-128x128",
+    "path": "pack-2/brick-wall/wall_11-128x128-a2bb18e.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_12-128x128",
+    "path": "pack-2/brick-wall/wall_12-128x128-5cfe03e.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_13-128x128",
+    "path": "pack-2/brick-wall/wall_13-128x128-3004d72.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_14-128x128",
+    "path": "pack-2/brick-wall/wall_14-128x128-09a6b47.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_15-128x128",
+    "path": "pack-2/brick-wall/wall_15-128x128-e536567.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_16-128x128",
+    "path": "pack-2/brick-wall/wall_16-128x128-114659c.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_17-128x128",
+    "path": "pack-2/brick-wall/wall_17-128x128-142e042.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_18-128x128",
+    "path": "pack-2/brick-wall/wall_18-128x128-207f903.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_19-128x128",
+    "path": "pack-2/brick-wall/wall_19-128x128-88a69ac.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_20-128x128",
+    "path": "pack-2/brick-wall/wall_20-128x128-38ad203.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_21-128x128",
+    "path": "pack-2/brick-wall/wall_21-128x128-6ce3dcb.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_22-128x128",
+    "path": "pack-2/brick-wall/wall_22-128x128-026e3c0.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_23-128x128",
+    "path": "pack-2/brick-wall/wall_23-128x128-039776e.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Wall_24-128x128",
+    "path": "pack-2/brick-wall/wall_24-128x128-3348d41.jpg",
+    "category": "brick-wall",
+    "original_path": "128x128/Wall/Wall_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_01-128x128",
+    "path": "pack-2/mixed/woven_01-128x128-2848884.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_01-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_02-128x128",
+    "path": "pack-2/mixed/woven_02-128x128-24b50b9.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_02-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_03-128x128",
+    "path": "pack-2/mixed/woven_03-128x128-f70e7b6.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_03-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_04-128x128",
+    "path": "pack-2/mixed/woven_04-128x128-d4172ec.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_04-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_05-128x128",
+    "path": "pack-2/mixed/woven_05-128x128-240a1d1.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_05-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_06-128x128",
+    "path": "pack-2/mixed/woven_06-128x128-3c48f32.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_06-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_07-128x128",
+    "path": "pack-2/mixed/woven_07-128x128-5da2f24.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_07-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_08-128x128",
+    "path": "pack-2/mixed/woven_08-128x128-afa0de0.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_08-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_09-128x128",
+    "path": "pack-2/mixed/woven_09-128x128-0b325d0.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_09-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_10-128x128",
+    "path": "pack-2/mixed/woven_10-128x128-709bd0b.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_10-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_11-128x128",
+    "path": "pack-2/mixed/woven_11-128x128-c803454.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_11-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_12-128x128",
+    "path": "pack-2/mixed/woven_12-128x128-ccc866d.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_12-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_13-128x128",
+    "path": "pack-2/mixed/woven_13-128x128-e62c2e5.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_13-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_14-128x128",
+    "path": "pack-2/mixed/woven_14-128x128-f9d839c.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_14-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_15-128x128",
+    "path": "pack-2/mixed/woven_15-128x128-54e3e13.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_15-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_16-128x128",
+    "path": "pack-2/mixed/woven_16-128x128-c975278.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_16-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_17-128x128",
+    "path": "pack-2/mixed/woven_17-128x128-b1fbbcc.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_17-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_18-128x128",
+    "path": "pack-2/mixed/woven_18-128x128-e529b8f.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_18-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_19-128x128",
+    "path": "pack-2/mixed/woven_19-128x128-b0e8b5d.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_19-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_20-128x128",
+    "path": "pack-2/mixed/woven_20-128x128-66e95ca.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_20-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_21-128x128",
+    "path": "pack-2/mixed/woven_21-128x128-f8f38d2.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_21-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_22-128x128",
+    "path": "pack-2/mixed/woven_22-128x128-d69aea1.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_22-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_23-128x128",
+    "path": "pack-2/mixed/woven_23-128x128-a0bcb19.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_23-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  },
+  {
+    "title": "Woven_24-128x128",
+    "path": "pack-2/mixed/woven_24-128x128-01712b1.jpg",
+    "category": "mixed",
+    "original_path": "128x128/Woven/Woven_24-128x128.png",
+    "creator": "Screaming Brain Studios",
+    "license": "CC0 1.0",
+    "source": "https://screamingbrainstudios.itch.io/photorealistic-texture-pack-2",
+    "size": [
+      128,
+      128
+    ]
+  }
+]

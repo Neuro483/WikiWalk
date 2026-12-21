@@ -1,0 +1,34 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Gravel Floor 02",
+  "id": "gravel_floor_02",
+  "author": "Jenelle van Heerden, Dimitrios Savva",
+  "source": "https://polyhaven.com/a/gravel_floor_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "gravel",
+    "rough",
+    "rocks",
+    "gravelly",
+    "gravelly ground",
+    "driveway gravel",
+    "driveway",
+    "stones",
+    "coarse",
+    "gray",
+    "driveway stones",
+    "stony",
+    "outdoors"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/gravel_floor_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

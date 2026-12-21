@@ -1,0 +1,32 @@
+{
+  "category": "02-Cobbles-Paving",
+  "title": "Mossy Cobblestone",
+  "id": "mossy_cobblestone",
+  "author": "Sơn Nguyễn",
+  "source": "https://polyhaven.com/a/mossy_cobblestone",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "outdoor",
+    "man made",
+    "cobblestone",
+    "weathered",
+    "stone",
+    "earthy",
+    "moss",
+    "walkway",
+    "stonework",
+    "outdoor flooring",
+    "pathway"
+  ],
+  "local": [
+    {
+      "path": "02-Cobbles-Paving/mossy_cobblestone/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_cobblestone/mossy_cobblestone_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

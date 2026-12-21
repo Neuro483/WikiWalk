@@ -1,0 +1,37 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Wood Table Worn",
+  "id": "wood_table_worn",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/wood_table_worn",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "wood",
+    "dirty",
+    "raw wood",
+    "rough",
+    "planks",
+    "table",
+    "worn",
+    "old",
+    "damaged",
+    "discolored",
+    "stained",
+    "brown",
+    "dry",
+    "furniture",
+    "grain",
+    "scratched"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/wood_table_worn/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Gravel Concrete 03",
+  "id": "gravel_concrete_03",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/gravel_concrete_03",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "man made",
+    "concrete",
+    "plaster-concrete",
+    "rough",
+    "weathered",
+    "old",
+    "urban",
+    "sidewalk",
+    "gravel",
+    "coarse",
+    "rough  ",
+    "pavement",
+    "exterior",
+    "gritty"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/gravel_concrete_03/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_concrete_03/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_concrete_03/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

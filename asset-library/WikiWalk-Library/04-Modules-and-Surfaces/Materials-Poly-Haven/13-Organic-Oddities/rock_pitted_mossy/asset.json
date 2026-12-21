@@ -1,0 +1,37 @@
+{
+  "category": "13-Organic-Oddities",
+  "title": "Rock Pitted Mossy",
+  "id": "rock_pitted_mossy",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/rock_pitted_mossy",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "rock",
+    "terrain",
+    "natural",
+    "sandstone",
+    "cracked",
+    "weathered",
+    "rock face",
+    "boulder",
+    "red",
+    "discolored",
+    "eroded",
+    "moss",
+    "stone",
+    "uneven",
+    "rough",
+    "orange"
+  ],
+  "local": [
+    {
+      "path": "13-Organic-Oddities/rock_pitted_mossy/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_pitted_mossy/rock_pitted_mossy_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Rocks Ground 01",
+  "id": "rocks_ground_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rocks_ground_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "rock",
+    "collection: verdant_trail",
+    "rough",
+    "cracked",
+    "stones"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/rocks_ground_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_01/rocks_ground_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

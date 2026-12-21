@@ -1,0 +1,29 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Wood Planks Dirt",
+  "id": "wood_planks_dirt",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/wood_planks_dirt",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "wall",
+    "man made",
+    "outdoor",
+    "indoor",
+    "clean",
+    "planks",
+    "even",
+    "weathered"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/wood_planks_dirt/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_dirt/wood_planks_dirt_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

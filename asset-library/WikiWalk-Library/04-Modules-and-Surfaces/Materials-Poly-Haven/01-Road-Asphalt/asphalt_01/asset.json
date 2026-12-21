@@ -1,0 +1,43 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Asphalt 01",
+  "id": "asphalt_01",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/asphalt_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "asphalt",
+    "floor",
+    "outdoor",
+    "road",
+    "rough",
+    "dirty",
+    "worn"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/asphalt_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_01/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_01/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

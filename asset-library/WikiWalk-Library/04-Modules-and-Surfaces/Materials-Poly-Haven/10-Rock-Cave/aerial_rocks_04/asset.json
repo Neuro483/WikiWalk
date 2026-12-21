@@ -1,0 +1,47 @@
+{
+  "category": "10-Rock-Cave",
+  "title": "Aerial Rocks 04",
+  "id": "aerial_rocks_04",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/aerial_rocks_04",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "outdoor",
+    "natural",
+    "rock",
+    "aerial",
+    "rough",
+    "rocks",
+    "moss",
+    "cliff",
+    "rock face",
+    "cave"
+  ],
+  "local": [
+    {
+      "path": "10-Rock-Cave/aerial_rocks_04/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "10-Rock-Cave/aerial_rocks_04/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "10-Rock-Cave/aerial_rocks_04/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

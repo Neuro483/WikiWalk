@@ -1,0 +1,35 @@
+{
+  "category": "10-Rock-Cave",
+  "title": "Rocks Ground 02",
+  "id": "rocks_ground_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rocks_ground_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "rock",
+    "rough",
+    "mud",
+    "stones",
+    "uneven",
+    "rocks",
+    "scattered rocks",
+    "gravel",
+    "dirt",
+    "exposed rock",
+    "earthy",
+    "soil"
+  ],
+  "local": [
+    {
+      "path": "10-Rock-Cave/rocks_ground_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_02/rocks_ground_02_col_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

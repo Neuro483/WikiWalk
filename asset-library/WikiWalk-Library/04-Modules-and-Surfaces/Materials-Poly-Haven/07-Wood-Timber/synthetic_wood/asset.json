@@ -1,0 +1,29 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Synthetic Wood",
+  "id": "synthetic_wood",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/synthetic_wood",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "wall",
+    "wood",
+    "outdoor",
+    "planks",
+    "wooden",
+    "brown",
+    "flat",
+    "square"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/synthetic_wood/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/synthetic_wood/synthetic_wood_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

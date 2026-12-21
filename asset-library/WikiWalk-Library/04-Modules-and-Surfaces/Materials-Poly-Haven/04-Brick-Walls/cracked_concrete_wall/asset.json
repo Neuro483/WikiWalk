@@ -1,0 +1,55 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Cracked Concrete Wall",
+  "id": "cracked_concrete_wall",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/cracked_concrete_wall",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "wall",
+    "dirty",
+    "brick",
+    "plaster-concrete",
+    "plaster",
+    "rough",
+    "uneven",
+    "old",
+    "weathered",
+    "worn",
+    "discolored",
+    "cracked",
+    "chipped",
+    "stained",
+    "beige",
+    "painted",
+    "dry"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/cracked_concrete_wall/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/cracked_concrete_wall/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "04-Brick-Walls/cracked_concrete_wall/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

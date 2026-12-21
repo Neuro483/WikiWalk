@@ -1,0 +1,46 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Rusty Metal 02",
+  "id": "rusty_metal_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rusty_metal_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "man made",
+    "dirty",
+    "wall",
+    "indoor",
+    "outdoor",
+    "rust",
+    "old",
+    "weathered",
+    "painted"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/rusty_metal_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/rusty_metal_02/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/rusty_metal_02/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

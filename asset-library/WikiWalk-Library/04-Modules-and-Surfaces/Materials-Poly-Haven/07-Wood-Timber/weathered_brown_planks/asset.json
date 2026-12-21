@@ -1,0 +1,37 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Weathered Brown Planks",
+  "id": "weathered_brown_planks",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/weathered_brown_planks",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "wood",
+    "dirty",
+    "wall",
+    "outdoor",
+    "floor",
+    "planks",
+    "old",
+    "worn",
+    "brown",
+    "maroon",
+    "painted",
+    "chipped",
+    "damaged",
+    "aged",
+    "stained",
+    "discolored"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/weathered_brown_planks/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

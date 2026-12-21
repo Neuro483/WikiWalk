@@ -1,0 +1,46 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Green Metal Rust",
+  "id": "green_metal_rust",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/green_metal_rust",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "outdoor",
+    "indoor",
+    "man made",
+    "dirty",
+    "painted",
+    "ship",
+    "tank",
+    "industrial",
+    "canister"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/green_metal_rust/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/green_metal_rust/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/green_metal_rust/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

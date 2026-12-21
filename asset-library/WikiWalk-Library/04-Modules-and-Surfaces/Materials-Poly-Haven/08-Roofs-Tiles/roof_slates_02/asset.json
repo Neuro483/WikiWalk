@@ -1,0 +1,36 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Roof Slates 02",
+  "id": "roof_slates_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/roof_slates_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "man made",
+    "outdoor",
+    "slates",
+    "uneven",
+    "old",
+    "tiles",
+    "weathered",
+    "discolored",
+    "slate roofing",
+    "slate",
+    "roofing material",
+    "roof",
+    "tile roofing",
+    "housing material",
+    "flat tiles"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/roof_slates_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_02/roof_slates_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

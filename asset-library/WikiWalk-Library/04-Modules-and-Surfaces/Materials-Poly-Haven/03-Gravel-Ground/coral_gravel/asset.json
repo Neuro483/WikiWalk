@@ -1,0 +1,29 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Coral Gravel",
+  "id": "coral_gravel",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/coral_gravel",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "outdoor",
+    "rock",
+    "natural",
+    "gravel",
+    "coral",
+    "ground",
+    "stones",
+    "costal"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/coral_gravel/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_gravel/coral_gravel_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

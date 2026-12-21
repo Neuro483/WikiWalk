@@ -1,0 +1,31 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Castle Brick 02 Red",
+  "id": "castle_brick_02_red",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/castle_brick_02_red",
+  "license": "CC0 1.0",
+  "tags": [
+    "brick",
+    "outdoor",
+    "man made",
+    "wall",
+    "dirty",
+    "rough",
+    "red",
+    "sewer",
+    "damp",
+    "old",
+    "uneven"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/castle_brick_02_red/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_brick_02_red/castle_brick_02_red_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "category": "02-Cobbles-Paving",
+  "title": "Floor Pattern 01",
+  "id": "floor_pattern_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/floor_pattern_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "road",
+    "outdoor",
+    "man made",
+    "dirty",
+    "cobblestone",
+    "moss",
+    "castle",
+    "fort",
+    "pavement"
+  ],
+  "local": [
+    {
+      "path": "02-Cobbles-Paving/floor_pattern_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_pattern_01/floor_pattern_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Oak Veneer 01",
+  "id": "oak_veneer_01",
+  "author": "Jenelle van Heerden",
+  "source": "https://polyhaven.com/a/oak_veneer_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "raw wood",
+    "natural",
+    "veneer",
+    "oak",
+    "grain",
+    "wood grain",
+    "natural wood",
+    "road"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/oak_veneer_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/oak_veneer_01/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/oak_veneer_01/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

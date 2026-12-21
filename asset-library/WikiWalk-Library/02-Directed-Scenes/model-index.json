@@ -1,0 +1,212 @@
+[
+  {
+    "file": "Models/Building-blocks/stone_archway.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/stone_archway_top.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/stone_floor_1x1.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/stone_floor_2x2.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/stone_square_1m.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/stone_square_cornered.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/plaster_wall_stone_base.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/plaster_wall_stone_base_cornered.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/plaster_wall_half.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/wooden_floor_2x2.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/wood_support_beam.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Building-blocks/wood_support_metal_ring.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/stairs_stone_stone.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/stairs_stone_stone_corner.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/stairs_wood_wood_large.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/stairs_wood_stone_corner.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/door_stone_metal_grate.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/door_stone_double.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/door_wood_rounded.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/window_round.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/window_rounded.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/overhang_wood.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/chimney_large.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/flower_box.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Decorations/vine_corner.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Roofs/roof_red.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Roofs/roof_red_dormer_window.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Roofs/roof_blue_corner.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Roofs/roof_blue_stickout_large.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/market_stall_blue.glb",
+    "meshes": 1,
+    "images": 2,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/barrel_open.glb",
+    "meshes": 1,
+    "images": 2,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/crate_apples_angled.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/jutesack_open.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/terracotta_vase_open.glb",
+    "meshes": 1,
+    "images": 1,
+    "animations": 0
+  },
+  {
+    "file": "Models/Market/table_prebuild.glb",
+    "meshes": 1,
+    "images": 2,
+    "animations": 0
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Rocks Ground 05",
+  "id": "rocks_ground_05",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rocks_ground_05",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "outdoor",
+    "rock",
+    "natural",
+    "rough",
+    "gravel",
+    "dirt",
+    "rocky",
+    "soil",
+    "uneven",
+    "stony",
+    "dry",
+    "pebbles",
+    "stones"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/rocks_ground_05/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_05/rocks_ground_05_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

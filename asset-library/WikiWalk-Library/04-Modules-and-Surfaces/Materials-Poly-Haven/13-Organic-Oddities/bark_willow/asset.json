@@ -1,0 +1,50 @@
+{
+  "category": "13-Organic-Oddities",
+  "title": "Bark Willow",
+  "id": "bark_willow",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "source": "https://polyhaven.com/a/bark_willow",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "natural",
+    "bark",
+    "wood",
+    "willow",
+    "tree",
+    "forest",
+    "nature",
+    "brown",
+    "uneven",
+    "sallow",
+    "osier",
+    "old",
+    "woodland"
+  ],
+  "local": [
+    {
+      "path": "13-Organic-Oddities/bark_willow/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "13-Organic-Oddities/bark_willow/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "13-Organic-Oddities/bark_willow/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

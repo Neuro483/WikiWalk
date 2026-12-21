@@ -1,0 +1,36 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Red Mud Stones",
+  "id": "red_mud_stones",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/red_mud_stones",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "outdoor",
+    "natural",
+    "mud",
+    "dirt",
+    "flat",
+    "dry",
+    "rocks",
+    "compact soil",
+    "organic debris",
+    "roots",
+    "gothic",
+    "soil",
+    "cracked",
+    "earthy",
+    "plant debris"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/red_mud_stones/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_mud_stones/red_mud_stones_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Rock Ground 02",
+  "id": "rock_ground_02",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/rock_ground_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "rock",
+    "outdoor",
+    "rough",
+    "broken",
+    "gravel",
+    "ground",
+    "scattered plants ",
+    "stones",
+    "loose stones",
+    "dirt",
+    "sand",
+    "rocks",
+    "scattered rocks"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/rock_ground_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_ground_02/rock_ground_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "category": "05-Concrete-Plaster",
+  "title": "Plaster Grey 04",
+  "id": "plaster_grey_04",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/plaster_grey_04",
+  "license": "CC0 1.0",
+  "tags": [
+    "plaster-concrete",
+    "wall",
+    "man made",
+    "clean",
+    "outdoor",
+    "indoor",
+    "rough",
+    "even",
+    "plastered"
+  ],
+  "local": [
+    {
+      "path": "05-Concrete-Plaster/plaster_grey_04/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

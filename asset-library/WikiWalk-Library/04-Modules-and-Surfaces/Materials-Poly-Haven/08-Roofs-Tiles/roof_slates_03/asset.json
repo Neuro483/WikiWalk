@@ -1,0 +1,51 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Roof Slates 03",
+  "id": "roof_slates_03",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/roof_slates_03",
+  "license": "CC0 1.0",
+  "tags": [
+    "roofing",
+    "man made",
+    "outdoor",
+    "clean",
+    "slates",
+    "even",
+    "tiles",
+    "slate",
+    "roof tiles",
+    "overlapping",
+    "roofing material",
+    "aged",
+    "durable roofing",
+    "slate roofing",
+    "traditional roof tiles"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/roof_slates_03/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/roof_slates_03/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "08-Roofs-Tiles/roof_slates_03/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

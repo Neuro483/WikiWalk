@@ -1,0 +1,5255 @@
+[
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Aerial Asphalt 01",
+    "id": "aerial_asphalt_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/aerial_asphalt_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "asphalt",
+      "outdoor",
+      "floor",
+      "road",
+      "man made",
+      "aerial",
+      "flat",
+      "cracked"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/aerial_asphalt_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/aerial_asphalt_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/aerial_asphalt_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_asphalt_01/aerial_asphalt_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt 01",
+    "id": "asphalt_01",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/asphalt_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "asphalt",
+      "floor",
+      "outdoor",
+      "road",
+      "rough",
+      "dirty",
+      "worn"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_01/asphalt_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt Pit Lane",
+    "id": "asphalt_pit_lane",
+    "author": "Dimitrios Savva",
+    "source": "https://polyhaven.com/a/asphalt_pit_lane",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "asphalt",
+      "road",
+      "asphalt road",
+      "roadway",
+      "tarmac road",
+      "race track",
+      "pit lane"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_pit_lane/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_pit_lane/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_pit_lane/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt Track",
+    "id": "asphalt_track",
+    "author": "Dimitrios Savva",
+    "source": "https://polyhaven.com/a/asphalt_track",
+    "license": "CC0 1.0",
+    "tags": [
+      "asphalt",
+      "track",
+      "racing",
+      "road",
+      "speedway",
+      "asphalt road",
+      "race track",
+      "tarmac road"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_track/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_track/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "01-Road-Asphalt/asphalt_track/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt 06",
+    "id": "asphalt_06",
+    "author": "Jan Martens",
+    "source": "https://polyhaven.com/a/asphalt_06",
+    "license": "CC0 1.0",
+    "tags": [
+      "asphalt",
+      "outdoor",
+      "floor",
+      "road",
+      "rough",
+      "dirty",
+      "scuffed",
+      "driveway texture",
+      "sidewalk",
+      "hard surface",
+      "handmade",
+      "raw"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_06/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_06/asphalt_06_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Clean Asphalt",
+    "id": "clean_asphalt",
+    "author": "Dimitrios Savva",
+    "source": "https://polyhaven.com/a/clean_asphalt",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "asphalt",
+      "rough",
+      "grey",
+      "gray",
+      "course",
+      "gritty",
+      "fine-grained",
+      "road",
+      "asphalt road",
+      "roadway",
+      "tarmac road",
+      "tar",
+      "scratches",
+      "racing",
+      "bitumen",
+      "speedway",
+      "race track",
+      "pit lane"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/clean_asphalt/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt Floor",
+    "id": "asphalt_floor",
+    "author": "eye-candy.xyz",
+    "source": "https://polyhaven.com/a/asphalt_floor",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "clean",
+      "concrete",
+      "road",
+      "asphalt",
+      "plaster-concrete",
+      "flat",
+      "brown",
+      "even",
+      "dry",
+      "smooth",
+      "ground"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_floor/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_floor/asphalt_floor_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Gravel Road",
+    "id": "gravel_road",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/gravel_road",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "road",
+      "asphalt",
+      "dirty",
+      "man made",
+      "old",
+      "worn",
+      "rough",
+      "aged",
+      "stone",
+      "gravel",
+      "gravelly",
+      "gravelly texture",
+      "gravelly ground",
+      "driveway",
+      "driveway gravel",
+      "pebbly",
+      "gritty texture"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/gravel_road/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Snow Floor",
+    "id": "snow_floor",
+    "author": "eye-candy.xyz",
+    "source": "https://polyhaven.com/a/snow_floor",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "floor",
+      "snow",
+      "asphalt",
+      "rough"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/snow_floor/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_floor/snow_floor_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Asphalt Snow",
+    "id": "asphalt_snow",
+    "author": "eye-candy.xyz",
+    "source": "https://polyhaven.com/a/asphalt_snow",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "asphalt",
+      "snow",
+      "rough",
+      "road",
+      "urban",
+      "floor"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/asphalt_snow/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_snow/asphalt_snow_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Cobblestone Embedded Asphalt",
+    "id": "cobblestone_embedded_asphalt",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "asphalt",
+      "rocks",
+      "rocky",
+      "stone",
+      "coarse",
+      "gravelly",
+      "gravelly ground",
+      "gritty texture",
+      "rough",
+      "gravelly texture",
+      "rugged"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/cobblestone_embedded_asphalt/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_embedded_asphalt/cobblestone_embedded_asphalt_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "01-Road-Asphalt",
+    "title": "Worn Asphalt",
+    "id": "worn_asphalt",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "asphalt",
+      "asphalt road",
+      "petals",
+      "plant debris",
+      "outdoor",
+      "cracked",
+      "driveway",
+      "sticks",
+      "twigs",
+      "leaf litter",
+      "worn",
+      "coarse",
+      "gritty",
+      "gravelly"
+    ],
+    "local": [
+      {
+        "path": "01-Road-Asphalt/worn_asphalt/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone Floor 04",
+    "id": "cobblestone_floor_04",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "outdoor",
+      "dirty",
+      "man made",
+      "cobblestone",
+      "moss",
+      "damp",
+      "wet"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_04/cobblestone_floor_04_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_04/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_04/cobblestone_floor_04_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_04/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_04/cobblestone_floor_04_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Hexagonal Concrete Paving",
+    "id": "hexagonal_concrete_paving",
+    "author": "Stephan Seeliger",
+    "source": "https://polyhaven.com/a/hexagonal_concrete_paving",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "floor",
+      "concrete",
+      "plaster-concrete",
+      "hexagon",
+      "tiles",
+      "bricks",
+      "pavement",
+      "paving",
+      "courtyard"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/hexagonal_concrete_paving/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hexagonal_concrete_paving/hexagonal_concrete_paving_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/hexagonal_concrete_paving/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hexagonal_concrete_paving/hexagonal_concrete_paving_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/hexagonal_concrete_paving/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hexagonal_concrete_paving/hexagonal_concrete_paving_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Grassy Cobblestone",
+    "id": "grassy_cobblestone",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/grassy_cobblestone",
+    "license": "CC0 1.0",
+    "tags": [
+      "natural",
+      "sand",
+      "outdoor",
+      "floor",
+      "cobblestone",
+      "ground",
+      "dirt",
+      "rock",
+      "grass",
+      "dirty",
+      "path",
+      "trampled",
+      "pathway"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/grassy_cobblestone/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/grassy_cobblestone/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/grassy_cobblestone/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grassy_cobblestone/grassy_cobblestone_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone Floor 08",
+    "id": "cobblestone_floor_08",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_floor_08",
+    "license": "CC0 1.0",
+    "tags": [
+      "road",
+      "floor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "smooth",
+      "old",
+      "moss",
+      "pavement"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_08/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_08/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "02-Cobbles-Paving/cobblestone_floor_08/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_floor_08/cobblestone_floor_08_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Floor Pattern 02",
+    "id": "floor_pattern_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/floor_pattern_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "road",
+      "outdoor",
+      "man made",
+      "cobblestone",
+      "pavement",
+      "patterned stone",
+      "pavement patterned",
+      "pavers",
+      "decorative paving",
+      "historical style",
+      "sidewalk"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/floor_pattern_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_pattern_02/floor_pattern_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone Color",
+    "id": "cobblestone_color",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_color",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "cobblestone",
+      "old",
+      "moss",
+      "pavement"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_color/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_color/cobblestone_color_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Floor Pattern 01",
+    "id": "floor_pattern_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/floor_pattern_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "road",
+      "outdoor",
+      "man made",
+      "dirty",
+      "cobblestone",
+      "moss",
+      "castle",
+      "fort",
+      "pavement"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/floor_pattern_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/floor_pattern_01/floor_pattern_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Mossy Cobblestone",
+    "id": "mossy_cobblestone",
+    "author": "Sơn Nguyễn",
+    "source": "https://polyhaven.com/a/mossy_cobblestone",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "cobblestone",
+      "weathered",
+      "stone",
+      "earthy",
+      "moss",
+      "walkway",
+      "stonework",
+      "outdoor flooring",
+      "pathway"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/mossy_cobblestone/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_cobblestone/mossy_cobblestone_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Patterned Cobblestone",
+    "id": "patterned_cobblestone",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/patterned_cobblestone",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "outdoor",
+      "cobblestone",
+      "floor",
+      "brick",
+      "uneven",
+      "weathered",
+      "walkway",
+      "bricks",
+      "pattern",
+      "pavement",
+      "ground",
+      "pathway",
+      "driveway stones",
+      "pavement patterned"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/patterned_cobblestone/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_cobblestone/patterned_cobblestone_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone 01",
+    "id": "cobblestone_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "cobblestone",
+      "old",
+      "garden",
+      "moss"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_01/cobblestone_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone Large 01",
+    "id": "cobblestone_large_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_large_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "road",
+      "cobblestone",
+      "farm",
+      "old",
+      "village",
+      "path",
+      "dry",
+      "mud"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_large_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_large_01/cobblestone_large_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Concrete Pavement 02",
+    "id": "concrete_pavement_02",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "road",
+      "cobblestone",
+      "concrete",
+      "sidewalk",
+      "urban",
+      "city",
+      "pavement",
+      "street",
+      "cityscape",
+      "infrastructure",
+      "walkway",
+      "sidewalk texture",
+      "footpath"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/concrete_pavement_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "02-Cobbles-Paving",
+    "title": "Cobblestone 05",
+    "id": "cobblestone_05",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/cobblestone_05",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "outdoor",
+      "dirty",
+      "road",
+      "cobblestone",
+      "old",
+      "garden",
+      "pathway",
+      "moss",
+      "pavement"
+    ],
+    "local": [
+      {
+        "path": "02-Cobbles-Paving/cobblestone_05/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_05/cobblestone_05_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Embedded Concrete",
+    "id": "gravel_embedded_concrete",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/gravel_embedded_concrete",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "plaster-concrete",
+      "concrete",
+      "floor",
+      "pavement",
+      "rough",
+      "cement",
+      "gravel",
+      "coarse",
+      "stony",
+      "gravelly",
+      "cemented floor",
+      "gravelly ground",
+      "gritty"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_embedded_concrete/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_embedded_concrete/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_embedded_concrete/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_embedded_concrete/gravel_embedded_concrete_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Concrete 03",
+    "id": "gravel_concrete_03",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "concrete",
+      "plaster-concrete",
+      "rough",
+      "weathered",
+      "old",
+      "urban",
+      "sidewalk",
+      "gravel",
+      "coarse",
+      "rough  ",
+      "pavement",
+      "exterior",
+      "gritty"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_concrete_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_concrete_03/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_concrete_03/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete_03/gravel_concrete_03_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravelly Sand",
+    "id": "gravelly_sand",
+    "author": "Dario Barresi",
+    "source": "https://polyhaven.com/a/gravelly_sand",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "sand",
+      "gravel",
+      "collection: namaqualand",
+      "stony",
+      "ground",
+      "dirt",
+      "coarse",
+      "debris",
+      "dusty"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravelly_sand/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravelly_sand/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravelly_sand/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravelly_sand/gravelly_sand_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Concrete",
+    "id": "gravel_concrete",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/gravel_concrete",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "outdoor",
+      "man made",
+      "concrete",
+      "plaster-concrete",
+      "rough",
+      "uneven",
+      "stones",
+      "gravel",
+      "dry",
+      "cement"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_concrete/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_concrete/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "03-Gravel-Ground/gravel_concrete/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Sandy Gravel 02",
+    "id": "sandy_gravel_02",
+    "author": "Dario Barresi",
+    "source": "https://polyhaven.com/a/sandy_gravel_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "sand",
+      "gravel",
+      "collection: namaqualand",
+      "stony",
+      "gravelly",
+      "dusty",
+      "desert",
+      "ground",
+      "pebbles",
+      "debris"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/sandy_gravel_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandy_gravel_02/sandy_gravel_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Sandy Gravel",
+    "id": "sandy_gravel",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/sandy_gravel",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "sand",
+      "gravel",
+      "rough",
+      "weathered",
+      "stones",
+      "sandy",
+      "gravelly ground",
+      "gravelly texture",
+      "gravelly",
+      "gritty",
+      "coarse"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/sandy_gravel/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandy_gravel/sandy_gravel_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Stones",
+    "id": "gravel_stones",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/gravel_stones",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "gravel",
+      "natural",
+      "rough",
+      "uneven",
+      "stones",
+      "gritty",
+      "grey",
+      "pebbles",
+      "coarse",
+      "pebbly",
+      "pathway",
+      "driveway",
+      "gravelly",
+      "gray",
+      "garden walkway",
+      "rocky",
+      "scattered pebbles",
+      "gritty texture",
+      "stony",
+      "driveway stones"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_stones/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_stones/gravel_stones_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Floor 02",
+    "id": "gravel_floor_02",
+    "author": "Jenelle van Heerden, Dimitrios Savva",
+    "source": "https://polyhaven.com/a/gravel_floor_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "gravel",
+      "rough",
+      "rocks",
+      "gravelly",
+      "gravelly ground",
+      "driveway gravel",
+      "driveway",
+      "stones",
+      "coarse",
+      "gray",
+      "driveway stones",
+      "stony",
+      "outdoors"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_floor_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_floor_02/gravel_floor_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Gravel Ground 01",
+    "id": "gravel_ground_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/gravel_ground_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "gravel",
+      "pathway",
+      "path",
+      "stones",
+      "ground",
+      "sidewalk",
+      "rural",
+      "farm"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/gravel_ground_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_ground_01/gravel_ground_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "03-Gravel-Ground",
+    "title": "Coral Gravel",
+    "id": "coral_gravel",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/coral_gravel",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "gravel",
+      "coral",
+      "ground",
+      "stones",
+      "costal"
+    ],
+    "local": [
+      {
+        "path": "03-Gravel-Ground/coral_gravel/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coral_gravel/coral_gravel_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Red Brick",
+    "id": "red_brick",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/red_brick",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "brick",
+      "man made",
+      "bricks",
+      "red brick",
+      "brick wall",
+      "rough",
+      "exterior"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/red_brick/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/red_brick/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/red_brick/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick/red_brick_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Red Brick 03",
+    "id": "red_brick_03",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/red_brick_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "wall",
+      "clean",
+      "man made",
+      "brick",
+      "red",
+      "industrial",
+      "factory",
+      "brown"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/red_brick_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/red_brick_03/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/red_brick_03/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Medieval Blocks 03",
+    "id": "medieval_blocks_03",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/medieval_blocks_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "brick",
+      "man made",
+      "outdoor",
+      "indoor",
+      "clean",
+      "blocks",
+      "large",
+      "old",
+      "rough"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/medieval_blocks_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/medieval_blocks_03/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/medieval_blocks_03/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_blocks_03/medieval_blocks_03_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Cracked Concrete Wall",
+    "id": "cracked_concrete_wall",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/cracked_concrete_wall",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "wall",
+      "dirty",
+      "brick",
+      "plaster-concrete",
+      "plaster",
+      "rough",
+      "uneven",
+      "old",
+      "weathered",
+      "worn",
+      "discolored",
+      "cracked",
+      "chipped",
+      "stained",
+      "beige",
+      "painted",
+      "dry"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/cracked_concrete_wall/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/cracked_concrete_wall/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "04-Brick-Walls/cracked_concrete_wall/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Brick 4",
+    "id": "brick_4",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brick_4",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "man made",
+      "dirty",
+      "outdoor",
+      "brick",
+      "red",
+      "moss",
+      "urban",
+      "city",
+      "damp",
+      "wet"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/brick_4/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_4/brick_4_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Castle Brick 02 Red",
+    "id": "castle_brick_02_red",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/castle_brick_02_red",
+    "license": "CC0 1.0",
+    "tags": [
+      "brick",
+      "outdoor",
+      "man made",
+      "wall",
+      "dirty",
+      "rough",
+      "red",
+      "sewer",
+      "damp",
+      "old",
+      "uneven"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/castle_brick_02_red/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_brick_02_red/castle_brick_02_red_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Brick Wall 001",
+    "id": "brick_wall_001",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "source": "https://polyhaven.com/a/brick_wall_001",
+    "license": "CC0 1.0",
+    "tags": [
+      "brick",
+      "man made",
+      "outdoor",
+      "indoor",
+      "clean",
+      "wall",
+      "red",
+      "rough",
+      "industrial",
+      "plain",
+      "baked"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/brick_wall_001/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_001/brick_wall_001_diffuse_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Stone Brick Wall 001",
+    "id": "stone_brick_wall_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/stone_brick_wall_001",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "wall",
+      "brick",
+      "stones",
+      "bricks",
+      "blocks",
+      "castle",
+      "fort",
+      "dungeon",
+      "dark"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/stone_brick_wall_001/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_brick_wall_001/stone_brick_wall_001_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Red Bricks 04",
+    "id": "red_bricks_04",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/red_bricks_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "wall",
+      "brick",
+      "textured",
+      "bricks",
+      "baked",
+      "rough",
+      "uneven",
+      "urban",
+      "clean",
+      "red"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/red_bricks_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_bricks_04/red_bricks_04_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Sandstone Blocks 05",
+    "id": "sandstone_blocks_05",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/sandstone_blocks_05",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "man made",
+      "outdoor",
+      "brick",
+      "blocks",
+      "old",
+      "rough",
+      "uneven",
+      "large",
+      "sandstone"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/sandstone_blocks_05/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_blocks_05/sandstone_blocks_05_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Brick Wall 006",
+    "id": "brick_wall_006",
+    "author": "Jan Burghardt",
+    "source": "https://polyhaven.com/a/brick_wall_006",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "wall",
+      "brick",
+      "rough",
+      "chipped",
+      "worn",
+      "cracked",
+      "discolored",
+      "dry",
+      "red",
+      "bricks",
+      "damaged",
+      "concrete",
+      "scratched",
+      "uneven"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/brick_wall_006/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_006/brick_wall_006_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Rough Block Wall",
+    "id": "rough_block_wall",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rough_block_wall",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "outdoor",
+      "brick",
+      "wall",
+      "rough",
+      "uneven",
+      "stone",
+      "blocks",
+      "patterned",
+      "weathered",
+      "jagged",
+      "precast",
+      "cast stone blocks",
+      "exterior",
+      "dungeon",
+      "fortress walls",
+      "stonework",
+      "masonry",
+      "cladding",
+      "rock facade"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/rough_block_wall/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_block_wall/rough_block_wall_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Factory Brick",
+    "id": "factory_brick",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/factory_brick",
+    "license": "CC0 1.0",
+    "tags": [
+      "brick",
+      "man made",
+      "clean",
+      "indoor",
+      "outdoor",
+      "brown",
+      "fatory",
+      "bricks",
+      "weathered",
+      "brick wall",
+      "worndown",
+      "rough",
+      "industrial",
+      "red brick",
+      "exterior",
+      "walling",
+      "exposed brick",
+      "facebrick"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/factory_brick/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_brick/factory_brick_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Medieval Red Brick",
+    "id": "medieval_red_brick",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/medieval_red_brick",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "brick",
+      "man made",
+      "concrete",
+      "medieval",
+      "red",
+      "bricks",
+      "red brick",
+      "walling",
+      "building material",
+      "structural",
+      "textured",
+      "fired brick"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/medieval_red_brick/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/medieval_red_brick/medieval_red_brick_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Large Red Bricks",
+    "id": "large_red_bricks",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/large_red_bricks",
+    "license": "CC0 1.0",
+    "tags": [
+      "brick",
+      "wall",
+      "man made",
+      "outdoor",
+      "indoor",
+      "clean",
+      "red",
+      "large",
+      "rough"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/large_red_bricks/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_red_bricks/large_red_bricks_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "04-Brick-Walls",
+    "title": "Castle Brick 07",
+    "id": "castle_brick_07",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/castle_brick_07",
+    "license": "CC0 1.0",
+    "tags": [
+      "brick",
+      "outdoor",
+      "man made",
+      "indoor",
+      "wall",
+      "dirty",
+      "rough",
+      "uneven",
+      "loose",
+      "gaps",
+      "old",
+      "castle"
+    ],
+    "local": [
+      {
+        "path": "04-Brick-Walls/castle_brick_07/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/castle_brick_07/castle_brick_07_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete Layers 02",
+    "id": "concrete_layers_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/concrete_layers_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "concrete",
+      "plaster-concrete",
+      "worn",
+      "chipped",
+      "rough",
+      "weathered",
+      "cracked",
+      "damaged",
+      "wall",
+      "discolored",
+      "dirty",
+      "dry",
+      "grey",
+      "plastered",
+      "plaster"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete_layers_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Grey Plaster",
+    "id": "grey_plaster",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/grey_plaster",
+    "license": "CC0 1.0",
+    "tags": [
+      "plaster",
+      "outdoor",
+      "indoor",
+      "man made",
+      "wall",
+      "floor",
+      "plaster-concrete",
+      "moss",
+      "plain",
+      "bare"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/grey_plaster/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_plaster/grey_plaster_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Plaster Grey 04",
+    "id": "plaster_grey_04",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/plaster_grey_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "plaster-concrete",
+      "wall",
+      "man made",
+      "clean",
+      "outdoor",
+      "indoor",
+      "rough",
+      "even",
+      "plastered"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/plaster_grey_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete Wall 003",
+    "id": "concrete_wall_003",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/concrete_wall_003",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wall",
+      "concrete",
+      "plaster",
+      "outdoor",
+      "dirty",
+      "plaster-concrete",
+      "worn",
+      "painted",
+      "discolored",
+      "yellow",
+      "white",
+      "weathered",
+      "cracked",
+      "scratched",
+      "chipped",
+      "rough"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete_wall_003/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_003/concrete_wall_003_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete Floor 01",
+    "id": "concrete_floor_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/concrete_floor_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "concrete",
+      "clean",
+      "plaster-concrete",
+      "man made",
+      "outdoor",
+      "rough",
+      "park",
+      "cement",
+      "rough  ",
+      "stone embedded",
+      "gravel embedded",
+      "weathered",
+      "granular"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete_floor_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_01/concrete_floor_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Plastered Wall",
+    "id": "plastered_wall",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/plastered_wall",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "plaster",
+      "rough",
+      "concrete",
+      "discolored",
+      "damaged",
+      "scratched",
+      "plastered",
+      "exterior",
+      "worn",
+      "chipped"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/plastered_wall/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall/plastered_wall_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete",
+    "id": "concrete",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/concrete",
+    "license": "CC0 1.0",
+    "tags": [
+      "plaster-concrete",
+      "man made",
+      "dirty",
+      "outdoor",
+      "wall",
+      "concrete",
+      "bare",
+      "old",
+      "weathered",
+      "panels"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete/concrete_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Granular Concrete",
+    "id": "granular_concrete",
+    "author": "Dario Barresi, Michael Jenkins",
+    "source": "https://polyhaven.com/a/granular_concrete",
+    "license": "CC0 1.0",
+    "tags": [
+      "concrete",
+      "man made",
+      "floor",
+      "plaster-concrete",
+      "rough",
+      "stones",
+      "rock",
+      "gravel",
+      "dirt",
+      "ground"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/granular_concrete/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granular_concrete/granular_concrete_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete Floor Painted",
+    "id": "concrete_floor_painted",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/concrete_floor_painted",
+    "license": "CC0 1.0",
+    "tags": [
+      "concrete",
+      "outdoor",
+      "wall",
+      "floor",
+      "plaster-concrete",
+      "dirty",
+      "plaster",
+      "man made",
+      "painted",
+      "rough",
+      "textured",
+      "urban",
+      "worn",
+      "weathered"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete_floor_painted/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_painted/concrete_floor_painted_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "05-Concrete-Plaster",
+    "title": "Concrete Wall 007",
+    "id": "concrete_wall_007",
+    "author": "Dario Barresi, Rico Cilliers, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/concrete_wall_007",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "wall",
+      "plaster-concrete",
+      "concrete",
+      "plaster",
+      "rough",
+      "old",
+      "weathered",
+      "worn",
+      "damaged",
+      "chipped",
+      "discolored",
+      "cracked",
+      "stained",
+      "dirty",
+      "dry",
+      "scratched",
+      "plastered",
+      "cement",
+      "grey"
+    ],
+    "local": [
+      {
+        "path": "05-Concrete-Plaster/concrete_wall_007/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_007/concrete_wall_007_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Metal Plate",
+    "id": "metal_plate",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/metal_plate",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "floor",
+      "man made",
+      "indoor",
+      "outdoor",
+      "dirty",
+      "bare",
+      "painted",
+      "rusty",
+      "pattern",
+      "iron",
+      "factory",
+      "industrial",
+      "steel"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/metal_plate/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/metal_plate/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/metal_plate/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Green Metal Rust",
+    "id": "green_metal_rust",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/green_metal_rust",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "outdoor",
+      "indoor",
+      "man made",
+      "dirty",
+      "painted",
+      "ship",
+      "tank",
+      "industrial",
+      "canister"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/green_metal_rust/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/green_metal_rust/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/green_metal_rust/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/green_metal_rust/green_metal_rust_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Rust Coarse 01",
+    "id": "rust_coarse_01",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/rust_coarse_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "outdoor",
+      "man made",
+      "dirty",
+      "wall",
+      "coarse",
+      "rusty",
+      "rust",
+      "red",
+      "stained",
+      "grunge",
+      "old",
+      "weathered",
+      "iron",
+      "steel",
+      "rough"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/rust_coarse_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/rust_coarse_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/rust_coarse_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Rusty Metal 02",
+    "id": "rusty_metal_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rusty_metal_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "man made",
+      "dirty",
+      "wall",
+      "indoor",
+      "outdoor",
+      "rust",
+      "old",
+      "weathered",
+      "painted"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/rusty_metal_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/rusty_metal_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "06-Metal-Industrial/rusty_metal_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_02/rusty_metal_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Rusty Metal 04",
+    "id": "rusty_metal_04",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/rusty_metal_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "metal",
+      "metal sheet",
+      "rusted",
+      "rusty",
+      "rust",
+      "steel",
+      "oxidized",
+      "corrosion",
+      "oxidized metal",
+      "corroded",
+      "iron",
+      "metallic",
+      "steel sheeting",
+      "corroded metal sheet"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/rusty_metal_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_04/rusty_metal_04_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Factory Wall",
+    "id": "factory_wall",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/factory_wall",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "outdoor",
+      "wall",
+      "clean",
+      "roofing",
+      "man made",
+      "fence",
+      "industrial",
+      "corrugated"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/factory_wall/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/factory_wall/factory_wall_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Blue Metal Plate",
+    "id": "blue_metal_plate",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/blue_metal_plate",
+    "license": "CC0 1.0",
+    "tags": [
+      "metal",
+      "industrial",
+      "scratched",
+      "metal sheet",
+      "painted",
+      "scratches",
+      "scuffed",
+      "steel panel",
+      "abrasion marks",
+      "blue",
+      "metal plate"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/blue_metal_plate/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Corrugated Iron",
+    "id": "corrugated_iron",
+    "author": "Jenelle van Heerden, Dimitrios Savva",
+    "source": "https://polyhaven.com/a/corrugated_iron",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "roofing",
+      "wall",
+      "metal",
+      "corrugated",
+      "roof",
+      "steel",
+      "metallic",
+      "sheet",
+      "metal sheet",
+      "weathered",
+      "rusty",
+      "iron",
+      "galvanized",
+      "corrugation",
+      "steel sheeting",
+      "rust",
+      "corrugated iron"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/corrugated_iron/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron/corrugated_iron_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Rusty Metal Sheet",
+    "id": "rusty_metal_sheet",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/rusty_metal_sheet",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "metal",
+      "rusty",
+      "rust",
+      "rusted",
+      "corroded",
+      "sheet",
+      "tarnished",
+      "oxidized",
+      "corroded metal sheet"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/rusty_metal_sheet/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_sheet/rusty_metal_sheet_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Corrugated Iron 02",
+    "id": "corrugated_iron_02",
+    "author": "Jenelle van Heerden, Sergej Majboroda",
+    "source": "https://polyhaven.com/a/corrugated_iron_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wall",
+      "metal",
+      "metallic",
+      "metal sheet",
+      "steel sheeting",
+      "corrugation",
+      "galvanized",
+      "sheet",
+      "roofing",
+      "roof",
+      "iron",
+      "corrugated",
+      "corrugated iron"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/corrugated_iron_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/corrugated_iron_02/corrugated_iron_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "06-Metal-Industrial",
+    "title": "Metal Plate 02",
+    "id": "metal_plate_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/metal_plate_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "metal",
+      "worn",
+      "metal sheet",
+      "corroded metal sheet",
+      "metal sheet ",
+      "steel sheeting",
+      "rusted",
+      "rusty",
+      "iron",
+      "industrial",
+      "grunge",
+      "oxidized metal",
+      "steel",
+      "rust",
+      "metallic",
+      "sheet",
+      "corroded"
+    ],
+    "local": [
+      {
+        "path": "06-Metal-Industrial/metal_plate_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Plywood",
+    "id": "plywood",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/plywood",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "clean",
+      "man made",
+      "natural",
+      "raw wood",
+      "even",
+      "smooth",
+      "flat",
+      "continuous",
+      "consistent"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/plywood/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/plywood/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/plywood/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Laminate Floor 02",
+    "id": "laminate_floor_02",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/laminate_floor_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "indoor",
+      "clean",
+      "wood",
+      "even",
+      "flat",
+      "wooden",
+      "laminate",
+      "smooth",
+      "tiles",
+      "brown",
+      "planks"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/laminate_floor_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/laminate_floor_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/laminate_floor_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Wood Table 001",
+    "id": "wood_table_001",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/wood_table_001",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "clean",
+      "man made",
+      "table",
+      "varnished",
+      "stained",
+      "red",
+      "furniture",
+      "fancy",
+      "fine",
+      "grain",
+      "vinyl"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/wood_table_001/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/wood_table_001/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/wood_table_001/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Oak Veneer 01",
+    "id": "oak_veneer_01",
+    "author": "Jenelle van Heerden",
+    "source": "https://polyhaven.com/a/oak_veneer_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "raw wood",
+      "natural",
+      "veneer",
+      "oak",
+      "grain",
+      "wood grain",
+      "natural wood",
+      "road"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/oak_veneer_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/oak_veneer_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "07-Wood-Timber/oak_veneer_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Wood Table Worn",
+    "id": "wood_table_worn",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/wood_table_worn",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wood",
+      "dirty",
+      "raw wood",
+      "rough",
+      "planks",
+      "table",
+      "worn",
+      "old",
+      "damaged",
+      "discolored",
+      "stained",
+      "brown",
+      "dry",
+      "furniture",
+      "grain",
+      "scratched"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/wood_table_worn/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Weathered Brown Planks",
+    "id": "weathered_brown_planks",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/weathered_brown_planks",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wood",
+      "dirty",
+      "wall",
+      "outdoor",
+      "floor",
+      "planks",
+      "old",
+      "worn",
+      "brown",
+      "maroon",
+      "painted",
+      "chipped",
+      "damaged",
+      "aged",
+      "stained",
+      "discolored"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/weathered_brown_planks/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_brown_planks/weathered_brown_planks_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Wood Floor",
+    "id": "wood_floor",
+    "author": "Dimitrios Savva",
+    "source": "https://polyhaven.com/a/wood_floor",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "wood",
+      "man made",
+      "clean",
+      "wooden",
+      "wooden flooring ",
+      "grain",
+      "wood grain",
+      "interior design",
+      "interior",
+      "flooring"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/wood_floor/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Wood Cabinet Worn Long",
+    "id": "wood_cabinet_worn_long",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/wood_cabinet_worn_long",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wood",
+      "indoor",
+      "wall",
+      "floor",
+      "planks",
+      "cabinet",
+      "worn",
+      "non square",
+      "long",
+      "rough",
+      "old",
+      "weathered",
+      "damaged",
+      "discolored",
+      "wooden",
+      "chipped",
+      "stained",
+      "red",
+      "cabin",
+      "aged",
+      "antique",
+      "rustic",
+      "vintage",
+      "distressed",
+      "ancient",
+      "historic",
+      "textured",
+      "grungy"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/wood_cabinet_worn_long/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_1k.jpg",
+        "size": [
+          512,
+          256
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Bark Brown 02",
+    "id": "bark_brown_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "outdoor",
+      "natural",
+      "bark",
+      "tree",
+      "forest",
+      "knots",
+      "wooden knots",
+      "tree trunk"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/bark_brown_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_02/bark_brown_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Rough Wood",
+    "id": "rough_wood",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "natural",
+      "outdoor",
+      "rough",
+      "weathered",
+      "old",
+      "uneven",
+      "aged",
+      "cracked",
+      "natural grain",
+      "natural wood",
+      "timber"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/rough_wood/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Dark Wood",
+    "id": "dark_wood",
+    "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/dark_wood",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "indoor",
+      "brown",
+      "wooden",
+      "cabinet",
+      "mahogany",
+      "dark cherry",
+      "cherry wood",
+      "grain",
+      "hardwood",
+      "satin finish",
+      "smooth"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/dark_wood/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Kitchen Wood",
+    "id": "kitchen_wood",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/kitchen_wood",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "man made",
+      "clean",
+      "plain",
+      "pine",
+      "board",
+      "varnished wood",
+      "wood grain",
+      "oak",
+      "smooth finish",
+      "flat wood"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/kitchen_wood/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/kitchen_wood/kitchen_wood_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Brown Planks 03",
+    "id": "brown_planks_03",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_planks_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "man made",
+      "indoor",
+      "outdoor",
+      "clean",
+      "wall",
+      "planks",
+      "untreated",
+      "boat",
+      "costal",
+      "dry",
+      "old",
+      "withered"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/brown_planks_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_planks_03/brown_planks_03_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Synthetic Wood",
+    "id": "synthetic_wood",
+    "author": "Dario Barresi, Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/synthetic_wood",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "wall",
+      "wood",
+      "outdoor",
+      "planks",
+      "wooden",
+      "brown",
+      "flat",
+      "square"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/synthetic_wood/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/synthetic_wood/synthetic_wood_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "07-Wood-Timber",
+    "title": "Wood Planks Dirt",
+    "id": "wood_planks_dirt",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/wood_planks_dirt",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "wall",
+      "man made",
+      "outdoor",
+      "indoor",
+      "clean",
+      "planks",
+      "even",
+      "weathered"
+    ],
+    "local": [
+      {
+        "path": "07-Wood-Timber/wood_planks_dirt/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_dirt/wood_planks_dirt_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Roof 09",
+    "id": "roof_09",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/roof_09",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "man made",
+      "outdoor",
+      "dirty",
+      "ceramic",
+      "old",
+      "worn",
+      "tiles",
+      "roofing material",
+      "roof",
+      "clay tiles",
+      "overlapping tiles",
+      "discolored",
+      "traditional roofing ",
+      "tile roofing",
+      "weather-beaten"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/roof_09/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/roof_09/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/roof_09/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_09/roof_09_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Roof Slates 03",
+    "id": "roof_slates_03",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/roof_slates_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "man made",
+      "outdoor",
+      "clean",
+      "slates",
+      "even",
+      "tiles",
+      "slate",
+      "roof tiles",
+      "overlapping",
+      "roofing material",
+      "aged",
+      "durable roofing",
+      "slate roofing",
+      "traditional roof tiles"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/roof_slates_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/roof_slates_03/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/roof_slates_03/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_03/roof_slates_03_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Grey Roof 01",
+    "id": "grey_roof_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/grey_roof_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "outdoor",
+      "man made",
+      "clean",
+      "modern",
+      "tiles",
+      "roofing material",
+      "gray",
+      "gray roof",
+      "tiled roofing",
+      "interlocking tiles",
+      "slate roofing",
+      "roof tiles",
+      "traditional roof tiles"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/grey_roof_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/grey_roof_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/grey_roof_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_01/grey_roof_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Ceramic Roof 01",
+    "id": "ceramic_roof_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/ceramic_roof_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "outdoor",
+      "man made",
+      "dirty",
+      "ceramic",
+      "tiles",
+      "roof",
+      "old",
+      "city",
+      "moss"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/ceramic_roof_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/ceramic_roof_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "08-Roofs-Tiles/ceramic_roof_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ceramic_roof_01/ceramic_roof_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Interior Tiles",
+    "id": "interior_tiles",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/interior_tiles",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "man made",
+      "tiles",
+      "tiled",
+      "indoor flooring",
+      "grout lines",
+      "square tiles",
+      "ceramic",
+      "ceramic tiles",
+      "beige",
+      "squares",
+      "speckle"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/interior_tiles/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Clay Roof Tiles 02",
+    "id": "clay_roof_tiles_02",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "man made",
+      "roofing",
+      "outdoor",
+      "weathered",
+      "old",
+      "interlocking",
+      "roof",
+      "tile roofing",
+      "clay",
+      "clay tiles",
+      "traditional",
+      "traditional roofing ",
+      "overlapping tiles"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/clay_roof_tiles_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_02/clay_roof_tiles_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Grey Roof Tiles 02",
+    "id": "grey_roof_tiles_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/grey_roof_tiles_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "outdoor",
+      "man made",
+      "clean",
+      "slates",
+      "moss",
+      "tiles",
+      "cottage",
+      "roofing material",
+      "lichen",
+      "housing material",
+      "gray",
+      "traditional roof tiles",
+      "tiled roofing",
+      "gray roof",
+      "storm clips "
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/grey_roof_tiles_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles_02/grey_roof_tiles_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Roof Tiles 14",
+    "id": "roof_tiles_14",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/roof_tiles_14",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "man made",
+      "outdoor",
+      "dirty",
+      "ceramic",
+      "tiles",
+      "moss",
+      "old",
+      "discolored",
+      "weathered"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/roof_tiles_14/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_tiles_14/roof_tiles_14_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Box Profile Metal Sheet",
+    "id": "box_profile_metal_sheet",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/box_profile_metal_sheet",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "outdoor",
+      "roofing",
+      "sheet",
+      "metal sheet",
+      "box profile",
+      "industrial",
+      "corrugated",
+      "steel",
+      "red",
+      "roofing material",
+      "metal roofing sheet",
+      "galvanized steel",
+      "corrugated iron"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/box_profile_metal_sheet/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Roof Slates 02",
+    "id": "roof_slates_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/roof_slates_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "man made",
+      "outdoor",
+      "slates",
+      "uneven",
+      "old",
+      "tiles",
+      "weathered",
+      "discolored",
+      "slate roofing",
+      "slate",
+      "roofing material",
+      "roof",
+      "tile roofing",
+      "housing material",
+      "flat tiles"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/roof_slates_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/roof_slates_02/roof_slates_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Thatch Roof Angled",
+    "id": "thatch_roof_angled",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "source": "https://polyhaven.com/a/thatch_roof_angled",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "man made",
+      "roofing",
+      "rough",
+      "thatch",
+      "reed",
+      "roof",
+      "structure",
+      "structural",
+      "weathered",
+      "straw",
+      "grass",
+      "hut",
+      "medieval",
+      "village",
+      "house",
+      "hay"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/thatch_roof_angled/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/thatch_roof_angled/thatch_roof_angled_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "08-Roofs-Tiles",
+    "title": "Grey Roof Tiles",
+    "id": "grey_roof_tiles",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/grey_roof_tiles",
+    "license": "CC0 1.0",
+    "tags": [
+      "roofing",
+      "outdoor",
+      "man made",
+      "clean",
+      "grey",
+      "moss",
+      "damp",
+      "mosscovered",
+      "ceramic tiles",
+      "overlapping",
+      "weathered",
+      "overlapping tiles",
+      "roofing material",
+      "roof tiles",
+      "traditional roof tiles"
+    ],
+    "local": [
+      {
+        "path": "08-Roofs-Tiles/grey_roof_tiles/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Brown Leather",
+    "id": "brown_leather",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_leather",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "leather",
+      "brown",
+      "chair",
+      "seat",
+      "upholstery",
+      "vintage",
+      "matte",
+      "wrinkled",
+      "textile ",
+      "creased"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/brown_leather/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "09-Fabric-Leather/brown_leather/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "09-Fabric-Leather/brown_leather/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Leather White",
+    "id": "leather_white",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/leather_white",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "leather",
+      "white",
+      "smooth",
+      "new",
+      "even",
+      "textile ",
+      "upholstery",
+      "fashion",
+      "animal-hide"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/leather_white/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_white/leather_white_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Denim Fabric 02",
+    "id": "denmin_fabric_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/denmin_fabric_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "denim",
+      "jeans",
+      "pants",
+      "cloth",
+      "clothing",
+      "textile ",
+      "creased",
+      "folds"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/denmin_fabric_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denmin_fabric_02/denmin_fabric_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Fabric Leather 02",
+    "id": "fabric_leather_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/fabric_leather_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "leather",
+      "couch",
+      "seat",
+      "upholstery",
+      "stitched",
+      "vintage",
+      "wrinkled",
+      "aged",
+      "creased",
+      "chair"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/fabric_leather_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_02/fabric_leather_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Denim Fabric",
+    "id": "denim_fabric",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/denim_fabric",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "denim",
+      "jeans",
+      "pants",
+      "cloth",
+      "clothing",
+      "stitching",
+      "textile",
+      "fashion",
+      "creased",
+      "folds"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/denim_fabric/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Fabric Leather 01",
+    "id": "fabric_leather_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/fabric_leather_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "fabric",
+      "leather",
+      "couch",
+      "seat",
+      "chair",
+      "wrinkled",
+      "aged",
+      "vintage",
+      "textile ",
+      "creased",
+      "stitched",
+      "upholstery"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/fabric_leather_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "09-Fabric-Leather",
+    "title": "Dirty Carpet",
+    "id": "dirty_carpet",
+    "author": "Rohit Seervi",
+    "source": "https://polyhaven.com/a/dirty_carpet",
+    "license": "CC0 1.0",
+    "tags": [
+      "floor",
+      "fabric",
+      "carpet",
+      "dirty",
+      "textile ",
+      "rug",
+      "discolored",
+      "faded"
+    ],
+    "local": [
+      {
+        "path": "09-Fabric-Leather/dirty_carpet/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dirty_carpet/dirty_carpet_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Coast Sand Rocks 02",
+    "id": "coast_sand_rocks_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/coast_sand_rocks_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "aerial",
+      "rock",
+      "collection: smugglers_cove",
+      "grass",
+      "rock face",
+      "moss",
+      "rough",
+      "uneven",
+      "weathered",
+      "stones",
+      "cliff",
+      "ground",
+      "seaside",
+      "coastal"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/coast_sand_rocks_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_rocks_02/coast_sand_rocks_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/coast_sand_rocks_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_rocks_02/coast_sand_rocks_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/coast_sand_rocks_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_rocks_02/coast_sand_rocks_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Aerial Rocks 02",
+    "id": "aerial_rocks_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/aerial_rocks_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "rocks",
+      "rough",
+      "moss",
+      "cliff",
+      "rock face",
+      "cave"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/aerial_rocks_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_rocks_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_rocks_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_02/aerial_rocks_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Aerial Grass Rock",
+    "id": "aerial_grass_rock",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/aerial_grass_rock",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "rock",
+      "outdoor",
+      "natural",
+      "aerial",
+      "moss",
+      "grass",
+      "cliff",
+      "cave",
+      "rock face"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/aerial_grass_rock/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_grass_rock/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_grass_rock/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_grass_rock/aerial_grass_rock_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Aerial Rocks 04",
+    "id": "aerial_rocks_04",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/aerial_rocks_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "rock",
+      "aerial",
+      "rough",
+      "rocks",
+      "moss",
+      "cliff",
+      "rock face",
+      "cave"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/aerial_rocks_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_rocks_04/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "10-Rock-Cave/aerial_rocks_04/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/aerial_rocks_04/aerial_rocks_04_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Rock Face 03",
+    "id": "rock_face_03",
+    "author": "Dario Barresi, Rico Cilliers",
+    "source": "https://polyhaven.com/a/rock_face_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "natural",
+      "terrain",
+      "rock",
+      "outdoor",
+      "collection: verdant_trail",
+      "rough",
+      "cliff",
+      "uneven",
+      "weathered",
+      "wall",
+      "cracked",
+      "stone",
+      "rock face",
+      "rugged",
+      "chipped",
+      "eroded",
+      "cracks",
+      "rocks"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/rock_face_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face_03/rock_face_03_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Forest Ground 04",
+    "id": "forest_ground_04",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "collection: pine_forest",
+      "collection: verdant_trail",
+      "rough",
+      "uneven",
+      "stones",
+      "ground",
+      "forest",
+      "dry",
+      "brown",
+      "gravel",
+      "debris",
+      "nature",
+      "dirt"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/forest_ground_04/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_04/forest_ground_04_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Rocks Ground 02",
+    "id": "rocks_ground_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rocks_ground_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rock",
+      "rough",
+      "mud",
+      "stones",
+      "uneven",
+      "rocks",
+      "scattered rocks",
+      "gravel",
+      "dirt",
+      "exposed rock",
+      "earthy",
+      "soil"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/rocks_ground_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_02/rocks_ground_02_col_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "10-Rock-Cave",
+    "title": "Rock Boulder Dry",
+    "id": "rock_boulder_dry",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/rock_boulder_dry",
+    "license": "CC0 1.0",
+    "tags": [
+      "rock",
+      "outdoor",
+      "natural",
+      "terrain",
+      "weathered",
+      "chipped",
+      "rocks",
+      "boulder",
+      "stone",
+      "flat",
+      "damaged",
+      "eroded",
+      "cracked",
+      "rough",
+      "uneven"
+    ],
+    "local": [
+      {
+        "path": "10-Rock-Cave/rock_boulder_dry/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_boulder_dry/rock_boulder_dry_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Brown Mud Leaves 01",
+    "id": "brown_mud_leaves_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_mud_leaves_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "grass",
+      "mud",
+      "moss",
+      "stones",
+      "orange",
+      "forest"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_leaves_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_leaves_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_leaves_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Forest Ground 01",
+    "id": "forrest_ground_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/forrest_ground_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "grass",
+      "twigs",
+      "forest",
+      "leaves",
+      "sticks",
+      "foliage",
+      "dead grass",
+      "plant litter",
+      "underbrush",
+      "organic",
+      "dry grass",
+      "dry leaves"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/forrest_ground_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/forrest_ground_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/forrest_ground_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_01/forrest_ground_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Brown Mud Dry",
+    "id": "brown_mud_dry",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_mud_dry",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "collection: the_shed",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_dry/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_dry/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_dry/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Sandstone Cracks",
+    "id": "sandstone_cracks",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "license": "CC0 1.0",
+    "tags": [
+      "wall",
+      "floor",
+      "natural",
+      "man made",
+      "outdoor",
+      "road",
+      "terrain",
+      "rough",
+      "dirt",
+      "ground",
+      "sandstone",
+      "cracked",
+      "plaster"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/sandstone_cracks/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/sandstone_cracks/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "11-Soil-Grass-Sand/sandstone_cracks/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandstone_cracks/sandstone_cracks_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Sand 01",
+    "id": "sand_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/sand_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "sand",
+      "outdoor",
+      "natural",
+      "uneven",
+      "trampled",
+      "clay",
+      "plaster",
+      "dry"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/sand_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sand_01/sand_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Brown Mud 03",
+    "id": "brown_mud_03",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground",
+      "soil",
+      "wet soil",
+      "footprints",
+      "earth",
+      "muddy surface",
+      "wet patches",
+      "mud clumps",
+      "loose earth"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_03/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Coast Sand 01",
+    "id": "coast_sand_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/coast_sand_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "terrain",
+      "sand",
+      "natural",
+      "aerial",
+      "collection: smugglers_cove",
+      "collection: verdant_trail",
+      "beach",
+      "costal",
+      "ocean",
+      "seaside",
+      "brown",
+      "rough",
+      "gravel",
+      "damp",
+      "dirt",
+      "stones"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/coast_sand_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/coast_sand_01/coast_sand_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Brown Mud 02",
+    "id": "brown_mud_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_mud_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "mud",
+      "dirt",
+      "stones",
+      "dry",
+      "ground",
+      "footprints",
+      "soil",
+      "compact soil",
+      "wet soil",
+      "plant debris",
+      "roots",
+      "sticks",
+      "earth"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_02/brown_mud_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Rocks Ground 01",
+    "id": "rocks_ground_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "rock",
+      "collection: verdant_trail",
+      "rough",
+      "cracked",
+      "stones"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/rocks_ground_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_01/rocks_ground_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Rocks Ground 05",
+    "id": "rocks_ground_05",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rocks_ground_05",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "rock",
+      "natural",
+      "rough",
+      "gravel",
+      "dirt",
+      "rocky",
+      "soil",
+      "uneven",
+      "stony",
+      "dry",
+      "pebbles",
+      "stones"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/rocks_ground_05/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocks_ground_05/rocks_ground_05_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Red Laterite Soil Stones",
+    "id": "red_laterite_soil_stones",
+    "author": "Amal Kumar",
+    "source": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "terrain",
+      "rock",
+      "road",
+      "sand",
+      "rough",
+      "red",
+      "laterite",
+      "stones",
+      "ground",
+      "dirt",
+      "pebbles",
+      "rocks",
+      "gravel",
+      "debris",
+      "nature",
+      "pathway",
+      "path",
+      "brown",
+      "chipped"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/red_laterite_soil_stones/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_laterite_soil_stones/red_laterite_soil_stones_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Dry Ground Rocks",
+    "id": "dry_ground_rocks",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/dry_ground_rocks",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "mud",
+      "rocks",
+      "cracked",
+      "ground",
+      "dry",
+      "parched",
+      "soil",
+      "dirt",
+      "stones",
+      "rough",
+      "stony"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/dry_ground_rocks/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Rock Ground 02",
+    "id": "rock_ground_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/rock_ground_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "rock",
+      "outdoor",
+      "rough",
+      "broken",
+      "gravel",
+      "ground",
+      "scattered plants ",
+      "stones",
+      "loose stones",
+      "dirt",
+      "sand",
+      "rocks",
+      "scattered rocks"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/rock_ground_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_ground_02/rock_ground_02_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Brown Mud Rocks 01",
+    "id": "brown_mud_rocks_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/brown_mud_rocks_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "gravel",
+      "mud",
+      "moss",
+      "stones",
+      "forest",
+      "rocks",
+      "loose stones",
+      "plants",
+      "weeds",
+      "scattered weeds",
+      "plant debris",
+      "riverbank",
+      "organic matter",
+      "rocky soil",
+      "wet ground"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/brown_mud_rocks_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_rocks_01/brown_mud_rocks_01_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "11-Soil-Grass-Sand",
+    "title": "Red Mud Stones",
+    "id": "red_mud_stones",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/red_mud_stones",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "outdoor",
+      "natural",
+      "mud",
+      "dirt",
+      "flat",
+      "dry",
+      "rocks",
+      "compact soil",
+      "organic debris",
+      "roots",
+      "gothic",
+      "soil",
+      "cracked",
+      "earthy",
+      "plant debris"
+    ],
+    "local": [
+      {
+        "path": "11-Soil-Grass-Sand/red_mud_stones/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_mud_stones/red_mud_stones_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "12-Snow-Ice",
+    "title": "Snow 02",
+    "id": "snow_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/snow_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "snow",
+      "uneven",
+      "smooth",
+      "powdery",
+      "frosty",
+      "snowfield",
+      "soft",
+      "wintery"
+    ],
+    "local": [
+      {
+        "path": "12-Snow-Ice/snow_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_02/snow_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "12-Snow-Ice",
+    "title": "Snow 01",
+    "id": "snow_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/snow_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "natural",
+      "outdoor",
+      "snow",
+      "rough",
+      "uneven",
+      "footprints",
+      "powdery",
+      "trail",
+      "snowfield"
+    ],
+    "local": [
+      {
+        "path": "12-Snow-Ice/snow_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "12-Snow-Ice",
+    "title": "Snow Field Aerial",
+    "id": "snow_field_aerial",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/snow_field_aerial",
+    "license": "CC0 1.0",
+    "tags": [
+      "terrain",
+      "snow",
+      "outdoor",
+      "dirty",
+      "natural",
+      "aerial",
+      "mud",
+      "field",
+      "uneven"
+    ],
+    "local": [
+      {
+        "path": "12-Snow-Ice/snow_field_aerial/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_field_aerial/snow_field_aerial_col_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_field_aerial/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_field_aerial/snow_field_aerial_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "12-Snow-Ice/snow_field_aerial/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_field_aerial/snow_field_aerial_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Forest Leaves 02",
+    "id": "forest_leaves_02",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/forest_leaves_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "terrain",
+      "natural",
+      "moss",
+      "sticks",
+      "leaves",
+      "twigs",
+      "autumn",
+      "mossy",
+      "mosscovered",
+      "mossy patches",
+      "forest floor",
+      "fallen leaves",
+      "leaf litter",
+      "organic",
+      "plant debris"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/forest_leaves_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_leaves_02/forest_leaves_02_diffuse_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/forest_leaves_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_leaves_02/forest_leaves_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/forest_leaves_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_leaves_02/forest_leaves_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Bark Brown 01",
+    "id": "bark_brown_01",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/bark_brown_01",
+    "license": "CC0 1.0",
+    "tags": [
+      "wood",
+      "outdoor",
+      "natural",
+      "bark",
+      "tree",
+      "forest",
+      "knots",
+      "bark grooves",
+      "tree bark",
+      "tree trunk"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/bark_brown_01/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_brown_01/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_brown_01/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_brown_01/bark_brown_01_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Bark Willow",
+    "id": "bark_willow",
+    "author": "Dario Barresi, Dimitrios Savva",
+    "source": "https://polyhaven.com/a/bark_willow",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "bark",
+      "wood",
+      "willow",
+      "tree",
+      "forest",
+      "nature",
+      "brown",
+      "uneven",
+      "sallow",
+      "osier",
+      "old",
+      "woodland"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/bark_willow/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_willow/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_willow/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow/bark_willow_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Bark Willow 02",
+    "id": "bark_willow_02",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "natural",
+      "wood",
+      "raw wood",
+      "bark",
+      "rough",
+      "dry",
+      "nature",
+      "tree",
+      "forest"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/bark_willow_02/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_diff_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_willow_02/NormalGL.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_nor_gl_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      },
+      {
+        "path": "13-Organic-Oddities/bark_willow_02/Roughness.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_rough_1k.jpg",
+        "size": [
+          768,
+          768
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Mossy Rock",
+    "id": "mossy_rock",
+    "author": "Rob Tuytel",
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "license": "CC0 1.0",
+    "tags": [
+      "rock",
+      "natural",
+      "outdoor",
+      "terrain",
+      "rough",
+      "moss",
+      "rock face",
+      "cracked",
+      "lichen",
+      "striations",
+      "striated",
+      "mosscovered",
+      "mossy",
+      "uneven"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/mossy_rock/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mossy_rock/mossy_rock_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Leafy Grass",
+    "id": "leafy_grass",
+    "author": "Charlotte Baglioni",
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "floor",
+      "grass",
+      "green",
+      "nature",
+      "ground",
+      "foliage",
+      "leaves",
+      "plants",
+      "outdoors",
+      "twigs",
+      "sticks",
+      "trampled"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/leafy_grass/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "category": "13-Organic-Oddities",
+    "title": "Rock Pitted Mossy",
+    "id": "rock_pitted_mossy",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "source": "https://polyhaven.com/a/rock_pitted_mossy",
+    "license": "CC0 1.0",
+    "tags": [
+      "outdoor",
+      "rock",
+      "terrain",
+      "natural",
+      "sandstone",
+      "cracked",
+      "weathered",
+      "rock face",
+      "boulder",
+      "red",
+      "discolored",
+      "eroded",
+      "moss",
+      "stone",
+      "uneven",
+      "rough",
+      "orange"
+    ],
+    "local": [
+      {
+        "path": "13-Organic-Oddities/rock_pitted_mossy/Color.jpg",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_pitted_mossy/rock_pitted_mossy_diff_1k.jpg",
+        "size": [
+          512,
+          512
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Rust Coarse 01",
+  "id": "rust_coarse_01",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/rust_coarse_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "outdoor",
+    "man made",
+    "dirty",
+    "wall",
+    "coarse",
+    "rusty",
+    "rust",
+    "red",
+    "stained",
+    "grunge",
+    "old",
+    "weathered",
+    "iron",
+    "steel",
+    "rough"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/rust_coarse_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/rust_coarse_01/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "06-Metal-Industrial/rust_coarse_01/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rust_coarse_01/rust_coarse_01_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

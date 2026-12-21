@@ -1,0 +1,33 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Clay Roof Tiles 02",
+  "id": "clay_roof_tiles_02",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "roofing",
+    "outdoor",
+    "weathered",
+    "old",
+    "interlocking",
+    "roof",
+    "tile roofing",
+    "clay",
+    "clay tiles",
+    "traditional",
+    "traditional roofing ",
+    "overlapping tiles"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/clay_roof_tiles_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles_02/clay_roof_tiles_02_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

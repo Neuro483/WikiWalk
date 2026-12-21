@@ -1,0 +1,36 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Brown Mud 03",
+  "id": "brown_mud_03",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_mud_03",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "mud",
+    "dirt",
+    "stones",
+    "dry",
+    "ground",
+    "soil",
+    "wet soil",
+    "footprints",
+    "earth",
+    "muddy surface",
+    "wet patches",
+    "mud clumps",
+    "loose earth"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/brown_mud_03/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_03/brown_mud_03_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

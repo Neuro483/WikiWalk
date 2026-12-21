@@ -1,0 +1,39 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Clean Asphalt",
+  "id": "clean_asphalt",
+  "author": "Dimitrios Savva",
+  "source": "https://polyhaven.com/a/clean_asphalt",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "asphalt",
+    "rough",
+    "grey",
+    "gray",
+    "course",
+    "gritty",
+    "fine-grained",
+    "road",
+    "asphalt road",
+    "roadway",
+    "tarmac road",
+    "tar",
+    "scratches",
+    "racing",
+    "bitumen",
+    "speedway",
+    "race track",
+    "pit lane"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/clean_asphalt/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

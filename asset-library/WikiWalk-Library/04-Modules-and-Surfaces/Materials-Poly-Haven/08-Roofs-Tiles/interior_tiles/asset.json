@@ -1,0 +1,32 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Interior Tiles",
+  "id": "interior_tiles",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/interior_tiles",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "man made",
+    "tiles",
+    "tiled",
+    "indoor flooring",
+    "grout lines",
+    "square tiles",
+    "ceramic",
+    "ceramic tiles",
+    "beige",
+    "squares",
+    "speckle"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/interior_tiles/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

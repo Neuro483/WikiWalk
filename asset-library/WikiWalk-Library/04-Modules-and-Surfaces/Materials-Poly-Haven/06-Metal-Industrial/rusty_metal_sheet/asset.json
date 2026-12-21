@@ -1,0 +1,30 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Rusty Metal Sheet",
+  "id": "rusty_metal_sheet",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/rusty_metal_sheet",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "metal",
+    "rusty",
+    "rust",
+    "rusted",
+    "corroded",
+    "sheet",
+    "tarnished",
+    "oxidized",
+    "corroded metal sheet"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/rusty_metal_sheet/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_sheet/rusty_metal_sheet_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

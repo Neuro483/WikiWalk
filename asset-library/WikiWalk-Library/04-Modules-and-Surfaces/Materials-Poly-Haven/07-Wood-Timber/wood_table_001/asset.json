@@ -1,0 +1,48 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Wood Table 001",
+  "id": "wood_table_001",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/wood_table_001",
+  "license": "CC0 1.0",
+  "tags": [
+    "wood",
+    "clean",
+    "man made",
+    "table",
+    "varnished",
+    "stained",
+    "red",
+    "furniture",
+    "fancy",
+    "fine",
+    "grain",
+    "vinyl"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/wood_table_001/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/wood_table_001/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/wood_table_001/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Asphalt 06",
+  "id": "asphalt_06",
+  "author": "Jan Martens",
+  "source": "https://polyhaven.com/a/asphalt_06",
+  "license": "CC0 1.0",
+  "tags": [
+    "asphalt",
+    "outdoor",
+    "floor",
+    "road",
+    "rough",
+    "dirty",
+    "scuffed",
+    "driveway texture",
+    "sidewalk",
+    "hard surface",
+    "handmade",
+    "raw"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/asphalt_06/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_06/asphalt_06_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

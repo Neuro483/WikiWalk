@@ -1,0 +1,26 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Snow Floor",
+  "id": "snow_floor",
+  "author": "eye-candy.xyz",
+  "source": "https://polyhaven.com/a/snow_floor",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "floor",
+    "snow",
+    "asphalt",
+    "rough"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/snow_floor/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_floor/snow_floor_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

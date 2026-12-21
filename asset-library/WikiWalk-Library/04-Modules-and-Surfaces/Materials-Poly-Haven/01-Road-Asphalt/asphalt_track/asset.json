@@ -1,0 +1,44 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Asphalt Track",
+  "id": "asphalt_track",
+  "author": "Dimitrios Savva",
+  "source": "https://polyhaven.com/a/asphalt_track",
+  "license": "CC0 1.0",
+  "tags": [
+    "asphalt",
+    "track",
+    "racing",
+    "road",
+    "speedway",
+    "asphalt road",
+    "race track",
+    "tarmac road"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/asphalt_track/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_track/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_track/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_track/asphalt_track_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Dry Ground Rocks",
+  "id": "dry_ground_rocks",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/dry_ground_rocks",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "outdoor",
+    "natural",
+    "mud",
+    "rocks",
+    "cracked",
+    "ground",
+    "dry",
+    "parched",
+    "soil",
+    "dirt",
+    "stones",
+    "rough",
+    "stony"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/dry_ground_rocks/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_ground_rocks/dry_ground_rocks_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

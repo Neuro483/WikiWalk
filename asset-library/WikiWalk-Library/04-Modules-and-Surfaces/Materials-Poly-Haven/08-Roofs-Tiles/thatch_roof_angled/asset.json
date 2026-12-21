@@ -1,0 +1,37 @@
+{
+  "category": "08-Roofs-Tiles",
+  "title": "Thatch Roof Angled",
+  "id": "thatch_roof_angled",
+  "author": "Rob Tuytel, Dimitrios Savva",
+  "source": "https://polyhaven.com/a/thatch_roof_angled",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "man made",
+    "roofing",
+    "rough",
+    "thatch",
+    "reed",
+    "roof",
+    "structure",
+    "structural",
+    "weathered",
+    "straw",
+    "grass",
+    "hut",
+    "medieval",
+    "village",
+    "house",
+    "hay"
+  ],
+  "local": [
+    {
+      "path": "08-Roofs-Tiles/thatch_roof_angled/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/thatch_roof_angled/thatch_roof_angled_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

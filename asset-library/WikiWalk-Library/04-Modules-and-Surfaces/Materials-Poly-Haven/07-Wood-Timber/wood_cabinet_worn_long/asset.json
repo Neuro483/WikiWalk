@@ -1,0 +1,49 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Wood Cabinet Worn Long",
+  "id": "wood_cabinet_worn_long",
+  "author": "Dimitrios Savva, Rico Cilliers",
+  "source": "https://polyhaven.com/a/wood_cabinet_worn_long",
+  "license": "CC0 1.0",
+  "tags": [
+    "man made",
+    "wood",
+    "indoor",
+    "wall",
+    "floor",
+    "planks",
+    "cabinet",
+    "worn",
+    "non square",
+    "long",
+    "rough",
+    "old",
+    "weathered",
+    "damaged",
+    "discolored",
+    "wooden",
+    "chipped",
+    "stained",
+    "red",
+    "cabin",
+    "aged",
+    "antique",
+    "rustic",
+    "vintage",
+    "distressed",
+    "ancient",
+    "historic",
+    "textured",
+    "grungy"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/wood_cabinet_worn_long/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_1k.jpg",
+      "size": [
+        512,
+        256
+      ]
+    }
+  ]
+}

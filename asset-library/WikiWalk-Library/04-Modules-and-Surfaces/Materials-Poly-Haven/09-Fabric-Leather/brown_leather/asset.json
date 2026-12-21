@@ -1,0 +1,47 @@
+{
+  "category": "09-Fabric-Leather",
+  "title": "Brown Leather",
+  "id": "brown_leather",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_leather",
+  "license": "CC0 1.0",
+  "tags": [
+    "fabric",
+    "leather",
+    "brown",
+    "chair",
+    "seat",
+    "upholstery",
+    "vintage",
+    "matte",
+    "wrinkled",
+    "textile ",
+    "creased"
+  ],
+  "local": [
+    {
+      "path": "09-Fabric-Leather/brown_leather/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "09-Fabric-Leather/brown_leather/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "09-Fabric-Leather/brown_leather/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Gravel Road",
+  "id": "gravel_road",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/gravel_road",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "natural",
+    "terrain",
+    "rock",
+    "road",
+    "asphalt",
+    "dirty",
+    "man made",
+    "old",
+    "worn",
+    "rough",
+    "aged",
+    "stone",
+    "gravel",
+    "gravelly",
+    "gravelly texture",
+    "gravelly ground",
+    "driveway",
+    "driveway gravel",
+    "pebbly",
+    "gritty texture"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/gravel_road/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_road/gravel_road_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

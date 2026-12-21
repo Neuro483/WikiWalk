@@ -1,0 +1,32 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Sandy Gravel",
+  "id": "sandy_gravel",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/sandy_gravel",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "sand",
+    "gravel",
+    "rough",
+    "weathered",
+    "stones",
+    "sandy",
+    "gravelly ground",
+    "gravelly texture",
+    "gravelly",
+    "gritty",
+    "coarse"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/sandy_gravel/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/sandy_gravel/sandy_gravel_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

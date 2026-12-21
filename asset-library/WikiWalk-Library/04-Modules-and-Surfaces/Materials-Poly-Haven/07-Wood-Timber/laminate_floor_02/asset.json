@@ -1,0 +1,49 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Laminate Floor 02",
+  "id": "laminate_floor_02",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/laminate_floor_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "man made",
+    "indoor",
+    "clean",
+    "wood",
+    "even",
+    "flat",
+    "wooden",
+    "laminate",
+    "smooth",
+    "tiles",
+    "brown",
+    "planks"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/laminate_floor_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/laminate_floor_02/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "07-Wood-Timber/laminate_floor_02/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/laminate_floor_02/laminate_floor_02_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

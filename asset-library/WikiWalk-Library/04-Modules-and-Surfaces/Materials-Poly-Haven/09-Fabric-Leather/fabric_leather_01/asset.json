@@ -1,0 +1,32 @@
+{
+  "category": "09-Fabric-Leather",
+  "title": "Fabric Leather 01",
+  "id": "fabric_leather_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/fabric_leather_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "fabric",
+    "leather",
+    "couch",
+    "seat",
+    "chair",
+    "wrinkled",
+    "aged",
+    "vintage",
+    "textile ",
+    "creased",
+    "stitched",
+    "upholstery"
+  ],
+  "local": [
+    {
+      "path": "09-Fabric-Leather/fabric_leather_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

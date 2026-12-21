@@ -1,0 +1,45 @@
+{
+  "category": "11-Soil-Grass-Sand",
+  "title": "Brown Mud Dry",
+  "id": "brown_mud_dry",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/brown_mud_dry",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "collection: the_shed",
+    "mud",
+    "dirt",
+    "stones",
+    "dry",
+    "ground"
+  ],
+  "local": [
+    {
+      "path": "11-Soil-Grass-Sand/brown_mud_dry/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "11-Soil-Grass-Sand/brown_mud_dry/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "11-Soil-Grass-Sand/brown_mud_dry/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_dry/brown_mud_dry_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

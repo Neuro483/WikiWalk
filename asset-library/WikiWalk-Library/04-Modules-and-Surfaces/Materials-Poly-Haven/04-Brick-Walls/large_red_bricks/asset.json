@@ -1,0 +1,29 @@
+{
+  "category": "04-Brick-Walls",
+  "title": "Large Red Bricks",
+  "id": "large_red_bricks",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/large_red_bricks",
+  "license": "CC0 1.0",
+  "tags": [
+    "brick",
+    "wall",
+    "man made",
+    "outdoor",
+    "indoor",
+    "clean",
+    "red",
+    "large",
+    "rough"
+  ],
+  "local": [
+    {
+      "path": "04-Brick-Walls/large_red_bricks/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_red_bricks/large_red_bricks_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "category": "06-Metal-Industrial",
+  "title": "Blue Metal Plate",
+  "id": "blue_metal_plate",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/blue_metal_plate",
+  "license": "CC0 1.0",
+  "tags": [
+    "metal",
+    "industrial",
+    "scratched",
+    "metal sheet",
+    "painted",
+    "scratches",
+    "scuffed",
+    "steel panel",
+    "abrasion marks",
+    "blue",
+    "metal plate"
+  ],
+  "local": [
+    {
+      "path": "06-Metal-Industrial/blue_metal_plate/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

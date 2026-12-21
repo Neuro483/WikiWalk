@@ -1,0 +1,35 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Worn Asphalt",
+  "id": "worn_asphalt",
+  "author": "Amal Kumar",
+  "source": "https://polyhaven.com/a/worn_asphalt",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "asphalt",
+    "asphalt road",
+    "petals",
+    "plant debris",
+    "outdoor",
+    "cracked",
+    "driveway",
+    "sticks",
+    "twigs",
+    "leaf litter",
+    "worn",
+    "coarse",
+    "gritty",
+    "gravelly"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/worn_asphalt/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "category": "01-Road-Asphalt",
+  "title": "Asphalt Pit Lane",
+  "id": "asphalt_pit_lane",
+  "author": "Dimitrios Savva",
+  "source": "https://polyhaven.com/a/asphalt_pit_lane",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "asphalt",
+    "road",
+    "asphalt road",
+    "roadway",
+    "tarmac road",
+    "race track",
+    "pit lane"
+  ],
+  "local": [
+    {
+      "path": "01-Road-Asphalt/asphalt_pit_lane/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_pit_lane/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "01-Road-Asphalt/asphalt_pit_lane/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_pit_lane/asphalt_pit_lane_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

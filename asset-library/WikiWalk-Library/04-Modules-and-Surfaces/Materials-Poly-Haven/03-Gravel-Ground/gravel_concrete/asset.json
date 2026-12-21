@@ -1,0 +1,47 @@
+{
+  "category": "03-Gravel-Ground",
+  "title": "Gravel Concrete",
+  "id": "gravel_concrete",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/gravel_concrete",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "outdoor",
+    "man made",
+    "concrete",
+    "plaster-concrete",
+    "rough",
+    "uneven",
+    "stones",
+    "gravel",
+    "dry",
+    "cement"
+  ],
+  "local": [
+    {
+      "path": "03-Gravel-Ground/gravel_concrete/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_concrete/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "03-Gravel-Ground/gravel_concrete/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/gravel_concrete/gravel_concrete_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "category": "12-Snow-Ice",
+  "title": "Snow 01",
+  "id": "snow_01",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/snow_01",
+  "license": "CC0 1.0",
+  "tags": [
+    "terrain",
+    "natural",
+    "outdoor",
+    "snow",
+    "rough",
+    "uneven",
+    "footprints",
+    "powdery",
+    "trail",
+    "snowfield"
+  ],
+  "local": [
+    {
+      "path": "12-Snow-Ice/snow_01/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "12-Snow-Ice/snow_01/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "12-Snow-Ice/snow_01/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/snow_01/snow_01_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

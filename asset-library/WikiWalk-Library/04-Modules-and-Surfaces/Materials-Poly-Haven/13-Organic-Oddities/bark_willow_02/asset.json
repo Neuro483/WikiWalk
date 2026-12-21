@@ -1,0 +1,46 @@
+{
+  "category": "13-Organic-Oddities",
+  "title": "Bark Willow 02",
+  "id": "bark_willow_02",
+  "author": "Charlotte Baglioni",
+  "source": "https://polyhaven.com/a/bark_willow_02",
+  "license": "CC0 1.0",
+  "tags": [
+    "outdoor",
+    "natural",
+    "wood",
+    "raw wood",
+    "bark",
+    "rough",
+    "dry",
+    "nature",
+    "tree",
+    "forest"
+  ],
+  "local": [
+    {
+      "path": "13-Organic-Oddities/bark_willow_02/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_diff_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "13-Organic-Oddities/bark_willow_02/NormalGL.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_nor_gl_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    },
+    {
+      "path": "13-Organic-Oddities/bark_willow_02/Roughness.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_willow_02/bark_willow_02_rough_1k.jpg",
+      "size": [
+        768,
+        768
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "category": "07-Wood-Timber",
+  "title": "Wood Floor",
+  "id": "wood_floor",
+  "author": "Dimitrios Savva",
+  "source": "https://polyhaven.com/a/wood_floor",
+  "license": "CC0 1.0",
+  "tags": [
+    "floor",
+    "wood",
+    "man made",
+    "clean",
+    "wooden",
+    "wooden flooring ",
+    "grain",
+    "wood grain",
+    "interior design",
+    "interior",
+    "flooring"
+  ],
+  "local": [
+    {
+      "path": "07-Wood-Timber/wood_floor/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

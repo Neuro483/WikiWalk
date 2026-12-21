@@ -1,0 +1,31 @@
+{
+  "category": "09-Fabric-Leather",
+  "title": "Denim Fabric",
+  "id": "denim_fabric",
+  "author": "Rob Tuytel",
+  "source": "https://polyhaven.com/a/denim_fabric",
+  "license": "CC0 1.0",
+  "tags": [
+    "fabric",
+    "denim",
+    "jeans",
+    "pants",
+    "cloth",
+    "clothing",
+    "stitching",
+    "textile",
+    "fashion",
+    "creased",
+    "folds"
+  ],
+  "local": [
+    {
+      "path": "09-Fabric-Leather/denim_fabric/Color.jpg",
+      "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric/denim_fabric_diff_1k.jpg",
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}
