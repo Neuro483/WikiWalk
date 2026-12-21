@@ -1,0 +1,47 @@
+name: Import asset library
+on:
+  push:
+    paths:
+      - '.github/workflows/import-assets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install gdown
+      - name: Download and verify
+        run: |
+          mkdir -p /tmp/wiki-assets
+          cd /tmp/wiki-assets
+          gdown '19mHihnjNnwCfmg4Ul-VwlkDVEFuYjHBJ' -O part01
+          gdown '1S_OyxuXmO2SmcZ-MOBSlIKi-IWTShdAo' -O part02
+          gdown '1LNafuR9vv8NG4wudqb7Sa9DOuJqhEpUG' -O part03
+          gdown '1B7gRtxpg3PDNvvI4U9-Uw2_buZPJ8W7q' -O part04
+          gdown '1m2oovE8ywj8P51Uu36xJ1mid8DbbP58V' -O part05
+          gdown '1N7qatJXEhFp43Pe0k3taXqj8RNQqyztS' -O part06
+          gdown '10bxe0UzKjduU1YYTVbv7GnNUBJB4G2zW' -O part07
+          gdown '10bsU20suMOrlnaw0no5V9tgQs8BiZy5X' -O part08
+          gdown '1yDc0k-ii9JMqlUeZSmjd2JAY1Nq_enea' -O part09
+          gdown '1Ur3mEDmORoSvvCeRaI_gxjMOse-DRrKW' -O part10
+          gdown '1TdLUyLvYGZwvUhGoOSCtMU9QgbBCrT1R' -O part11
+          gdown '1NHbzPWystZaAj5fTtu6IVWo0fxC5c_2i' -O part12
+          gdown '1dXMFAQJFmw3L34gtfMmaMYnZEblza7ey' -O part13
+          gdown '1m_6k-3GfyLTNYBpK9UYGcu6oceaKqYZl' -O part14
+          gdown '1iYVwvA20hYYfRlm3YfL6nTgNrRwX6FLR' -O part15
+          gdown '1CIJNAWcaEVfsOKbATTjVW9y_Za5LFUQK' -O part16
+          cat part* > assets.zip
+          echo '0a4393a9abce0889008eac4813501c10a3c975752738c89b614e1a7595e9a97a  assets.zip' | sha256sum -c -
+          unzip -tq assets.zip
+      - name: Import
+        run: |
+          mkdir -p asset-library
+          unzip -q /tmp/wiki-assets/assets.zip -d asset-library
+          if find asset-library -type f -size +100M | grep .; then exit 1; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add asset-library
+          git diff --cached --quiet || git commit -m 'Import WikiWalk asset library'
+          git push origin HEAD:main
