@@ -2674,7 +2674,10 @@ func long_take(t):
    # The first glance through the cut follows another box in the same row.
    var focus=1.-smoothstep(339.45,341.36,t)
    frame(pos,aim.lerp(Vector3(21.,1.09,-2.),focus*.83),lerpf(69.+4.*sin(PI*u),61.,focus),.016*sin(u*TAU)*(1.-focus))
+  var simpler:=locs[n].get_node_or_null("SimplerWays") as Node3D
+  if simpler and shot[3]!="roof":simpler.hide()
   if shot[3]=="roof":
+   preload("res://press/claude/roof_clocks.gd").on_roof(locs[n],t,true)
    var gate=locs[n].get_node_or_null("RoofThreshold1658")
    if not gate:
     gate=preload("res://press/roof_threshold1658.gd").new()
@@ -2758,7 +2761,10 @@ func long_take(t):
    var yard=w.get_node_or_null("WorkingDovecoteYard")
    if yard:yard.run(t-(379.0 if id==9 else 432.4))
   animate_room(w,id,r,t,relative)
-  if id==20:preload("res://press/eiffel_viewer.gd").sample_on(w,t,false)
+  if id==20:
+   preload("res://press/eiffel_viewer.gd").sample_on(w,t,false)
+   preload("res://press/claude/roof_clocks.gd").on_roof(w,t,false)
+   preload("res://press/claude/poorer_world.gd").on(w,t)
   if id==6 and t>=322.09 and t<327.14:
    var release=smoothstep(323.91,327.14,t)
    var view_box=Vector3(0.,1.56,5.48)
@@ -2914,6 +2920,13 @@ func decorate(w,id):
  if id in [17,18,19]:
   preload("res://press/workshop_dress642.gd").new().setup(w,studio,w.get_node_or_null("Direction"))
 func animate_room(w,id,r,t,u):
+ if id in [18,19]:
+  var shadows:=w.get_node_or_null("ShadowMen") as Node3D
+  if not shadows:
+   shadows=preload("res://press/claude/shadow_men.gd").new()
+   w.add_child(shadows)
+   shadows.setup()
+  shadows.sample(t,eye.global_position)
  if id in [23,24]:
   var swans:=w.get_node_or_null("TyreSwans") as Node3D
   if not swans:
