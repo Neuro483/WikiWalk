@@ -1,0 +1,3 @@
+- Liberation Serif Regular and Liberation Mono Regular, upstream [Liberation Fonts](https://github.com/liberation-fonts/liberation-fonts), distribution package fonts-liberation. See Liberation-LICENSE.txt.
+- DejaVu Sans Condensed Bold, upstream [DejaVu fonts](https://dejavu-fonts.github.io/), distribution package fonts-dejavu-extra; see DejaVu-LICENSE.txt.
+- Unmodified font binaries. No fonts are applied to photographs, documents or screenshots of historical webpages.

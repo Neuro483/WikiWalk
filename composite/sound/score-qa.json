@@ -1,0 +1,18 @@
+{
+  "codec_frames": 24975600,
+  "duration_s": 1040.65,
+  "mono_sample_rate": 24000,
+  "stem_peak_dBFS": -13.55,
+  "non_silent_sec": 492.38,
+  "music_bus_non_silent_RMS_dBFS": -49.86,
+  "old": {
+    "codec_frames": 24975600,
+    "duration_s": 1040.65,
+    "mono_sample_rate": 24000,
+    "stem_peak_dBFS": -22.8,
+    "non_silent_sec": 849.02,
+    "music_bus_non_silent_RMS_dBFS": -55.77
+  },
+  "median_voice_over_music_dB": 23.25,
+  "p10_voice_over_music_dB": 12.82
+}

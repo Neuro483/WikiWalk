@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "file": "abyss-full.wav",
+      "duration": 4.67,
+      "peak_dBFS": -17.81,
+      "rms_dBFS": -38.87,
+      "start_sec": 14.65,
+      "landing_peak_sec": 18.85
+    },
+    {
+      "file": "abyss-bed-only.wav",
+      "duration": 4.67,
+      "peak_dBFS": -24.3,
+      "rms_dBFS": -40.1,
+      "start_sec": 14.65
+    },
+    {
+      "file": "abyss-landing-only.wav",
+      "duration": 0.39,
+      "peak_dBFS": -17.8,
+      "rms_dBFS": -34.18,
+      "start_sec": 18.80675,
+      "landing_peak_sec": 18.85
+    }
+  ],
+  "mo": true,
+  "sample_rate": 24000,
+  "bus": {
+    "name": "Actions",
+    "volume_dB": -10
+  },
+  "stems": {
+    "air.stream": [
+      [
+        10.05,
+        11.46
+      ],
+      [
+        16.98,
+        17.29
+      ],
+      [
+        12.76,
+        13.43
+      ],
+      [
+        13.74,
+        14.67
+      ]
+    ],
+    "foley.stream": [
+      [
+        50.0,
+        50.25
+      ],
+      [
+        712.99,
+        713.18
+      ]
+    ]
+  },
+  "cues": {
+    "approach": 14.65,
+    "submersion": 16.2,
+    "drop": 17.8,
+    "landing_peak": 18.85
+  },
+  "credits": "All source sound is pre-existing. Project air.stream adaptation CC BY-SA 4.0; source ocean field recording Luftrum · Oceanwavescrushing · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg. New montage altered timing, spectra and level. Existing credits.txt carries foley attribution; no new material was generated."
+}

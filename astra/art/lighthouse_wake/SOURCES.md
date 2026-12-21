@@ -1,0 +1,3 @@
+- Willem Dafoe as Thomas Wake, Robert Eggers's The Lighthouse (2019): authentic A24 press still, https://a24films.com/films/the-lighthouse and https://api-asset-production.s3.amazonaws.com/media/images/TLH_ThumbA_x31IytK.jpg. Hand-masked face only, downsampled. Film-still rights for public distribution not cleared.
+- Lighthouse by Robert Mirabelle, 2017, CC BY 3.0, https://poly.pizza/m/3gEvVZoTN7e. Geometry preserved; materials tinted and scale adapted for the scene. https://creativecommons.org/licenses/by/3.0/
+- Existing project Rock_Medium_1 and stone/patina material sources retained.

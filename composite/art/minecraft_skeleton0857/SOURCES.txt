@@ -1,0 +1,5 @@
+Minecraft: Bedrock Edition vanilla sample Skeleton geometry and texture, Mojang AB, retrieved from official public Bedrock add-on samples repository. Original JSON and PNG bytes retained; procedural loader interprets the original atlas/cubes and bone pivots in Godot, with only scene pose, lighting and scale adapted.
+https://github.com/Mojang/bedrock-samples/blob/main/resource_pack/models/entity/skeleton.geo.json
+https://github.com/Mojang/bedrock-samples/blob/main/resource_pack/textures/entity/skeleton/skeleton.png
+https://github.com/Mojang/bedrock-samples/blob/main/LICENSE.md
+Vanilla sample assets are subject to Minecraft EULA; no independent open asset license, rights transfer or endorsement asserted. Cage is WikiWalk scene dressing, not an original Minecraft object.

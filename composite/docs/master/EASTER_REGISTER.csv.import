@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://k3p42j03hcnl"
+
+[deps]
+
+files=["res://docs/master/EASTER_REGISTER.legacy.translation", "res://docs/master/EASTER_REGISTER.audit.translation", "res://docs/master/EASTER_REGISTER.planned.translation", "res://docs/master/EASTER_REGISTER.independent.translation"]
+
+source_file="res://docs/master/EASTER_REGISTER.csv"
+dest_files=["res://docs/master/EASTER_REGISTER.legacy.translation", "res://docs/master/EASTER_REGISTER.audit.translation", "res://docs/master/EASTER_REGISTER.planned.translation", "res://docs/master/EASTER_REGISTER.independent.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

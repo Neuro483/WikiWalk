@@ -1,0 +1,5 @@
+# Afiches / musical dictionary
+- Crazy Frog, «Axel F» (2005), [official video](https://www.youtube.com/watch?v=k85mRPqvMbE), [actual frame thumbnail](https://i.ytimg.com/vi/k85mRPqvMbE/hq1.jpg). Cropped to remove letterbox and highlight the original character; no added sound.
+- Rick Astley, «Never Gonna Give You Up» (1987), [official music video / 4K remaster](https://www.youtube.com/watch?v=dQw4w9WgXcQ), [actual clip frame thumbnail](https://i.ytimg.com/vi/dQw4w9WgXcQ/hq3.jpg). Original video material, not impersonation; no added sound.
+- SunStroke Project & Olia Tira, «Run Away», Grand Final Eurovision 2010. [RTVE original broadcaster archival page](https://www.rtve.es/play/videos/eurovision/eurovision-2010-final-moldavia/785762/), [photograph provided by RTVE](https://img.rtve.es/imagenes/eurovision-2010-final-moldavia/1275168000810.jpg). This is an original still from the performance featuring Sergey Stepanov, not a purported capture of the exact viral solo.
+- No new rights are claimed. Rights in photos, clips and character artwork remain with their holders.

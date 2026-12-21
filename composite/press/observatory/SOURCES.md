@@ -1,0 +1,2 @@
+earth-nasa.png: authentic NASA Blue Marble SVS #2915, Eric Sokolowsky (GST) / NASA GSFC, MODIS/Terra, NASA Earth Observatory with Reto Stöckli data. https://science.nasa.gov/svs/blue-marble-a-seamless-image-mosaic-of-the-earth-wms/
+Physical supports, proof press and optics are modeled geometry. Surfaces reuse existing Poly Haven reproduction textures; maps and models are existing project assets. No generated images.

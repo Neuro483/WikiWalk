@@ -1,0 +1,2 @@
+- Windows XP Professional Setup, экран T−39 («Setup will complete in approximately: 39 minutes»). Подлинный снимок интерфейса Microsoft из [архивного учебного документа SANS, PDF, стр. 11](https://www.sans.org/media/security-training/os_install2.pdf#page=11). Извлечён встроенный 640×480: объект 89 0, пиксели не дорисованы.
+- Короткая фаза загрузки на существующем CRT перед www.; не меняет реплику, кадрирование, длительность или звук. Исходная графика Microsoft, отдельное разрешение на публичное использование не утверждается.

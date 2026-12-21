@@ -1,0 +1,280 @@
+{
+  "filename": "reactive.stream",
+  "sample_count": 24975600,
+  "channel_count": 1,
+  "audio_rate": 24000,
+  "length_s": 1040.65,
+  "target_bus": "Actions",
+  "bus_gain_db": -10,
+  "pre_bus_peak_dBFS": -24.12,
+  "post_bus_peak_dBFS": -34.12,
+  "groups": 6,
+  "cues": [
+    {
+      "group": "puddle",
+      "peak_at_s": 8.23,
+      "start_s": 8.14775,
+      "end_s": 8.285625,
+      "source": "project_air",
+      "source_interval_s": [
+        1.971,
+        2.113
+      ],
+      "approx_post_bus_peak_dBFS": -42.8,
+      "purpose": "ближняя дождёвая капля тише голосовой дорожки",
+      "decoded_peak_at_s": 8.23
+    },
+    {
+      "group": "puddle",
+      "peak_at_s": 8.53,
+      "start_s": 8.500417,
+      "end_s": 8.627708,
+      "source": "project_air",
+      "source_interval_s": [
+        4.156,
+        4.282
+      ],
+      "approx_post_bus_peak_dBFS": -45.0,
+      "purpose": "вторая капля уже дальше от взгляда",
+      "decoded_peak_at_s": 8.53
+    },
+    {
+      "group": "puddle",
+      "peak_at_s": 8.81,
+      "start_s": 8.713958,
+      "end_s": 8.863375,
+      "source": "project_air",
+      "source_interval_s": [
+        1.976,
+        2.1
+      ],
+      "approx_post_bus_peak_dBFS": -48.5,
+      "purpose": "капли уходят перед сменой среды",
+      "decoded_peak_at_s": 8.81
+    },
+    {
+      "group": "puddle",
+      "peak_at_s": 9.2,
+      "start_s": 8.970792,
+      "end_s": 9.300792,
+      "source": "project_air",
+      "source_interval_s": [
+        10.785,
+        11.115
+      ],
+      "approx_post_bus_peak_dBFS": -47.4,
+      "purpose": "низкий хвост настоящей волны на подводке; без дополнительного всплеска",
+      "decoded_peak_at_s": 9.218167
+    },
+    {
+      "group": "mail",
+      "peak_at_s": 309.19,
+      "start_s": 309.154625,
+      "end_s": 309.289708,
+      "source": "tack",
+      "source_interval_s": [
+        0.072,
+        0.226
+      ],
+      "approx_post_bus_peak_dBFS": -38,
+      "purpose": "флажок 1 доходит до металлического упора",
+      "decoded_peak_at_s": 309.19
+    },
+    {
+      "group": "mail",
+      "peak_at_s": 309.67,
+      "start_s": 309.623042,
+      "end_s": 309.8185,
+      "source": "tack",
+      "source_interval_s": [
+        0.071,
+        0.243
+      ],
+      "approx_post_bus_peak_dBFS": -41,
+      "purpose": "ответ второго флажка; чуть дальше",
+      "decoded_peak_at_s": 309.67
+    },
+    {
+      "group": "mail",
+      "peak_at_s": 310.15,
+      "start_s": 310.109083,
+      "end_s": 310.290083,
+      "source": "tack",
+      "source_interval_s": [
+        0.08,
+        0.223
+      ],
+      "approx_post_bus_peak_dBFS": -43,
+      "purpose": "короткое подтверждение дальнего флажка",
+      "decoded_peak_at_s": 310.15
+    },
+    {
+      "group": "caves",
+      "peak_at_s": 582.92,
+      "start_s": 582.780458,
+      "end_s": 583.250792,
+      "source": "step",
+      "source_interval_s": [
+        0.97,
+        1.3
+      ],
+      "approx_post_bus_peak_dBFS": -36,
+      "purpose": "перенос веса после входа за фотографией",
+      "decoded_peak_at_s": 582.92
+    },
+    {
+      "group": "caves",
+      "peak_at_s": 583.86,
+      "start_s": 583.703,
+      "end_s": 584.212542,
+      "source": "step",
+      "source_interval_s": [
+        3.31,
+        3.69
+      ],
+      "approx_post_bus_peak_dBFS": -34.8,
+      "purpose": "слышнее в естественном выдохе речи; второй близкий шаг",
+      "decoded_peak_at_s": 583.86
+    },
+    {
+      "group": "caves",
+      "peak_at_s": 584.76,
+      "start_s": 584.597667,
+      "end_s": 585.149542,
+      "source": "step",
+      "source_interval_s": [
+        3.96,
+        4.35
+      ],
+      "approx_post_bus_peak_dBFS": -39,
+      "purpose": "третий шаг, от стены приходит короткое отражение",
+      "decoded_peak_at_s": 584.76
+    },
+    {
+      "group": "kitchen",
+      "peak_at_s": 656.3073,
+      "start_s": 656.239625,
+      "end_s": 656.529208,
+      "source": "lid",
+      "source_interval_s": [
+        0.112,
+        0.39
+      ],
+      "approx_post_bus_peak_dBFS": -38.3,
+      "purpose": "дребезг металлической крышки, когда она садится на край",
+      "decoded_peak_at_s": 656.307292
+    },
+    {
+      "group": "kitchen",
+      "peak_at_s": 658.8777,
+      "start_s": 658.822125,
+      "end_s": 659.063875,
+      "source": "lid",
+      "source_interval_s": [
+        0.112,
+        0.39
+      ],
+      "approx_post_bus_peak_dBFS": -34.75,
+      "purpose": "дребезг металлической крышки, когда она садится на край",
+      "decoded_peak_at_s": 658.890208
+    },
+    {
+      "group": "kitchen",
+      "peak_at_s": 677.2,
+      "start_s": 677.122417,
+      "end_s": 677.362417,
+      "source": "ceramic",
+      "source_interval_s": [
+        2.55,
+        2.79
+      ],
+      "approx_post_bus_peak_dBFS": -39.3,
+      "purpose": "ложка коротко звякает о миску, когда тележка доезжает до света",
+      "decoded_peak_at_s": 677.2
+    },
+    {
+      "group": "clock",
+      "peak_at_s": 751.96,
+      "start_s": 751.905667,
+      "end_s": 752.104667,
+      "source": "tack",
+      "source_interval_s": [
+        0.058,
+        0.257
+      ],
+      "approx_post_bus_peak_dBFS": -37.1,
+      "purpose": "выключатель в мастерской; свет зажигается в том же движении",
+      "decoded_peak_at_s": 751.96
+    },
+    {
+      "group": "clock",
+      "peak_at_s": 771.42,
+      "start_s": 771.367333,
+      "end_s": 771.70775,
+      "source": "ratchet",
+      "source_interval_s": [
+        7.29,
+        7.61
+      ],
+      "approx_post_bus_peak_dBFS": -38.0,
+      "purpose": "короткая работа зубьев при возврате шестерни",
+      "decoded_peak_at_s": 771.42
+    },
+    {
+      "group": "clock",
+      "peak_at_s": 773.06,
+      "start_s": 773.002333,
+      "end_s": 773.191208,
+      "source": "ratchet",
+      "source_interval_s": [
+        4.42,
+        4.59
+      ],
+      "approx_post_bus_peak_dBFS": -34.3,
+      "purpose": "защёлка садится, когда мастер переносит вес на шестерню",
+      "decoded_peak_at_s": 773.06
+    },
+    {
+      "group": "rewrite",
+      "peak_at_s": 931.348,
+      "start_s": 931.187833,
+      "end_s": 931.506,
+      "source": "project_fol",
+      "source_interval_s": [
+        1002.18,
+        1002.46
+      ],
+      "approx_post_bus_peak_dBFS": -40,
+      "purpose": "просевшая доска встаёт на место, не дублировать рычаг",
+      "decoded_peak_at_s": 931.348
+    },
+    {
+      "group": "rewrite",
+      "peak_at_s": 931.657,
+      "start_s": 931.523583,
+      "end_s": 931.78525,
+      "source": "project_fol",
+      "source_interval_s": [
+        1002.43,
+        1002.71
+      ],
+      "approx_post_bus_peak_dBFS": -40.5,
+      "purpose": "соседняя доска доходит до пола",
+      "decoded_peak_at_s": 931.657
+    },
+    {
+      "group": "rewrite",
+      "peak_at_s": 932.08,
+      "start_s": 932.025167,
+      "end_s": 932.296792,
+      "source": "project_fol",
+      "source_interval_s": [
+        1002.57,
+        1002.79
+      ],
+      "approx_post_bus_peak_dBFS": -43.5,
+      "purpose": "последний негромкий контакт дальше по настилу",
+      "decoded_peak_at_s": 932.08
+    }
+  ]
+}
