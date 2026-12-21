@@ -1,0 +1,1 @@
+rock-dove.png: colour adaptation of bird_char_bird_col.png (Yo Frankie! open game art; see ../cast914/CREDITS.txt). Original UV layout, detail and alpha preserved. Used only on the pigeon acting in the story.

@@ -1,0 +1,3 @@
+# Yellow Submarine
+An alpha cutout of the actual 1968 production cel reproduced at https://www.the-paulmccartney-project.com/film/yellow-submarine/ ; scan https://www.the-paulmccartney-project.com/_images/wp-uploads/2024/08/yellow_submarine_production_cel_05.webp .
+The cel reproduces the intact artwork with its printed © King Features – Subafilms, Ltd., 1968 on the backing. See the film's official page for its provenance: https://www.thebeatles.com/node/15 . No RGB paint-over or reconstruction; alpha prepared using a polygon around the original drawing. Scene is a brief distant original cel translated in 3D space under existing darkness, not a reconstruction, clip, or 3D model. Public reuse rights are not asserted.

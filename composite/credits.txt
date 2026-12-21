@@ -1,0 +1,415 @@
+Wikipedia — excerpts reformatted for game screens, links to revision and contributors. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+0 Прогулка https://ru.wikipedia.org/w/index.php?oldid=85365162 https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%83%D0%BB%D0%BA%D0%B0?action=history
+1 Сегодня https://ru.wikipedia.org/w/index.php?oldid=151404199 https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F?action=history
+2 Википедия https://ru.wikipedia.org/w/index.php?oldid=156562092 https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F?action=history
+3 Домашняя лошадь https://ru.wikipedia.org/w/index.php?oldid=150328548 https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D1%8F%D1%8F_%D0%BB%D0%BE%D1%88%D0%B0%D0%B4%D1%8C?action=history
+4 Steinlaus https://de.wikipedia.org/w/index.php?oldid=272020156 https://de.wikipedia.org/wiki/Steinlaus?action=history
+6 Википедия : Страницы обсуждений https://ru.wikipedia.org/w/index.php?oldid=152889083 https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BA%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F:%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%8B_%D0%BE%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B9?action=history
+7 Медицина https://ru.wikipedia.org/w/index.php?oldid=152924543 https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0?action=history
+10 Fictitious entry https://en.wikipedia.org/w/index.php?oldid=1392374452 https://en.wikipedia.org/wiki/Fictitious_entry?action=history
+12 Zzxjoanw https://en.wikipedia.org/w/index.php?oldid=1371327285 https://en.wikipedia.org/wiki/Zzxjoanw?action=history
+13 New Oxford American Dictionary https://en.wikipedia.org/w/index.php?oldid=1387763268 https://en.wikipedia.org/wiki/New_Oxford_American_Dictionary?action=history
+14 Pigeon photography https://en.wikipedia.org/w/index.php?oldid=1391025963 https://en.wikipedia.org/wiki/Pigeon_photography?action=history
+15 Julius Neubronner https://en.wikipedia.org/w/index.php?oldid=1388594552 https://en.wikipedia.org/wiki/Julius_Neubronner?action=history
+16 Catacombs of Paris https://en.wikipedia.org/w/index.php?oldid=1389629478 https://en.wikipedia.org/wiki/Catacombs_of_Paris?action=history
+17 Les UX https://en.wikipedia.org/w/index.php?oldid=1390274329 https://en.wikipedia.org/wiki/Les_UX?action=history
+
+ЭКРАНЫ И ДВИЖУЩИЕСЯ ИЗОБРАЖЕНИЯ
+Фрагменты настоящих статей и их переложение для игры распространяются по CC BY-SA 4.0. Ссылки на авторов — в историях страниц выше. Графический интерфейс адаптирован, ссылки в игре ведут по сценарию. Некоторые русские страницы заменены материалом с той же темой на немецком или английском.
+Reiner Zaminski · Cthulhu.jpg. Отделение фона, тонирование, монтаж с водой. CC BY-SA 3.0, обработанное изображение net/deep.raw также CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Cthulhu.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+Eadweard Muybridge · Muybridge race horse animated. Public domain. Маска, покадровый атлас, тонирование.
+https://commons.wikimedia.org/wiki/File:Muybridge_race_horse_animated.gif
+
+ЗВУК
+Музыка и записи среды приведены к моно, смонтированы фрагментами, изменены уровни и затухания.
+Serg Childed · Summer thunderstorm in the woods. CC BY-SA 4.0. Адаптированная дорожка среды sound/air.stream распространяется по CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Summer_thunderstorm_in_the_woods.ogg
+https://creativecommons.org/licenses/by-sa/4.0/
+Luftrum · Oceanwavescrushing. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+https://creativecommons.org/licenses/by/3.0/
+Bruno Auzet / Freesound Community · Six Horses Galloping By. Указано CC0 на Wikimedia Commons.
+https://commons.wikimedia.org/wiki/File:Six_Horses_Galloping_By.ogg
+Oona Räisänen (Mysid) · Columba palumbus birdsong. Public domain.
+https://commons.wikimedia.org/wiki/File:Columba_palumbus_birdsong.ogg
+Darklanlan · Computer mouse single click. CC0.
+https://commons.wikimedia.org/wiki/File:Computer_mouse_single_click.ogg
+dolphinana · Arpeggio Dreamer. CC0.
+https://commons.wikimedia.org/wiki/File:Arpeggio_Dreamer.ogg
+HydroGene · 8-bit Music for GameDev – 05. Last Mission. CC0.
+https://commons.wikimedia.org/wiki/File:8-bit_Music_for_GameDev_-_05._Last_Mission.opus
+Erik Satie · Gymnopédie No. 1. Файл Teknopazzo, CC0.
+https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1..ogg
+https://creativecommons.org/publicdomain/zero/1.0/
+Исходный голос принадлежит автору проекта. Обработка bits — выборочные параллельные фрагменты, оригиналы не перезаписывались.
+
+Poly Haven • CC0 • https://polyhaven.com/license
+Снижение разрешения, тональная и цветовая обработка. Небо и материалы
+https://polyhaven.com/a/kloppenheim_06
+https://polyhaven.com/a/evening_road_01
+https://polyhaven.com/a/stone_floor
+https://polyhaven.com/a/rock_wall_02
+https://polyhaven.com/a/grass_path_2
+https://polyhaven.com/a/plank_flooring_04
+https://polyhaven.com/a/mossy_brick
+https://polyhaven.com/a/old_wood_floor
+
+Архив • Wikimedia Commons • общественное достояние. Кадрирование, уменьшение и тонирование
+Julius Neubronner
+https://commons.wikimedia.org/wiki/File:Pigeon_photographers_and_aerial_photographs.jpg
+Nadar (Gaspard-Félix Tournachon), Paris
+https://commons.wikimedia.org/wiki/File:Nadar,_View_in_the_Catacombs,_1861.jpg
+https://commons.wikimedia.org/wiki/File:Autoportrait_de_Nadar_dans_les_Catacombes.jpg
+https://commons.wikimedia.org/wiki/File:Nadar_-_Catacombes_de_Paris_-_NPS_77.jpg
+https://commons.wikimedia.org/wiki/File:Nadar_-_Catacombes_de_Paris_-_NPS_81.jpg
+https://commons.wikimedia.org/wiki/File:Nadar_-_Catacombes_de_Paris_-_NPS_79.jpg
+Новые материалы катакомб 9.14. Феликс Надар, «Манекен, тянущий тележку с костями», 1861, 84.XM.343.17. J. Paul Getty Museum Open Content, цифровая репродукция CC0 1.0. Репродукция обрезана до границ снимка.
+https://www.getty.edu/art/collection/object/104G1H
+https://media.getty.edu/iiif/image/b30722af-2f87-4855-bd4f-6011e0dc536c/full/1000,/0/default.jpg
+https://commons.wikimedia.org/wiki/File:CatacombParis.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+Галерея 09.9. Иллюстрации тем вымышленной биографии из Wikimedia Commons. Это не работы Маунтвайзел и не документация выставки Monster Truck. Размер файлов уменьшен. Лицензия каждого снимка сохранена.
+https://daveymoor.com/the-life-times-of/
+https://creativecommons.org/licenses/by/2.5/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+photo0.jpg  Джэксонвилл — Anthony Inswasty · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Mailbox_in_Jacksonville%2C_Florida.jpg
+
+photo1.jpg  Луизиана, 2005 — Robert Kaufmann / FEMA · PD
+https://commons.wikimedia.org/wiki/File:FEMA_-_20767_-_Photograph_by_Robert_Kaufmann_taken_on_12-21-2005_in_Louisiana.jpg
+
+photo2.jpg  Сельская почта — Popular Mechanics · PD
+https://commons.wikimedia.org/wiki/File:Rural_Free_Delivery_early_vehicle.JPG
+
+photo3.jpg  Сельская почта, ок. 1910 — Smithsonian National Postal Museum · No Known Copyright Restrictions
+https://commons.wikimedia.org/wiki/File:Rural_carrier_in_automobile_at_mailboxes%2C_c.1910.jpg
+
+photo4.jpg  После ледяной бури — MamaGeek · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:IceStorm08.jpg
+
+photo5.jpg  Пер-Лашез, гравюра — Courvoisier · PD
+https://commons.wikimedia.org/wiki/File:Courvoisier_-_View_of_Pere_Lachaise_Cemetery_from_the_Entrance.jpg
+
+photo6.jpg  Париж, Пер-Лашез — Peter Poradisch · CC BY 2.5
+https://commons.wikimedia.org/wiki/File:Pere_Lachaise_Chemin_Errazu.jpg
+
+photo7.jpg  Сигнальный флажок — Dupaski · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mailbox.JPG
+
+photo8.jpg  Ящик в тени — Rootology · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Mailbox_US_in_the_shade.jpg
+
+photo9.jpg  Почтовый ящик — NellieBly · PD
+https://commons.wikimedia.org/wiki/File:Mailbox.jpg
+
+guests/ — Kenney, CC0, https://creativecommons.org/publicdomain/zero/1.0/
+Jumper Pack (bunny1, spikeMan) https://opengameart.org/content/jumper-pack
+Platformer Art Deluxe (p1) https://opengameart.org/content/platformer-art-deluxe
+
+
+ПРОГУЛКА ПО ВИКИПЕДИИ   /   09.10
+Из собрания WikiWalk. Модели конвертированы для Godot, изменены масштаб, позы, материалы и свет. Flying Cthulhu — упрощение сетки, материал и монтаж с щупальцами. Фото, кадры хроники и веб-анимация кадрированы, масштабированы или собраны в атласы. Производные материалы с условием ShareAlike сохраняют соответствующую лицензию оригинала.
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/2.0/
+https://artlibre.org/licence/lal/en/
+
+Ястреб · Lugaru HD · Wolfire Games · CC BY-SA 3.0 Unported
+https://github.com/WolfireGames/lugaru/tree/6a58b62858d9c3c3630abf00bf43075f65a09d38
+
+Кролик, облегчённая сетка · Lugaru HD · Wolfire Games · CC BY-SA 3.0 Unported
+https://github.com/WolfireGames/lugaru/tree/6a58b62858d9c3c3630abf00bf43075f65a09d38
+
+Рабочий Tech Worker · MegaGlest · The Glest Team / The MegaGlest Team · CC BY-SA 3.0 Unported
+https://megaglest.org/license
+
+Car 2 TRB1 (2008) · TORCS · См. Source/TORCS/README.md · Free Art License
+https://torcs.sourceforge.net/licenses/
+
+Бабочка · Yo Frankie! · Blender Foundation / Apricot · CC BY 3.0
+https://apricot.blender.org/download/
+
+Крыса · Yo Frankie! · Blender Foundation / Apricot · CC BY 3.0
+https://apricot.blender.org/download/
+
+Fantasmagorie (1908) · Émile Cohl · Public domain по карточке, историческое изображение
+https://commons.wikimedia.org/wiki/File:Fantasmagorie_(1908).webm
+
+Scene from the elevator ascending Eiffel Tower (1900) · Edison Manufacturing Co. / Library of Congress · Public domain по карточке
+https://commons.wikimedia.org/wiki/File:Scene_from_the_elevator_ascending_Eiffel_Tower.ogv
+
+stone archway · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+stone archway top · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+stairs stone stone · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+door wood rounded · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+window rounded · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+flower box · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+vine corner · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+roof red dormer window · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+market stall blue · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+barrel open · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+crate apples angled · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+jutesack open · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+table prebuild · valsekamerplant · CC0 1.0
+https://valsekamerplant.itch.io/psx-style-going-medieval
+
+Paving Stones 147 · ambientCG · CC0 1.0
+https://ambientcg.com/view?id=PavingStones147
+
+Ктулху в полёте · TooManyDemons · архив Dragos Damian · CC BY 4.0
+https://sketchfab.com/3d-models/4737a3b84e00415b9d8bb42ae44285b2
+
+Щупальце · Quaternius · CC0 1.0
+https://poly.pizza/m/BR1vpIvvvv
+
+Лошадь · Quaternius · CC0 1.0
+https://poly.pizza/m/qvTrSG9pZF
+
+Голубь · Quaternius · CC0 1.0
+https://poly.pizza/m/9NGlBTpDEr
+
+Кролик · Quaternius · CC0 1.0
+https://poly.pizza/m/KRnXIKJbqp
+
+Компьютер 1990-х · Charlie · CC-BY 3.0
+https://poly.pizza/m/Bw55oYsbp8
+
+Zzxjoanw · 1903 · Rupert Hughes · Public domain
+https://commons.wikimedia.org/wiki/File:Zzxjoanw.png
+
+Табличка в зоопарке Дортмунда · Rupert Pupkin · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Steinlausgehege_ZooDo.jpg
+
+Каменная вошь · иллюстрация · Anton · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Steinlauswlp.png
+
+Набросок Ктулху · H. P. Lovecraft · Public domain
+https://commons.wikimedia.org/wiki/File:Cthulhu3.jpg
+
+Волны у Слайго · Curdles70 · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Storm_at_sea.jpg
+
+Нью-Йоркский автобус · тема Маунтвайзел · AEMoreira042281 · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:NYC_Transit_Authority_Mack_C-49_6259.jpg
+
+Нойброннер с голубем · 1914 · Agence Rol · Public domain
+https://commons.wikimedia.org/wiki/File:Julius_Neubronner_with_pigeon_and_camera_1914.jpg
+
+Голубиная камера · Автор неизвестен · Public domain
+https://commons.wikimedia.org/wiki/File:Pigeon_camera.jpg
+
+Патент CH192864 · лист 6 · Christian Adrian Michel (заявитель) · Public domain
+https://commons.wikimedia.org/wiki/File:CH192864%2C_page_6.png
+
+Более поздняя камера ЦРУ · CIA · Public domain
+https://commons.wikimedia.org/wiki/File:Pigeon_Camera_-_Flickr_-_The_Central_Intelligence_Agency.jpg
+
+Часы Пантеона из статьи Les UX · Kristine Riskær · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Clock_in_the_Paris_Panth%C3%A9on.jpg
+
+Фасад Пантеона · Jacques-Germain Soufflot · Public domain
+https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_Soufflot_-_%C3%A9levation_principale.png
+
+Устройство купола · 1881 · Pierre Chabat по Ронделе · Public domain
+https://commons.wikimedia.org/wiki/File:Coupe-Panth%C3%A9on-Armatures-Paris-France-1881.jpg
+
+Первая сохранившаяся главная в облике Nostalgia · Участники Википедии · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:First_preserved_Main_Page_of_Wikipedia.jpeg
+
+Снимок Википедии · 28.09.2002 · L337p4wn и участники Википедии · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Old_Wikipedia.png
+
+Ведутся работы · Alexis Jazz · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Under_construction_animated.gif
+
+Баннер стройки · JMichaelTX · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Under-Construction-Bulldozer.gif
+
+Вращающийся глобус · Marvel · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Rotating_earth_%28large%29.gif
+
+Париж · движущийся тротуар · Братья Люмьер · Public domain
+https://commons.wikimedia.org/wiki/File:Trottoir_m%C3%A9canique%2C_expo_universelle_1900_Paris.gif
+
+Шторм в Атлантике · 1900 · Edison · предположительно Alfred C. Abadie · Public domain
+https://commons.wikimedia.org/wiki/File:A_Storm_at_Sea_%281900%29.webm
+
+Париж · 1896–1900 · Сборник кинохроники с коррекцией скорости · Public domain
+https://commons.wikimedia.org/wiki/File:A_Trip_Through_Paris%2C_France%2C_Late_1890s.webm
+
+09.11 · Kenney Vleugels / Kenney · CC0 1.0 · нарезка, изменение скорости и громкости
+Kenney-beltHandle1.ogg  https://kenney.nl/assets/rpg-audio
+Kenney-bookClose.ogg  https://kenney.nl/assets/rpg-audio
+Kenney-card-fan-1.ogg  https://kenney.nl/assets/casino-audio
+Kenney-card-place-1.ogg  https://kenney.nl/assets/casino-audio
+Kenney-card-shove-3.ogg  https://kenney.nl/assets/casino-audio
+Kenney-cloth3.ogg  https://kenney.nl/assets/rpg-audio
+Kenney-creak1.ogg  https://kenney.nl/assets/rpg-audio
+Kenney-impactBell_heavy_001.ogg  https://kenney.nl/assets/impact-sounds
+Kenney-impactMetal_light_000.ogg  https://kenney.nl/assets/impact-sounds
+Kenney-impactMetal_light_002.ogg  https://kenney.nl/assets/impact-sounds
+Циферблат у пруда — кадрирование и круглая маска на основе Clock.jpg (см. выше).
+
+09.12 · Décors / animation / extraits muets
+International Film Service / Library of Congress · Public Domain Mark по карточке · https://commons.wikimedia.org/wiki/File:Krazy_Kat,_bugologist_-.webm
+NOAA Ocean Exploration, 2016 Deepwater Exploration of the Marianas · PD согласно NOAA; указать кредит экспедиции · https://oceanexplorer.noaa.gov/multimedia/video-playlist-best-jellyfish/
+Quaternius · CC0-1.0 · https://quaternius.com/packs/fantasypropsmegakit.html
+Quaternius · CC0-1.0 · https://quaternius.com/packs/medievalvillagemegakit.html
+Quaternius · CC0-1.0 · https://quaternius.com/packs/stylizednaturemegakit.html
+Quaternius · CC0-1.0 · https://quaternius.com/packs/zombieapocalypsekit.html
+Asphalt 01 · Dario Barresi, Charlotte Baglioni · CC0 · https://polyhaven.com/a/asphalt_01
+Habitat · camera0 · Lucasfilm / Quantum · https://frandallfarmer.github.io/neohabitat-doc/inspector/index.html
+The MIT License (MIT)
+
+Copyright (c) 1985 Lucasfilm Games Division and Quantum Computer Services
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+09.12 · Bruitages · fragments, changement de vitesse, mixage
+Ladrido perro · Edo.pt2 · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Ladrido_perro.ogg
+Cooker hood · Ezwa · Public domain · https://commons.wikimedia.org/wiki/File:Cooker_hood.ogg
+WWS CinemeccanicaprojectorVictoria9running · Work With Sounds / La Fonderie · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/ · https://commons.wikimedia.org/wiki/File:WWS_CinemeccanicaprojectorVictoria9running.ogg
+Bathtub water splashes.ogg · gradha · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Bathtub_water_splashes.ogg
+Boat landing at a wharf.ogg · ezwa · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Boat_landing_at_a_wharf.ogg
+Closing an old door.ogg · ezwa · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Closing_an_old_door.ogg
+Creaky wooden swivel chair.ogg · chocoholic · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Creaky_wooden_swivel_chair.ogg
+Flea market in the rain.ogg · stephan · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Flea_market_in_the_rain.ogg
+Gulls above the street at dawn.ogg · earthcalling · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Gulls_above_the_street_at_dawn.ogg
+Kenney-beltHandle1.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-beltHandle2.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-bookClose.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-bookFlip1.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-bookFlip2.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-bookFlip3.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-bookPlace2.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-card-shove-2.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/casino-audio
+Kenney-click3.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/ui-audio
+Kenney-click_001.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/interface-sounds
+Kenney-doorOpen_002.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/sci-fi-sounds
+Kenney-footstep00.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-footstep01.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-footstep02.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/rpg-audio
+Kenney-impactBell_heavy_002.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/impact-sounds
+Kenney-impactGlass_light_000.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/impact-sounds
+Kenney-impactGlass_light_001.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/impact-sounds
+Kenney-impactMetal_heavy_001.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/impact-sounds
+Kenney-impactMetal_light_001.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/impact-sounds
+Kenney-mouseclick1.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/ui-audio
+Kenney-switch1.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/ui-audio
+Kenney-switch10.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/ui-audio
+Kenney-switch11.ogg · Kenney Vleugels / Kenney · CC0 1.0 · https://kenney.nl/assets/ui-audio
+Restaurant ambience.ogg · stephan · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg
+Rusty metal door clasp.ogg · stephan · Public domain dedicated by author (PDsounds.org) · https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp.ogg
+09.12 · Cartographie et photographie
+Quaternius · Pirate Kit · CC0 · https://quaternius.com/packs/piratekit.html
+Singing of Birds · Library of Congress · 1871 · https://www.loc.gov/resource/ihas.100004017.0/?sp=1
+Peter Apian · Astronomicum Caesarium · Library of Congress · 1540 · https://www.loc.gov/resource/rbc0001.2023rosen0678/?sp=59
+Berlin, Potsdamer Platz, 14.11.1989 · U.S. Department of Defense · public domain · https://commons.wikimedia.org/wiki/File:A_crowd_of_West_German_citizens_gathers_at_the_newly_created_opening_in_the_Berlin_Wall_at_Potsdamer_Platz.jpg
+
+09.14
+Маунтвайзел · фотография предоставлена автором проекта как иллюстрация вымышленной биографии.
+Карта · Natural Earth 1:110m Admin 0 · public domain · https://www.naturalearthdata.com/
+Голубь с камерой · Bundesarchiv, Bild 183-R01996 · обтравка и адаптация CC BY-SA 3.0 DE · https://creativecommons.org/licenses/by-sa/3.0/de/ · https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R01996,_Brieftaube_mit_Fotokamera_cropped.jpg
+Почтовый голубь · https://commons.wikimedia.org/wiki/File:Dark_slate-coloured_carrier_pigeon_belonging_to_Bernhard_Fl%C3%B6ring.jpg
+Голубь на аптечном столе при возвращении («очень упитанным»), контур по фотографии · Pigeon King bleu barré · фото Uikitireza, 2019 · уменьшено, без выдачи за голубя Нойброннера · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · https://commons.wikimedia.org/wiki/File:Pigeon_King_bleu_barr%C3%A9.jpg
+Дополнительные звуки предметов · монтаж из дорожки Actions 09.12, источники выше.
+
+Почтовые способы, 05:48–05:53, фото и печатная графика:
+Pony Express rider passing telegraph line builders, 1867, Harper's Weekly / USGS (public domain): https://commons.wikimedia.org/wiki/File:Pexpresstele.jpg
+Interior of a Railway Post Office Car, 1905, Smithsonian National Postal Museum, A.2006-55 (public domain): https://commons.wikimedia.org/wiki/File:Interior_of_a_Railway_Post_Office_Car_(2550262025).jpg
+Appareil de la poste pneumatique, Louis Figuier, Les Merveilles de la science, 1891 (public domain): https://commons.wikimedia.org/wiki/File:T5-_d517_-_Fig._423._%E2%80%94_appareil_de_la_poste_pneumatique.png
+The Antelope, пароход, перевозивший почту Pony Express между Сакраменто и Сан-Франциско, историческое фото (public domain): https://commons.wikimedia.org/wiki/File:Steamer_antelope.jpg
+AIR MAIL. INAUGURATION OF SERVICE, POLO FIELD. LOADING, 1918, Library of Congress, LCCN 2016869155 (public domain): https://www.loc.gov/pictures/item/2016869155/
+
+Материалы поверхностей: 14 фотофактур Poly Haven, CC0. Источники и изменения: art/surface914/SOURCES.md.
+
+Дополнительные персонажи, источники и условия использования: art/cast914/CREDITS.txt.
+
+Голубь на аптечном столе до пропажи: Hayden Soloviev, Rock Dove (Feral Pigeon), Columba livia, Portofino, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ , https://commons.wikimedia.org/wiki/File:Rock_Dove_(Feral_Pigeon),_Columba_livia,_Portofino,_Italy.png . Перенесён на вручную обведённую игровую сетку, фон не используется.
+Rupert Hughes (ed.), The Musical Guide, New York: McClure, Phillips & Co., 1903, vol. 2, Biographical Dictionary of Musicians, pp. 379–382. Scans by Boston Public Library, Internet Archive identifier musicalguidecont02hugh. Source and Public Domain Mark: https://commons.wikimedia.org/wiki/File:The_musical_guide_-_containing_a_pronouncing_and_defining_dictionary_of_terms,_instruments,_etc.,_including_a_key_to_the_pronunciation_of_sixteen_languages;_many_charts_(IA_musicalguidecont02hugh).pdf
+PDF scan pages 21–24 converted to 1800 px tall JPEGs. Use 022 + 023 as a proper facing spread, printed pp. 380–381.
+Original separate crop: same 1903 edition, printed page 307 (volume 1). https://commons.wikimedia.org/wiki/File:Zzxjoanw.png (US public domain). Do not label the volume 2 spread as page 307; cut to authentic crop separately if needed.
+
+09.14 Almanac · Музыка постановки
+Закадровая авторская музыка, кроме аккомпанемента кино: он добавлен к показу отдельно и не является исходной звуковой дорожкой архивных фильмов.
+Фрагменты опубликованных записей, сведены в моно, смонтированы на сценах, в части фрагментов изменены частотный диапазон и уровень. Голос и другие шины не перезаписывались. Карта монтажа: sound/score-cues.tsv.
+last · HydroGene · 8-bit Music for GameDev – 05. Last Mission · CC0 1.0
+https://commons.wikimedia.org/wiki/File:8-bit_Music_for_GameDev_-_05._Last_Mission.opus
+plex · HydroGene · 8-bit Music for GameDev – 04. Mechanical Complex · CC0 1.0
+https://commons.wikimedia.org/wiki/File:8-bit_Music_for_GameDev_-_04._Mechanical_Complex.opus
+arp · dolphinana · Arpeggio Dreamer · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Arpeggio_Dreamer.ogg
+pal · Mesostic · Careful palindromes (disquiet0344) · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Careful_palindromes_(disquiet0344).ogg
+one · Erik Satie · Gymnopédie No. 1 · запись Teknopazzo · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1..ogg
+three · Erik Satie · Gymnopédie No. 3 · запись Teknopazzo · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Gymnopédie_no.3.ogg
+rag · Scott Joplin · Maple Leaf Rag · фортепианный ролик 1916; MIDI PlayerRoll, оцифровка Major Bloodnok · Public Domain Mark 1.0
+https://commons.wikimedia.org/wiki/File:Maple_Leaf_Rag_-_played_by_Scott_Joplin_1916_sample.ogg
+country · John Bartmann · Heart of the Old Country · CC0 1.0, исходная страница трека
+https://freemusicarchive.org/music/John_Bartmann/western-skies/heart-of-the-old-country/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Public Domain Mark 1.0: https://creativecommons.org/publicdomain/mark/1.0/
+
+09.14 Night · Звуковые реакции среды
+Отдельная дорожка sound/reactive.stream. Реальные записи, смонтированные короткими фрагментами, сведённые в моно, частично отфильтрованные и сдвинутые по скорости. Срок и голос не изменены. Для лужи и контактов настила повторно использованы фрагменты существующих дорожек sound/air.stream (адаптация CC BY-SA 4.0, Luftrum и Serg Childed; см. выше) и sound/foley.stream. Адаптация фрагментов air.stream в reactive.stream распространяется по CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Точки и диапазоны источников: sound/reactive-cues.json.
+stephan · Mechanical tack · Public domain / PDSounds
+https://commons.wikimedia.org/wiki/File:Mechanical_tack.ogg
+tball74 · Forest track 3 · Public domain / PDSounds
+https://commons.wikimedia.org/wiki/File:Forest_track_3.ogg
+stephan · Putting down thin metal object · Public domain / PDSounds
+https://commons.wikimedia.org/wiki/File:Putting_down_thin_metal_object.ogg
+hugh · Mixing spices · Public domain / PDSounds
+https://commons.wikimedia.org/wiki/File:Mixing_spices.ogg
+CapsLok · Tools Ratchet · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Tools_Ratchet.ogg
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/

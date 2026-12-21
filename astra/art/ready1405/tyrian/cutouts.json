@@ -1,0 +1,47 @@
+{
+  "winged-passerby": [
+    "newsh0.shp.000000.png",
+    [
+      0,
+      0,
+      191,
+      85
+    ]
+  ],
+  "fire": [
+    "newsh3.shp.000000.png",
+    [
+      0,
+      18,
+      84,
+      108
+    ]
+  ],
+  "stone-arch-segment": [
+    "newsh3.shp.000000.png",
+    [
+      84,
+      112,
+      228,
+      169
+    ]
+  ],
+  "brain": [
+    "newsh5.shp.000000.png",
+    [
+      54,
+      143,
+      138,
+      214
+    ]
+  ],
+  "gem-grid": [
+    "tyrian.shp.01673F.png",
+    [
+      0,
+      0,
+      150,
+      84
+    ]
+  ]
+}

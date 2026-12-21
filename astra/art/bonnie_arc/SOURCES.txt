@@ -1,0 +1,7 @@
+Five Nights at Freddy's original 2014 game / official Scott Cawthon Game Trailer, Steam app 319510, trailer 24296:
+https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/
+https://video.fastly.steamstatic.com/store_trailers/319510/24296/52d5d95dcd9546a4e48e973b368c3cbb98782f65/1750507160/hls_264_0_video.m3u8
+bonnie-corridor.png: silhouette from approx. 22.10 s, authentic source RGB cropped by hand-traced alpha mask; no added character pixels or game model.
+bonnie-auditorium.png: upper-body Bonnie from approx. 24.15 s of the same official trailer, authentic RGB with background hidden by alpha mask; installed as a seated-looking 2D screen/media quote, no reconstructed 3D character and no inference about the game's official pose.
+Existing cinema CCTV uses a later shot of the same Bonnie from this trailer and remains unchanged.
+Copyright Scott Cawthon; no open license or reuse permission asserted.

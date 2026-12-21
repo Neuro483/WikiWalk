@@ -1,0 +1,3 @@
+- `quarry-register.png`: original hand-typeset stencil textures for WikiWalk, with chipped paint exposing the old lime stone. The labels are production markers, not replicas of authenticated Paris inscriptions. Typeface source: existing unmodified DejaVu Sans Condensed Bold; see `art/type_licensed/DejaVu-LICENSE.txt`.
+- Visual context (distinct quarry/ossuary, workshop wayfinding): [Catacombes de Paris, official visitor guide](https://www.catacombes.paris.fr/visiter/informations-pratiques). The guide is a reference, no file copied.
+- Mountweazel cabinet docket and case tabs are contemporary presentation props. The underlying encyclopedia scan and photographs are neither relettered nor replaced.

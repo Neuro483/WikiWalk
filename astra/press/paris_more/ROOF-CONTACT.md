@@ -1,0 +1,1 @@
+roof-contact.jpg — in-engine director view at 08:58.48, current Paris set (Winged Office Boxes branch with deduplicated bridges). This is a staged contact print, not an archival photograph; the historical Nadar and Neubronner images are unchanged. The caption has a separate unprinted area below the picture.

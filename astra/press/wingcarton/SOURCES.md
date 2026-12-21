@@ -1,0 +1,1 @@
+cardboard.jpg: detail crop, 128×128, from the diffuse texture for Cardboard Box 01 by Rahul Chaudhary / Poly Haven (CC0), https://polyhaven.com/a/cardboard_box_01 . Actual texture only; no original high-poly mesh. Office carton, tape, label and articulated Origami-like wings are hand-constructed geometry.

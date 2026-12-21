@@ -1,0 +1,2 @@
+- **Gavel** (2017), Jarlan Perez, [Poly Pizza](https://poly.pizza/m/4Jg3gvwvsFa), Creative Commons Attribution, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) (Google Poly era). Original GLB preserved; WikiWalk changes placement, size and visible materials. Wood surface references the project's existing Poly Haven asset.
+- Latch / strike / ring use only existing original sounds from Frozen Bubble 0.9.2 and Battle for Wesnoth 0.9.0. See `sound/retro1358/SOURCES.md` and that directory's notices; the stem files are unchanged.

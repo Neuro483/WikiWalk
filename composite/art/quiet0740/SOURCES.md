@@ -1,0 +1,5 @@
+- Leekspin / Loituma Girl: четыре исходных кадра архивного GIF из Bleach с Orihime Inoue, без звука и без дорисовки. Архив https://knowyourmeme.com/photos/328161-leekspin-loituma-girl ; GIF https://i.kym-cdn.com/photos/images/newsfeed/000/328/161/576.gif . Сохранены порядок кадров и каденция 100 мс; уменьшен размер.
+- Косынка / Microsoft Solitaire, Windows XP: автор снимка Jeanne, https://www.mobygames.com/game/41589/microsoft-windows-xp-included-games/screenshots/windows/456503/ .
+- Сапёр / Microsoft Minesweeper, Windows XP: автор снимка Xoleras, https://www.mobygames.com/game/41589/microsoft-windows-xp-included-games/screenshots/windows/87448/ .
+- Game Doom on TI-83 calculator.png: Kamil Kielczewski, 14 июля 2021, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Game_Doom_on_TI-83_calculator.png ; https://creativecommons.org/licenses/by-sa/4.0/ . Снимок не изменён. Это калькуляторный Doom-подобный порт, не оригинальный PC-исполняемый Doom.
+- Скриншоты Microsoft и Leekspin в закрытой рабочей сборке; права на публичное распространение не подтверждены.

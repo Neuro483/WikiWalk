@@ -1,0 +1,3 @@
+Warzone 2100 (Pumpkin Studios / Eidos, 1999), original Urban pickup model from the old PC branch. Runtime Pickup.glb is the existing conversion from the WikiWalk Original Game Assets GPL pack, not a PlayStation disc rip or new model. Original data is GPL-2.0-or-later under the included original release notice, and remains separately identifiable here. The original corresponding mipickup.pie and supplied 256×256 page-6-features-urban texture are included, along with the pickup-only converter in rebuild/.
+Source branch: https://github.com/Warzone2100/warzone2100/tree/v2.0.10 ; original game assets were released by Eidos.
+retroweb-ad.png is new authorial lettering commissioned for this scene. It is not game art; it was composed typographically, not generated.

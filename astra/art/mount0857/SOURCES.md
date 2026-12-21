@@ -1,0 +1,4 @@
+- Dave Roth, Disaster Girl, оригинальный снимок, опубликованный с атрибуцией: https://www.kqed.org/arts/13896607/disaster-girl-the-stuff-of-memes-sells-for-nearly-500000-as-nft . Уменьшен размер; права не очищены для публичного распространения.
+- K. C. Green, Gunshow #648, 2013, On Fire, первые две панели This Is Fine: https://gunshowcomic.com/648 ; https://gunshowcomic.com/comics/20130109.png . Кадрированы две панели, без перерисовки; права не очищены для публичного распространения.
+- Charles O'Rear, Bliss: подлинный снимок из art/retro_opening/bliss_xp.jpg текущей сборки. Второй, маленький настенный отпечаток, не новый файл.
+- Плиты Flash Player, Internet Explorer, ICQ и Windows XP, конверты «Тима» и «noreply@wikipedia.org», физический спам — вымышленные реквизиты постановки, не часть подлинных фотографий Парижского кладбища и почтового ящика.
