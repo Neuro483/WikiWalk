@@ -423,3 +423,15 @@ Aad van der Drift · Berlin Mauer, 1 и 28 декабря 1989 · CC BY 2.0 · h
 
 22.12 · Фотолаборатория
 Сорок снимков сельских почтовых ящиков, CC BY 2.0 и CC0: авторы и ссылки перечислены в art/claude/darkroom/SOURCES.md.
+
+22.12 · Двор и пруд
+Poly Haven · Pond Bridge Night, Tiergarten, Dresden Moat, Cloudy Vondelpark (панорамы), текстуры листьев, брусчатки, асфальта и профнастила · CC0 · https://polyhaven.com
+Станислав Соломахин · Цветы и люди · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:Цветы_и_люди._-_panoramio.jpg
+Artyom Vasilyev · Проспект Карла Маркса, 3 в Озёрске · CC BY-SA 2.0 · Commons
+Владимир К · Саратов, ул. Днепропетровская · CC BY 3.0 · Commons
+Doctor Digger Shrew · Арктика, сараи · CC BY 3.0 · Commons
+Ing.Mgr.Jozef Kotulič · Solivar14Slovakia23 (лебеди из шин) · CC BY-SA 4.0 · Commons
+Андрей Романенко · Hotel Avatar in Pskov 02 · CC BY-SA 3.0 · Commons
+ИринаЯ · Граффити на гараже, Саратов · CC BY-SA 4.0 · Commons
+A.Savin · Ivanovo Obl Pustosh img3 (дом с наличниками) · Free Art License · Commons
+Полные ссылки и сделанные изменения: art/claude/yard/SOURCES.md, art/claude/pond/SOURCES.md.

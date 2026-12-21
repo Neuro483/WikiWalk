@@ -490,8 +490,8 @@ func epilogue():
  var backing=studio.cast("door_wood_rounded",Vector3(-2.65,0,-5.15),3.52,.22)
  studio.cast("vine_corner",Vector3(-4.23,1.1,-4.75),2.85,.22)
  # A clock face from the actual Paris mechanism and a small restorer.
- dial=studio.print_at("Clock.jpg",Vector3(-2.46,3.83,-4.19),1.42,.22)
- dial.mesh.size=Vector2(1.42,1.42)
+ dial=studio.print_at("Clock.jpg",Vector3(-2.35,3.08,-3.86),1.22,.22)
+ dial.mesh.size=Vector2(1.22,1.22)
  dial.material_override.albedo_texture=preload("res://art/clock_cut.png")
  dial.material_override.transparency=BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
  dial.set_meta("caption","Panthéon   /   Kristine Riskær")

@@ -387,20 +387,7 @@ func dress(w,id):
   for i in bank.size():
    var d=bank[i]
    var p=Vector3(d[0],.016,d[1])
-   var tree=cast("TwistedTree_3" if d[3] else "CommonTree_1",p,d[2],d[6])
-   tree.scale*=Vector3(d[4],1.,d[5])
-   for mesh in tree.find_children("*","MeshInstance3D",true,false):
-    for k in mesh.mesh.get_surface_count():
-     var mat=mesh.get_active_material(k)
-     if mat is StandardMaterial3D:
-      var tint=mat.duplicate() as StandardMaterial3D
-      # Keep the original texture and alpha; tree trunks and leaves do not
-      # share the same orange tint anymore.
-      if str(mat.resource_name).begins_with("Bark"):
-       tint.albedo_color=Color("c3a997")
-      else:
-       tint.albedo_color=Color(["e1b385","d5c795","b9bd93","d8aa83"][i%4])
-      mesh.set_surface_override_material(k,tint)
+   preload("res://press/claude/photo_tree.gd").plant(self,p-Vector3(0,.10,0),d[2]*1.62,i*3+d[3],Color("fff2e4"),i%2==1)
    var q=Vector3(d[0]*.78,.024,d[1]*.78)
    cast("Fern_1",q,.32+.24*absf(sin(i*1.6)),.86*i)
    if i in [1,3,7,9]:

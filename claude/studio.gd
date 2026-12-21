@@ -242,7 +242,8 @@ func populate(z,w):
  if z in [4,5,23,24]:
   for side in [-1,1]:
    for j in 5:
-    cast("vine_corner",Vector3(side*6.92,4.23,7.5-j*4),1.63,side*1.57)
+    # the open bank has no colonnade: vines there used to hang in the empty sky
+    if z!=24:cast("vine_corner",Vector3(side*6.92,4.23,7.5-j*4),1.63,side*1.57)
     cast("flower_box",Vector3(side*6.36,.06,7.8-j*4),.72,-side*1.57)
   if z==23:
    pass_by("butterfly",Vector3(-3,.74,2.65),Vector3(3,1.08,-1.62),.19,7.65,"","insect")

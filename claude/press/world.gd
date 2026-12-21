@@ -105,6 +105,15 @@ func flush():
      mat.uv1_world_triplanar=true
      mat.uv1_scale=Vector3.ONE*.59
      mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
+    elif level in [23,24] and kind==0 and c in ["75b635","85c942","539341","e3dec8","bfbfae","ac927b","bfaa8b","ae9f89","483b38","504341","352f30","392f32"]:
+     # The last walk is a real park: leaf litter, moss and worn setts.
+     var paved:bool=c not in ["75b635","85c942","539341"]
+     mat.albedo_texture=load("res://art/claude/pond/cobbles.jpg" if paved else ("res://art/claude/pond/leaves_ground.jpg" if c!="85c942" else "res://art/claude/pond/moss_ground.jpg"))
+     mat.albedo_color=(Color("e8d6d2") if c in ["e3dec8","bfbfae"] else Color(c).lerp(Color.WHITE,.62)) if paved else (Color("f0dccb") if c!="85c942" else Color("cfc8b4"))
+     mat.uv1_triplanar=true
+     mat.uv1_world_triplanar=true
+     mat.uv1_scale=Vector3.ONE*(.42 if paved else .34)
+     mat.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS_ANISOTROPIC
     elif kind==0 and c in ["75b635","85c942","539341","664331","303741"]:
      if c=="664331":mat.albedo_texture=preload("res://press/old_wood_floor.png")
      elif c=="303741":mat.albedo_texture=preload("res://art/asphalt.jpg")

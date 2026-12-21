@@ -47,26 +47,10 @@ func install(section:Node3D):
  if is_inside_tree():plant()
  else:tree_entered.connect(func():plant.call_deferred(),CONNECT_ONE_SHOT)
 func plant():
- var kit=preload("res://studio.gd").new()
- add_child(kit)
- kit.keep_original_materials=true
- # Group trees around open water and break up the perfectly even height line.
+ # Real autumn trees instead of flat coloured silhouettes; same sites, broken height line.
+ var photo:=preload("res://press/claude/photo_tree.gd")
  for i in RING.size():
-  if i in [3,6,9,13,16,19]:continue
+  if i in [6,13,19]:continue
   var c=RING[i]
-  var tall=[11.6,15.2,12.7,9.7,13.8][i%5]
-  var crown=kit.cast("TwistedTree_3" if i%4 in [1,2] else "CommonTree_1",Vector3(c.x,-5.12,c.z),tall,i*1.63)
-  crown.scale.x*=.84+.16*sin(i*2.7)
-  crown.scale.z*=1.08+.18*cos(i*2.1)
-  for part in crown.find_children("*","MeshInstance3D",true,false):
-   for j in part.mesh.get_surface_count():
-    var source=part.get_active_material(j)
-    if not source is StandardMaterial3D or not source.albedo_texture:continue
-    var m=source.duplicate() as StandardMaterial3D
-    m.emission_enabled=true
-    m.emission_texture=source.albedo_texture
-    m.emission=Color("acc291" if i%2 else "8fa198")
-    m.emission_energy_multiplier=.45 if i%3==0 else .30
-    m.albedo_color=Color("d4debd" if i%3==0 else "b4c6b8")
-    m.texture_filter=BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
-    part.set_surface_override_material(j,m)
+  var tall=[12.6,15.8,13.4,10.9,14.6][i%5]
+  photo.plant(self,Vector3(c.x,-5.15,c.z),tall,i*7+i/3,Color.WHITE.lerp(Color("e8dcc8"),.5*float(i%3)/2.),i%2==1)

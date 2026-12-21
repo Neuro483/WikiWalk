@@ -26,6 +26,28 @@ const LOUSE_WALK=preload("res://press/claude/louse_walk.gd")
 var street_scan:MeshInstance3D
 var vessel_scan:MeshInstance3D
 var louse_meal:Node3D
+const HOME_YARD=preload("res://press/claude/home_yard.gd")
+var home_yard:Node3D
+var home_yard_env:Environment
+# The narrator's own yard stands in for the pond path while the pond is not yet found.
+func _home_yard(t:float)->void:
+ if t<HOME_YARD.T0 or t>=HOME_YARD.T1:return
+ if not is_instance_valid(home_yard):
+  home_yard=HOME_YARD.new()
+  concert.add_child(home_yard)
+  home_yard.setup()
+ if eye.environment!=home_yard.env:home_yard_env=eye.environment
+ if current_set<=-2 and locs.has(-current_set-2):locs[-current_set-2].hide()
+ elif current_set>=0 and cutaways.has(current_set):cutaways[current_set].hide()
+ home_yard.show()
+ eye.environment=home_yard.env
+ home_yard.sample(self,t)
+func _leave_home_yard(t:float)->void:
+ if not is_instance_valid(home_yard) or not home_yard.visible or (t>=HOME_YARD.T0 and t<HOME_YARD.T1):return
+ home_yard.hide()
+ if home_yard_env!=null:eye.environment=home_yard_env
+ if current_set<=-2 and locs.has(-current_set-2):locs[-current_set-2].show()
+ elif current_set>=0 and cutaways.has(current_set):cutaways[current_set].show()
 var scanning=false
 var reading_page=false
 var page_right_gesture=false
@@ -1078,6 +1100,8 @@ func frame(p,aim,f=70.,roll=0.):
  if timer>=103.97 and current_set>=0 and cutaways.has(current_set):
   eye.global_position=CAMERA_CONTACT.camera_clear(eye.global_position,cutaways[current_set].body)
 func draw_take(t):
+ # One clock for every shader: seeking to a moment always gives the same picture.
+ RenderingServer.global_shader_parameter_set("ww360_time",t)
  # Preserve geometric contact at the lens instead of clipping the puddle
  # before the feet give way; the near plane restores for every other shot.
  eye.near=lerpf(.05,.014,smoothstep(8.87,9.12,t)*(1.-smoothstep(9.28,9.65,t)))
@@ -2528,6 +2552,7 @@ func _replay_pond_phase(loc:Node3D,t:float,span_start:float)->void:
  if serving:cook.sample(t)
 
 func long_take(t):
+ _leave_home_yard(t)
  field.hide()
  chunk.hide()
  concert.show()
@@ -2555,7 +2580,15 @@ func long_take(t):
     lane_proof=preload("res://press/edits1320/exterior.gd").new()
     lane_proof.mount(locs[n])
    lane_proof.sample(t)
-  if n==5:_replay_pond_phase(locs[n],t,shot[0])
+  if n==5:
+   _replay_pond_phase(locs[n],t,shot[0])
+   var swans:=locs[n].get_node_or_null("TyreSwans") as Node3D
+   if t>=987.0 and not swans:
+    swans=preload("res://press/claude/pond_swans.gd").new()
+    locs[n].add_child(swans)
+    swans.setup(Vector3(7.,-.432,-1.),7.6,1.25)
+   _replay_set_active(swans,t>=987.0)
+   if swans and t>=987.0:swans.sample(t,eye.global_position)
   if n==1 and materials.has(n) and skies.has(n):
    var evening=smoothstep(314.75,315.25,t)
    skies[n].set_shader_parameter("dusk_photo",preload("res://press/day.jpg"))
@@ -2745,6 +2778,7 @@ func long_take(t):
   if id==16 and w.has_node("ContinuityReel"):w.get_node("ContinuityReel").reel_frame(self,t)
   if id==21 and t>=893. and t<944.77:w.get_node("Revision915").stage(self,t)
   if id==22:w.get_node("Return915").sample(self,t)
+ _home_yard(t)
 
 func decorate(w,id):
  if id in [11,12]:preload("res://press/paris_more/rue_glass.gd").new().setup(w,id==11)
@@ -2880,6 +2914,13 @@ func decorate(w,id):
  if id in [17,18,19]:
   preload("res://press/workshop_dress642.gd").new().setup(w,studio,w.get_node_or_null("Direction"))
 func animate_room(w,id,r,t,u):
+ if id in [23,24]:
+  var swans:=w.get_node_or_null("TyreSwans") as Node3D
+  if not swans:
+   swans=preload("res://press/claude/pond_swans.gd").new()
+   w.add_child(swans)
+   swans.setup(Vector3(.2,.115,-.3),2.75,.92)
+  swans.sample(t,eye.global_position)
  if id in [11,12]:w.get_node("RueProjectionLectern").sample(t)
  if id in [14,15]:w.get_node("BonnieArc0807").sample(t)
  if id==14:w.get_node("UplinkProps1550").sample(t)

@@ -2,12 +2,26 @@ extends Node3D
 ## Give the original paving a planted hinterland and keep the bank continuous behind the arch.
 const SOIL=preload("res://art/surface914/ground.jpg")
 const SKY=preload("res://press/sky.jpg")
-const WATER=preload("res://press/pond_water0946.gdshader")
+const WATER=preload("res://press/claude/pond_water.gdshader")
+const DUSK=preload("res://art/claude/pond/pond_dusk.jpg")
+const LEAVES=preload("res://art/claude/pond/leaves_ground.jpg")
+const MOSS=preload("res://art/claude/pond/moss_ground.jpg")
+const TURN:=-.07 # which part of the real park stands to the north
 
+static var waters:Array=[]
 static func water()->ShaderMaterial:
  var m:=ShaderMaterial.new()
  m.shader=WATER
+ m.set_shader_parameter("pano",DUSK)
+ m.set_shader_parameter("turn",TURN)
+ m.set_shader_parameter("swan_white",load("res://art/claude/yard/swan_white.webp"))
+ m.set_shader_parameter("swan_black",load("res://art/claude/yard/swan_black.webp"))
+ waters=waters.filter(func(o):return is_instance_valid(o))
+ waters.append(m)
  return m
+
+static func dusk_dome(section:Node3D,at:Vector3)->void:
+ preload("res://press/claude/panorama.gd").build(section,DUSK,at,260.,{lens=Vector3(0,1.55,0),turn=TURN},false)
 
 static func playable(section:Node3D,land:ShaderMaterial,sky:ShaderMaterial)->void:
  var fill:=new()
@@ -16,7 +30,8 @@ static func playable(section:Node3D,land:ShaderMaterial,sky:ShaderMaterial)->voi
  fill.landscape(Vector3(7.,-4.92,-1.),119.,8.,.54)
  fill.copse(Vector3(7.,-4.92,-1.),true)
  fill.legacy_water()
- land.set_shader_parameter("mist",Vector3(.66,.62,.65))
+ dusk_dome(section,Vector3(7.,0.,-1.))
+ land.set_shader_parameter("mist",Vector3(.43,.39,.51))
  land.set_shader_parameter("story_dusk",.54)
  sky.set_shader_parameter("low",Vector3(.67,.58,.64))
  sky.set_shader_parameter("dusk_photo",SKY)
@@ -39,7 +54,10 @@ static func authored(world:Node3D,id:int)->void:
  world.sun.light_energy=.40 if id==24 else .45
  world.sun.rotation_degrees=Vector3(-23,-132,0)
  if world.env.sky.sky_material is PanoramaSkyMaterial:
-  world.env.sky.sky_material.energy_multiplier=.69
+  # PanoramaSky puts the middle of the picture to the south, the water shader to the north.
+  world.env.sky.sky_material.panorama=DUSK
+  world.env.sky.sky_material.energy_multiplier=1.
+  world.env.sky_rotation.y=PI-TURN*TAU
 
 func legacy_water()->void:
  # Exact radius and centre of the decorative lathe in build.py. Replace only
@@ -67,11 +85,27 @@ func terrain_y(c:Vector3,r:float,a:float)->float:
 func landscape(center:Vector3,end:float,start:float,outer_raise:float)->void:
  var m:=ShaderMaterial.new()
  var shader:=Shader.new()
- shader.code="shader_type spatial; render_mode unshaded, cull_disabled, fog_disabled; uniform sampler2D soil : source_color, repeat_enable, filter_nearest_mipmap; uniform vec3 near_ground : source_color; uniform vec3 far_ground : source_color; varying vec3 local_pt; void vertex(){local_pt=VERTEX;} void fragment(){ float d=length(VERTEX); float z=smoothstep(16.,61.,d); float grit=dot(texture(soil,local_pt.xz*.31).rgb,vec3(.27,.58,.15)); ALBEDO=mix(near_ground*(.67+.55*grit),far_ground,z); }"
+ shader.code="""shader_type spatial;
+render_mode unshaded, cull_disabled, fog_disabled;
+uniform sampler2D soil : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform sampler2D moss : source_color, repeat_enable, filter_linear_mipmap_anisotropic;
+uniform vec3 near_ground : source_color;
+uniform vec3 far_ground : source_color;
+varying vec3 local_pt;
+void vertex(){local_pt=VERTEX;}
+void fragment(){
+ float d=length(VERTEX);
+ vec2 p=local_pt.xz;
+ float turf=smoothstep(.35,.72,.5+.30*sin(p.x*.27+1.6*sin(p.y*.19))+.20*sin(p.y*.41-p.x*.13));
+ vec3 c=mix(texture(soil,p*.30).rgb,texture(moss,p*.19+.31).rgb,turf);
+ c*=mix(vec3(1.0),texture(soil,p*.037+.17).rgb*2.1,.35);
+ ALBEDO=mix(c*near_ground,far_ground,smoothstep(20.,96.,d));
+}"""
  m.shader=shader
- m.set_shader_parameter("soil",SOIL)
- m.set_shader_parameter("near_ground",Color("54544b"))
- m.set_shader_parameter("far_ground",Color("514a5e"))
+ m.set_shader_parameter("soil",LEAVES)
+ m.set_shader_parameter("moss",MOSS)
+ m.set_shader_parameter("near_ground",Color("c0a9b8"))
+ m.set_shader_parameter("far_ground",Color("4a4058"))
  var st:=SurfaceTool.new()
  st.begin(Mesh.PRIMITIVE_TRIANGLES)
  st.set_material(m)
@@ -95,9 +129,6 @@ func copse(center:Vector3,baked:bool)->void:
  if not is_inside_tree():
   tree_entered.connect(func():copse.call_deferred(center,baked),CONNECT_ONE_SHOT)
   return
- var kit=preload("res://studio.gd").new()
- add_child(kit)
- kit.keep_original_materials=true
  var sites:Array=[
   [-17.,-16.,5.8],[-22.,-10.,5.4],[-20.,1.,7.1],[-10.,-23.,6.9],[-6.,-17.,4.7],
   [1.,-20.,6.9],[8.,-16.,4.5],[14.,-16.5,6.6],[18.2,-11.,5.5],[23.,-2.,8.3],
@@ -112,18 +143,4 @@ func copse(center:Vector3,baked:bool)->void:
   var v:=Vector2(dx,dz)
   var y:=terrain_y(center,v.length(),v.angle())
   var height:float=s[2]*(1.37 if baked else 1.)
-  var tree=kit.cast("TwistedTree_3" if i%3==0 else "CommonTree_1",Vector3(center.x+dx,y-.08,center.z+dz),height,i*2.39)
-  tree.scale.x*=.86+.25*sin(i*1.52)
-  for mi in tree.find_children("*","MeshInstance3D",true,false):
-   for j in mi.mesh.get_surface_count():
-    var original=mi.get_active_material(j)
-    if original is StandardMaterial3D:
-     var tint=original.duplicate() as StandardMaterial3D
-     tint.albedo_color=Color("70756e") if str(original.resource_name).begins_with("Bark") else Color(["8d8670","717873","838a6b"][i%3])
-     tint.texture_filter=BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
-     if baked:
-      tint.emission_enabled=true
-      tint.emission_texture=tint.albedo_texture
-      tint.emission=Color("8d828b")
-      tint.emission_energy_multiplier=.59
-     mi.set_surface_override_material(j,tint)
+  preload("res://press/claude/photo_tree.gd").plant(self,Vector3(center.x+dx,y-.16,center.z+dz),height*(1.62 if baked else 1.72),i*3+1,Color("dcd2d6"),i%2==0)
