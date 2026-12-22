@@ -1,0 +1,3 @@
+# Окна аптеки
+`places.jpg` собран из панорам Poly Haven, все CC0: [Piazza San Marco](https://polyhaven.com/a/piazza_san_marco), [Colosseum](https://polyhaven.com/a/colosseum), [Shanghai Bund](https://polyhaven.com/a/shanghai_bund), [Secluded Beach](https://polyhaven.com/a/secluded_beach), [St Peters Square Night](https://polyhaven.com/a/st_peters_square_night), [Moon Lab](https://polyhaven.com/a/moon_lab) (лаборатория, где испытывают луноходы; стены заменены чёрным небом).
+`kloppenheim.jpg`: [Kloppenheim 07](https://polyhaven.com/a/kloppenheim_07), CC0. Клоппенхайм это район Висбадена, того самого, где повар подобрал голубя.

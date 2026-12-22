@@ -1,0 +1,61 @@
+# claude_foley.stream
+Стерео, 44,1 кГц, 1040,65 с, шина Actions (−10 дБ). Собирается скриптом `tools/claude/foley_claude.py` по партитуре `tools/claude/foley_cues.py`: 1169 событий.
+Только настоящие записи, почти все из собрания PDsounds.org (общественное достояние). Обработка: нарезка, изменение скорости, фильтры, панорама, хвост помещения.
+
+- `alexa`: [1 minute at the alexa mall in berlin.ogg](https://commons.wikimedia.org/wiki/File:1_minute_at_the_alexa_mall_in_berlin.ogg), thore, Public domain
+- `aligre`: [Le marche daligre.ogg](https://commons.wikimedia.org/wiki/File:Le_marche_daligre.ogg), aldor, Public domain
+- `bell15`: [Striking a bell 15cm large.ogg](https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg), stephan, Public domain
+- `bell2`: [Old school bell 2.ogg](https://commons.wikimedia.org/wiki/File:Old_school_bell_2.ogg), ezwa, Public domain
+- `bell4`: [Old school bell 4.ogg](https://commons.wikimedia.org/wiki/File:Old_school_bell_4.ogg), ezwa, Public domain
+- `bell5`: [Old school bell 5.ogg](https://commons.wikimedia.org/wiki/File:Old_school_bell_5.ogg), ezwa, Public domain
+- `berlin`: [1 minute silvester at 2 30 am in berlin.ogg](https://commons.wikimedia.org/wiki/File:1_minute_silvester_at_2_30_am_in_berlin.ogg), thore, Public domain
+- `bones`: [Bones breaking wood fire ice crackling.ogg](https://commons.wikimedia.org/wiki/File:Bones_breaking_wood_fire_ice_crackling.ogg), stephan, Public domain
+- `breeze`: [Gentle breeze and birds singing.ogg](https://commons.wikimedia.org/wiki/File:Gentle_breeze_and_birds_singing.ogg), ezwa, Public domain
+- `car`: [Starting a car and driving.ogg](https://commons.wikimedia.org/wiki/File:Starting_a_car_and_driving.ogg), stephan, Public domain
+- `chair`: [Creaky wooden swivel chair.ogg](https://commons.wikimedia.org/wiki/File:Creaky_wooden_swivel_chair.ogg), chocoholic, Public domain
+- `clock`: [Clock ticking.ogg](https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg), natalie, Public domain
+- `clonk`: [Clonk debris falling off table.ogg](https://commons.wikimedia.org/wiki/File:Clonk_debris_falling_off_table.ogg), stephan, Public domain
+- `dip`: [Dipswitch on off.ogg](https://commons.wikimedia.org/wiki/File:Dipswitch_on_off.ogg), stephan, Public domain
+- `dog`: [Dog.ogg](https://commons.wikimedia.org/wiki/File:Dog.ogg), soerena, Public domain
+- `door`: [Closing an old door.ogg](https://commons.wikimedia.org/wiki/File:Closing_an_old_door.ogg), ezwa, Public domain
+- `dove`: [Dove cooing.ogg](https://commons.wikimedia.org/wiki/File:Dove_cooing.ogg), mary905, Public domain
+- `drip`: [Drip coffee maker dripping.ogg](https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg), hugh, Public domain
+- `duster`: [Air duster.ogg](https://commons.wikimedia.org/wiki/File:Air_duster.ogg), stephan, Public domain
+- `fire`: [Pressurized fire.ogg](https://commons.wikimedia.org/wiki/File:Pressurized_fire.ogg), gregoryweir, Public domain
+- `firework`: [Fireworks simulation so.ogg](https://commons.wikimedia.org/wiki/File:Fireworks_simulation_so.ogg), mary905, Public domain
+- `garden`: [Birds singing in garden.ogg](https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg), ezwa, Public domain
+- `geese`: [Breeze birds and geese.ogg](https://commons.wikimedia.org/wiki/File:Breeze_birds_and_geese.ogg), ezwa, Public domain
+- `glass`: [Wine glass.ogg](https://commons.wikimedia.org/wiki/File:Wine_glass.ogg), hugh, Public domain
+- `glasses`: [Binging glass.ogg](https://commons.wikimedia.org/wiki/File:Binging_glass.ogg), hugh, Public domain
+- `gong`: [Gong or bell vibrant.ogg](https://commons.wikimedia.org/wiki/File:Gong_or_bell_vibrant.ogg), stephan, Public domain
+- `gravel`: [Assorted gravel rock and stones.ogg](https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg), stephan, Public domain
+- `gulp`: [Swallowing gulp.ogg](https://commons.wikimedia.org/wiki/File:Swallowing_gulp.ogg), gregoryweir, Public domain
+- `holga`: [Holga shuttersound.ogg](https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg), Doitashimashite at Dutch Wikipedia, Public domain
+- `knock`: [Knocking on wood or door.ogg](https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg), stephan, Public domain
+- `laundry`: [Hanging laundry.ogg](https://commons.wikimedia.org/wiki/File:Hanging_laundry.ogg), ezwa, Public domain
+- `mill`: [Stone age mill.ogg](https://commons.wikimedia.org/wiki/File:Stone_age_mill.ogg), hokuspokus, Public domain
+- `night`: [Country night noise.ogg](https://commons.wikimedia.org/wiki/File:Country_night_noise.ogg), hc, Public domain
+- `oldbook`: [Old book.ogg](https://commons.wikimedia.org/wiki/File:Old_book.ogg), cori, Public domain
+- `pages`: [Book paper pages assorted.ogg](https://commons.wikimedia.org/wiki/File:Book_paper_pages_assorted.ogg), stephan, Public domain
+- `pebbles`: [Small pebbles on concrete.ogg](https://commons.wikimedia.org/wiki/File:Small_pebbles_on_concrete.ogg), earthcalling, Public domain
+- `pole`: [Hitting wooden pole.ogg](https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg), stephan, Public domain
+- `restaurant`: [Restaurant ambience.ogg](https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg), stephan, Public domain
+- `rocks`: [Grinding and tapping ro.ogg](https://commons.wikimedia.org/wiki/File:Grinding_and_tapping_ro.ogg), stilgar, Public domain
+- `saintgervais`: [Saint gervais saint pro - Paris.oga](https://commons.wikimedia.org/wiki/File:Saint_gervais_saint_pro_-_Paris.oga), aldor, Public domain
+- `sawing`: [Sawing or winding something.ogg](https://commons.wikimedia.org/wiki/File:Sawing_or_winding_something.ogg), stephan, Public domain
+- `slime`: [Slime wet saliva.ogg](https://commons.wikimedia.org/wiki/File:Slime_wet_saliva.ogg), stephan, Public domain
+- `spokes`: [Spokes as instrument to pling plang twang.ogg](https://commons.wikimedia.org/wiki/File:Spokes_as_instrument_to_pling_plang_twang.ogg), stephan, Public domain
+- `squeak`: [Squeaky door.ogg](https://commons.wikimedia.org/wiki/File:Squeaky_door.ogg), leonmire, Public domain
+- `steam`: [Steam engine.ogg](https://commons.wikimedia.org/wiki/File:Steam_engine.ogg), aradlaw, Public domain
+- `sunny`: [Birdsong mild sunny day.ogg](https://commons.wikimedia.org/wiki/File:Birdsong_mild_sunny_day.ogg), stephan, Public domain
+- `switch`: [Clickick switch.ogg](https://commons.wikimedia.org/wiki/File:Clickick_switch.ogg), stephan, Public domain
+- `tack`: [Mechanical tack.ogg](https://commons.wikimedia.org/wiki/File:Mechanical_tack.ogg), stephan, Public domain
+- `tear`: [Tearing off small strip.ogg](https://commons.wikimedia.org/wiki/File:Tearing_off_small_strip.ogg), stephan, Public domain
+- `tide`: [Water over rocks as tide recedes.ogg](https://commons.wikimedia.org/wiki/File:Water_over_rocks_as_tide_recedes.ogg), earthcalling, Public domain
+- `track`: [Forest track.ogg](https://commons.wikimedia.org/wiki/File:Forest_track.ogg), tball74, Public domain
+- `train`: [Trains through a railwa.ogg](https://commons.wikimedia.org/wiki/File:Trains_through_a_railwa.ogg), ezwa, Public domain
+- `typefast`: [Typing fast.ogg](https://commons.wikimedia.org/wiki/File:Typing_fast.ogg), stephan, Public domain
+- `typehunt`: [Typing hunt and peck.ogg](https://commons.wikimedia.org/wiki/File:Typing_hunt_and_peck.ogg), teto_yasha, Public domain
+- `typemid`: [Typing medium speed.ogg](https://commons.wikimedia.org/wiki/File:Typing_medium_speed.ogg), teto_yasha, Public domain
+- `whoom`: [Whoom bass.ogg](https://commons.wikimedia.org/wiki/File:Whoom_bass.ogg), stephan, Public domain
+- `wine`: [Pouring wine.ogg](https://commons.wikimedia.org/wiki/File:Pouring_wine.ogg), cori, Public domain

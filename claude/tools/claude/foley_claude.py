@@ -43,13 +43,15 @@ def cut(name, at, dur, speed=1.0):
     return y.astype(np.float32).copy()
 
 
-def env(name, hop=256):
-    x = np.abs(src(name)).max(1); k = len(x) // hop; return x[:k * hop].reshape(k, hop).max(1), hop
+ENV = {}
+def env(name, hop=256, hp=None):
+    if (name, hp) not in ENV: x = np.abs(band(src(name), None, hp) if hp else src(name)).max(1); k = len(x) // hop; ENV[(name, hp)] = x[:k * hop].reshape(k, hop).max(1)
+    return ENV[(name, hp)], hop
 
 
-def hits(name, n, gap=.25, lead=.006, sort=False):
+def hits(name, n, gap=.25, lead=.006, sort=False, hp=None):
     """Сильнейшие отдельные удары в записи."""
-    e, hop = env(name); d = np.maximum(0, e - np.concatenate([[0] * 6, e[:-6]])); out = []
+    e, hop = env(name, hp=hp); d = np.maximum(0, e - np.concatenate([[0] * 6, e[:-6]])); out = []
     for i in np.argsort(-d):
         t = i * hop / SR
         if all(abs(t - u) > gap for u in out): out.append(t)
@@ -75,6 +77,7 @@ def put(t, name, at, dur, peak=None, rms=None, pan=0., speed=1., fi=.004, fo=.05
     if shape is not None: g *= np.interp(np.linspace(0, 1, n), np.linspace(0, 1, len(shape)), shape)
     y = y * g[:, None]; m = np.abs(y).max() + 1e-9
     k = db(peak) / m if peak is not None else db(rms) / (np.sqrt((y ** 2).mean()) + 1e-9); y = y * k
+    if rms is not None: c = db(rms + 15); o = np.abs(y) > c; y = np.where(o, np.sign(y) * (c + c * .4 * np.tanh((np.abs(y) - c) / (c * .4))), y)   # одиночный треск не торчит из среды
     p = np.full(n, pan) if pan2 is None else np.linspace(pan, pan2, n); th = (p + 1) * np.pi / 4; mono = y.mean(1); w = .35 if pan2 is None else .15
     y = np.stack([(mono * (1 - w) + y[:, 0] * w) * np.cos(th) * 1.3, (mono * (1 - w) + y[:, 1] * w) * np.sin(th) * 1.3], 1)
     if rev: r = room(rev); z = np.stack([fftconvolve(y[:, c], r[:, c]) for c in (0, 1)], 1) * wet * 1.6; z[:n] += y * (1 - wet * .45); y = z
@@ -95,10 +98,11 @@ def grains(t0, t1, name, rate, peak, n=24, dur=.09, pan=(-.3, .3), pitch=(.8, 1.
 
 
 exec(compile((ROOT / "tools" / "claude" / "foley_cues.py").read_text(encoding="utf-8"), "foley_cues.py", "exec"))
-mix = mix[:int(LEN * SR)]; pk = np.abs(mix).max(); print("peak %.1f dB" % (20 * np.log10(pk)), "cues", len(cues))
+mix = mix[:int(LEN * SR)]; pk = np.abs(mix).max(); print("peak %.1f dB" % (20 * np.log10(pk)), "cues", len(cues)); _m = np.abs(mix).max(1)
+for _ in range(6): _i = int(_m.argmax()); print("  top %.2f s  %.1f dB" % (_i / SR, 20 * np.log10(_m[_i]))); _m[max(0, _i - SR * 2):_i + SR * 2] = 0
 over = np.abs(mix) > db(-5); mix = np.where(over, np.sign(mix) * (db(-5) + (db(-2) - db(-5)) * np.tanh((np.abs(mix) - db(-5)) / (db(-2) - db(-5)))), mix).astype(np.float32)
 if "--check" not in sys.argv:
     out = ROOT / "sound" / "claude_foley.stream"
     subprocess.run([FF, "-y", "-v", "error", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-c:a", "libvorbis", "-q:a", "3", "-f", "ogg", str(out)], input=mix.tobytes(), check=True)
     print(out.name, out.stat().st_size // 1024, "K")
-(SND / "cues.json").write_text(json.dumps(cues, ensure_ascii=False), encoding="utf-8"); np.save(SND / "mix_env.npy", np.abs(mix[:len(mix) // 441 * 441]).reshape(-1, 441, 2).max(1))
+(SND / "cues.json").write_text(json.dumps(cues, ensure_ascii=False), encoding="utf-8"); h = SR // 2; np.save(SND / "mix_rms.npy", np.sqrt((mix[:len(mix) // h * h].reshape(-1, h, 2) ** 2).mean((1, 2))))

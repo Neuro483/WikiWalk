@@ -2198,7 +2198,7 @@ func assemble():
  if FileAccess.file_exists("res://sound/reactive.stream"):sound_names.append("reactive")
  if FileAccess.file_exists("res://sound/retro1358.stream"):sound_names.append("retro1358")
  if FileAccess.file_exists("res://sound/desk-icq1414.stream"):sound_names.append("desk-icq1414")
- for n in ["live_rooms","live_things","contact_mix"]:
+ for n in ["live_rooms","live_things","contact_mix","claude_foley"]:
   if FileAccess.file_exists("res://sound/"+n+".stream"):sound_names.append(n)
  for n in sound_names:
   var track=AudioStreamPlayer.new()
@@ -2827,6 +2827,13 @@ func long_take(t):
     below.setup()
    below.sample(t)
   if id==16 and w.has_node("ContinuityReel"):w.get_node("ContinuityReel").reel_frame(self,t)
+  if id in [9,10] and t>=412. and t<452.2:
+   var panes:=w.get_node_or_null("PharmacyWindows") as Node3D
+   if not panes:
+    panes=preload("res://press/claude/pharmacy_windows.gd").new()
+    w.add_child(panes)
+    panes.setup()
+   panes.sample(self,t)
   if id==21 and t>=893. and t<944.77:
    w.get_node("Revision915").stage(self,t)
    var crowd:=w.get_node_or_null("Editors") as Node3D
