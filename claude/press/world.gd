@@ -261,8 +261,8 @@ func link(txt):
  var x=exit.x
  var z=exit.z
  var roof_gate=level==12
- # Under Paris a doorway is stone and lamplight; the neon belonged to nobody down there.
- var stone_gate:bool=level in [13,14,15,16]
+ # A doorway is stone and lamplight in every chapter; the cyan neon belonged to nobody.
+ var stone_gate:bool=level!=12
  var structure="594e58" if roof_gate else ("473e45" if stone_gate else B)
  var line="8c9996" if roof_gate else ("a28673" if stone_gate else ice)
  for s in [-1,1]:

@@ -4,7 +4,7 @@
 - Le Géant, 18 octobre 1863, Musée Carnavalet / Paris Musées, CC0. Reference for rigging and scale. https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/ballon-nadar-le-geant
 - Existing Poly Haven scans and existing art/ready models retain credit and licenses. The geography is a mise-en-scène, not a reconstruction of a specific geographic sightline.
 - Direct art references (study only, no game images imported): Square Enix, [Vagrant Story](https://dlgames.square-enix.com/eu/en/psga/2009/vagrantstory/) and [The Making of Final Fantasy IX](https://www.square-enix-games.com/en_US/news/making-final-fantasy-ix); [developers of Spyro and MediEvil on composition and backgrounds](https://blog.playstation.com/2018/12/13/the-creators-of-resident-evil-2-medievil-spyro-crash-bandicoot-on-remastering-their-classics-for-ps4/); [American McGee's Alice, studio postmortem](https://media.gdcvault.com/GD_Mag_Archives/GDM_April_2001.pdf#page=34).
-- Sky is a print-style color grade of existing `press/sky.jpg` in 0926Z, without replacing the existing project's source.
+- `sky-graded.jpg`: печатная тонировка `press/sky.jpg`. Первая версия наследовала пережжённую дыру старого sky.jpg; сделана заново из проявленного оригинала, 4096×2048 (Claude, 22.12.2026).
 - `haussmann-front.jpg`: Vania Teofilo, *Paris windows and dormer windows, haussmannian facade*, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Paris_windows_and_dormer_windows,_haussmannian_facade.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Rectified, cropped and graded only; derived image remains under CC BY-SA 3.0.
 
 ## 1045Z Paris in 360°

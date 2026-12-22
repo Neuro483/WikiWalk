@@ -82,6 +82,7 @@ func sample(film:Node,t:float)->void:
  picture.set_shader_parameter("lit",lit)
  picture.set_shader_parameter("day",smoothstep(370.9,371.6,t) if not back else 0.)
  lamp.light_energy=.30*lit
+ lamp.visible=lit>.003
  var from:Vector3=film.eye.position
  var aim:Vector3=from-film.eye.basis.z*4.
  var f:float=film.eye.fov

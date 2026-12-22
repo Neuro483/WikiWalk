@@ -27,10 +27,12 @@ var street_scan:MeshInstance3D
 var vessel_scan:MeshInstance3D
 var louse_meal:Node3D
 # Whole places that stand in for the set of the moment: the narrator's own yard, the bridge of the pigeons.
+const PREHEAT=preload("res://press/claude/preheat.gd")
 const INTERLUDES=[preload("res://press/claude/home_yard.gd"),preload("res://press/claude/pigeon_bridge.gd")]
 var interludes:={}
 var interlude_now:=-1
 var interlude_env:Environment
+var snail:Node3D
 func _interlude(t:float)->void:
  for i in INTERLUDES.size():
   if t<INTERLUDES[i].T0 or t>=INTERLUDES[i].T1:continue
@@ -1133,6 +1135,12 @@ func draw_take(t):
  if t>=103.97:
   sky_light.shadow_enabled=false
   long_take(t)
+  if not is_instance_valid(snail):
+   snail=preload("res://press/claude/snail_mail.gd").new()
+   concert.add_child(snail)
+   snail.setup()
+  snail.sample(self,t)
+  if started and not quick:PREHEAT.run(t)
   _clock_sound_sample(t)
   return
  _clock_sound_stop()

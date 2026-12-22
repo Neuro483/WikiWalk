@@ -51,6 +51,7 @@ func _figure(pic:String,at:Vector3,high:float,lamp_at:Vector3,color:String)->Dic
 func _light(who:Dictionary,on_:float,dark:Color,lit:Color,power:float)->void:
  (who.ink as ShaderMaterial).set_shader_parameter("tint",dark.lerp(lit,on_))
  (who.lamp as OmniLight3D).light_energy=power*on_
+ (who.lamp as OmniLight3D).visible=power*on_>.004
 
 func _glow_quad(size:float,at:Vector3,code:String)->ShaderMaterial:
  var q:=QuadMesh.new()
@@ -210,6 +211,7 @@ func sample(t:float)->void:
  var shot:=t-701.78
  var power:=0. if shot<0. else exp(-shot*7.)*smoothstep(0.,.03,shot)
  flash.light_energy=9.*power
+ flash.visible=power>.003
  burst.set_shader_parameter("power",power*1.5)
  _light(nadar,smoothstep(701.76,701.80,t)*(.45+.55*exp(-maxf(0.,shot)*3.)),dark*1.4,Color(1.15,1.08,.98),.85)
  # «культурных мероприятий» … «организации представлений»
@@ -221,6 +223,7 @@ func sample(t:float)->void:
  var h:=t*1.35+1.8
  dance_light.light_color=Color(clampf(.62+.55*sin(h),0.,1.),clampf(.52+.45*sin(h+2.2),0.,1.),clampf(.66+.50*sin(h+4.1),0.,1.))
  dance_light.light_energy=2.3*show*(.9+.1*sin(t*21.))
+ dance_light.visible=show>.002
  # «обеспечения связи»
  var call:=smoothstep(703.62,703.80,t)*(1.-.35*smoothstep(705.6,706.4,t))
  _light(operator,call,dark,Color(1.12,1.04,.94),.95)
@@ -242,6 +245,7 @@ func sample(t:float)->void:
  beam.position=Vector3(-1.9,1.75,1.4)
  beam.look_at_from_position(beam.position,look)
  beam.light_energy=5.5*torch
+ beam.visible=torch>.002
  spot_ink.set_shader_parameter("power",torch*(.55+.45*found))
  _spot_node().position=look+Vector3(0,0,.12)
  # «изучения истории архитектуры»

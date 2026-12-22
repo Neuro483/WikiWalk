@@ -152,5 +152,6 @@ func sample(t:float)->void:
  var shot:=t-320.62
  var power:=0. if shot<0. else exp(-shot*9.)*smoothstep(0.,.03,shot)
  flash.light_energy=11.*power
+ flash.visible=power>.003
  burst.visible=power>.01
  burst.material_override.set_shader_parameter("power",power*1.6)

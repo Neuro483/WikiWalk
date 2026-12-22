@@ -148,10 +148,11 @@ void fragment(){
   desks.multimesh.set_instance_transform(i,Transform3D(Basis(Vector3.UP,turn),at+Vector3(0,.39,0)))
   people.multimesh.set_instance_transform(i,Transform3D(Basis(),at+Vector3(0,1.16,0)-Vector3(sin(turn),0,cos(turn))*.34))
   glows.multimesh.set_instance_transform(i,Transform3D(Basis(),at+Vector3((.52 if i%2 else -.52)*cos(turn),1.20,.12)))
- for p in [Vector3(-4.2,5.2,-8.),Vector3(4.6,5.2,-8.),Vector3(0,7.6,-12.),Vector3(-6.8,4.6,1.),Vector3(6.8,4.6,1.)]:
+ # they stay behind the board: a mesh takes only so many lights, and the desk in front keeps its own
+ for p in [Vector3(-4.6,6.2,-10.5),Vector3(4.8,6.2,-10.5),Vector3(0,8.4,-14.5)]:
   var l:=OmniLight3D.new()
   l.light_color=Color("ffb469")
-  l.omni_range=11.
+  l.omni_range=8.2
   l.light_energy=0.
   add_child(l)
   l.position=p
@@ -178,7 +179,8 @@ func sample(film:Node,t:float)->void:
   desks.multimesh.set_instance_color(i,Color(.13,.105,.17).lerp(Color(1.02,.80,.58),u*g*.86))
   glows.multimesh.set_instance_custom_data(i,Color(u*g,0,0,0))
  var share:=on_/seats.size()
- for i in washes.size():washes[i].light_energy=(1.15 if i<3 else .8)*share+.10*minf(1.,on_*.2)
+ for l in washes:
+  l.light_energy=1.35*share # never hidden: switching a lamp on would reshuffle the lights of the whole hall
  env.ambient_light_color=ambient.lerp(Color("d9b79c"),.75*share)
  env.ambient_light_energy=energy*(1.+.35*share)
  env.fog_light_color=haze.lerp(Color("7a4f58"),.80*share)

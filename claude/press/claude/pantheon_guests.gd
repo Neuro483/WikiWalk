@@ -105,6 +105,7 @@ func sample(t:float)->void:
   if i<canvases.size():canvases[i].set_shader_parameter("lit",lit)
   frames[i].emission_energy_multiplier=.10+.55*lit
   lamps[i].light_energy=1.35*lit
+  lamps[i].visible=lit>.003
   if i==6:
    paper.albedo_color=Color("1b1530").lerp(Color("e8c48e"),lit)
    ghost.set_shader_parameter("frame_",fposmod(floorf(t*9.),8.))
