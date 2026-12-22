@@ -2827,7 +2827,14 @@ func long_take(t):
     below.setup()
    below.sample(t)
   if id==16 and w.has_node("ContinuityReel"):w.get_node("ContinuityReel").reel_frame(self,t)
-  if id==21 and t>=893. and t<944.77:w.get_node("Revision915").stage(self,t)
+  if id==21 and t>=893. and t<944.77:
+   w.get_node("Revision915").stage(self,t)
+   var crowd:=w.get_node_or_null("Editors") as Node3D
+   if not crowd:
+    crowd=preload("res://press/claude/editors.gd").new()
+    w.add_child(crowd)
+    crowd.setup(w)
+   crowd.sample(self,t)
   if id==22:w.get_node("Return915").sample(self,t)
  _interlude(t)
 

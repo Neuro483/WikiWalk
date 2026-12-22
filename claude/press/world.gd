@@ -526,7 +526,9 @@ func island():
   sky_mat.sky_horizon_color=Color("563893")
   env.fog_light_color=Color("6847a2")
   for i in 150:
-   ball(randf_range(-35,35),randf_range(3,25),randf_range(-35,35),.12,.12,ice)
+   var mote:=Vector3(randf_range(-35,35),randf_range(3,25),randf_range(-35,35))
+   # Outdoors it is a spark over the city; under the archive roof it hung as a cyan blob before the lens.
+   if level!=21:ball(mote.x,mote.y,mote.z,.12,.12,ice)
   for s in [-1,1]:
    for i in 6:
     box(s*8,6,i*4-10,1,13,1,D)
