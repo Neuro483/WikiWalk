@@ -283,7 +283,9 @@ func _birth(p:Vector3)->float:
 
 func _strip_mesh(t:float)->void:
  var long:=1.86*smoothstep(291.15,293.05,t)
- strip.visible=long>.02
+ # When the whole sheet takes over, the strip tears off and falls: the box stands clean before the cut.
+ var drop:=6.2*pow(maxf(0.,t-296.02),2.)
+ strip.visible=long>.02 and drop<1.62
  if not strip.visible:return
  var tool:=SurfaceTool.new()
  tool.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -298,7 +300,8 @@ func _strip_mesh(t:float)->void:
   var tip:=long-s
   p.z+=.16*exp(-tip*7.)*(1.-smoothstep(1.6,1.84,long))+.018*sin(t*3.1+s*4.)*smoothstep(.1,.8,s)*(1.-smoothstep(1.6,1.84,long))
   p.x+=.02*sin(t*2.3+s*2.)*smoothstep(.1,.8,s)
-  p.y=maxf(p.y,.014)
+  p.y=maxf(p.y-drop*(.72+.28*s/long),.014)
+  p.z+=.55*drop*(1.-s/long)*.35
   pts.append(p)
  var wide:=.215
  for i in rows:

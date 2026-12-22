@@ -1,5 +1,5 @@
 extends SceneTree
-## Что стоит в кадре: --headless -s res://tools/claude/who.gd -- --at=370 --px=.5:.4,.2:.6 [--fov=] [--deep=4]
+## Что стоит в кадре (с --headless не видны стены из MultiMesh, им нужен настоящий рендерер): -s res://tools/claude/who.gd -- --at=370 --px=.5:.4,.2:.6 [--fov=] [--deep=4]
 ## Луч из камеры через точку кадра (0..1), ближайшие видимые сетки с путём и материалом.
 func _initialize()->void:_go.call_deferred()
 func _go()->void:
@@ -32,7 +32,10 @@ func _go()->void:
  print("EYE ",cam.origin.snapped(Vector3.ONE*.01)," fov %.1f"%film.eye.fov)
  var soup:=[]
  for m:MeshInstance3D in film.find_children("*","MeshInstance3D",true,false):
-  if m.is_visible_in_tree() and m.mesh:soup.append(m)
+  if m.is_visible_in_tree() and m.mesh and m.get_world_3d()==film.eye.get_world_3d():soup.append(m)
+ var crowd:=[]
+ for m:MultiMeshInstance3D in film.find_children("*","MultiMeshInstance3D",true,false):
+  if m.is_visible_in_tree() and m.multimesh and m.multimesh.mesh and m.get_world_3d()==film.eye.get_world_3d():crowd.append(m)
  for p in px:
   var dir:=Vector3.ZERO
   if p is Vector3:
@@ -51,13 +54,29 @@ func _go()->void:
    if h.is_empty():continue
    var w:Vector3=m.global_transform*(h.position as Vector3)
    hits.append([cam.origin.distance_to(w),w,m])
+  for mm in crowd:
+   var mesh:Mesh=mm.multimesh.mesh
+   var tri:TriangleMesh
+   for i in mm.multimesh.visible_instance_count if mm.multimesh.visible_instance_count>=0 else mm.multimesh.instance_count:
+    var x:Transform3D=mm.global_transform*mm.multimesh.get_instance_transform(i)
+    if absf(x.basis.determinant())<1e-9:continue
+    var inv:=x.affine_inverse()
+    var a:=inv*cam.origin
+    var b:=inv*(cam.origin+dir*400.)
+    if not mesh.get_aabb().grow(.02).intersects_segment(a,b):continue
+    if not tri:tri=mesh.generate_triangle_mesh()
+    var h:Dictionary=tri.intersect_segment(a,b)
+    if h.is_empty():continue
+    var w:Vector3=x*(h.position as Vector3)
+    hits.append([cam.origin.distance_to(w),w,mm])
   hits.sort_custom(func(u,v):return u[0]<v[0])
   print("PX ",p)
   for h in hits.slice(0,deep):
-   var m:MeshInstance3D=h[2]
-   var mat:=m.get_active_material(0)
+   var m:GeometryInstance3D=h[2]
+   var body:Mesh=m.mesh if m is MeshInstance3D else m.multimesh.mesh
+   var mat:Material=m.material_override if m.material_override else (m.get_active_material(0) if m is MeshInstance3D else body.surface_get_material(0))
    var skin:=""
    if mat is StandardMaterial3D and mat.albedo_texture:skin=mat.albedo_texture.resource_path.get_file()
    elif mat is ShaderMaterial and mat.shader:skin="shader "+mat.shader.resource_path.get_file()
-   print("  HIT %.2f at %s size %s %s | %s"%[h[0],str((h[1] as Vector3).snapped(Vector3.ONE*.01)),str(m.mesh.get_aabb().size.snapped(Vector3.ONE*.01)),str(film.get_path_to(m)).right(90),skin])
+   print("  HIT %.2f at %s size %s %s | %s"%[h[0],str((h[1] as Vector3).snapped(Vector3.ONE*.01)),str(body.get_aabb().size.snapped(Vector3.ONE*.01)),str(film.get_path_to(m)).right(90),skin])
  quit()

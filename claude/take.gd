@@ -2810,8 +2810,22 @@ func long_take(t):
    var look_back:Vector3=view_corridor-eye.basis.z*5.
    frame(view_corridor,Vector3(0.,6.05,-10.73).lerp(look_back,reveal),lerpf(59.,eye.fov,reveal),0.)
   if id==8 and t>=366.:preload("res://press/claude/pigeonhole.gd").on(w,self,t)
+  if id==15:
+   var public:=w.get_node_or_null("CinemaPublic") as Node3D
+   if not public and t<660.:
+    public=preload("res://press/claude/cinema_public.gd").new()
+    w.add_child(public)
+    public.setup()
+   if public:public.sample(t,eye.global_position)
   if w.has_node("Direction"):w.get_node("Direction").perform(self,t,int(r.id))
   if id==10:preload("res://press/optics_threshold.gd").sample_on(w,t,false)
+  if id==16:
+   var below:=w.get_node_or_null("Underground") as Node3D
+   if not below:
+    below=preload("res://press/claude/underground.gd").new()
+    w.add_child(below)
+    below.setup()
+   below.sample(t)
   if id==16 and w.has_node("ContinuityReel"):w.get_node("ContinuityReel").reel_frame(self,t)
   if id==21 and t>=893. and t<944.77:w.get_node("Revision915").stage(self,t)
   if id==22:w.get_node("Return915").sample(self,t)

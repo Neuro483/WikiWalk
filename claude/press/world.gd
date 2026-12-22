@@ -261,18 +261,20 @@ func link(txt):
  var x=exit.x
  var z=exit.z
  var roof_gate=level==12
- var structure="594e58" if roof_gate else ("473e45" if level==14 else B)
- var line="8c9996" if roof_gate else ("a28673" if level==14 else ice)
+ # Under Paris a doorway is stone and lamplight; the neon belonged to nobody down there.
+ var stone_gate:bool=level in [13,14,15,16]
+ var structure="594e58" if roof_gate else ("473e45" if stone_gate else B)
+ var line="8c9996" if roof_gate else ("a28673" if stone_gate else ice)
  for s in [-1,1]:
   solid(x+s*1.52,1.85,z,.18,3.7,.3,structure)
   box(x+s*1.52,1.85,z+.16,.058,3.7,.05,line)
   if roof_gate:box(x+s*1.52,.23,z+.02,.29,.45,.43,"8d7875")
  box(x,3.85,z,3.25,.19,.3,structure)
  box(x,3.57,z+.17,2.95,.05,.04,structure)
- for i in (4 if roof_gate or level==14 else 12):
-  box(x,.02,z+float(i)/5,2.8,.025,.095,"776c71" if roof_gate or level==14 else A)
- var marker_size:=.17 if roof_gate or level==14 else .32
- mobile(Vector3(x,3.54 if level==14 else 2.25,z),Vector3.ONE*marker_size,"e7baa0" if roof_gate or level==14 else ice,"spin")
+ for i in (4 if roof_gate or stone_gate else 12):
+  box(x,.02,z+float(i)/5,2.8,.025,.095,"776c71" if roof_gate or stone_gate else A)
+ var marker_size:=.17 if roof_gate or stone_gate else .32
+ mobile(Vector3(x,3.54 if stone_gate else 2.25,z),Vector3.ONE*marker_size,"e7baa0" if roof_gate or stone_gate else ice,"spin")
  if roof_gate:light(Vector3(x,2.48,z+.9),"dab58b",.45,3.2)
 var inside
 func build(z,names):
