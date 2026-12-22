@@ -13,6 +13,14 @@ static func without_cones(v:PackedVector3Array)->PackedVector3Array:
   var c=v[i+2]
   var upper=match_y(a.y,CROWN) and match_y(b.y,CROWN) and match_y(c.y,CROWN)
   var lower=match_y(a.y,TRUNK) and match_y(b.y,TRUNK) and match_y(c.y,TRUNK)
+  # Whatever still stands inside a removed trunk is a sliver without a tree around it.
+  var stick=false
+  for p in CENTERS:
+   if Vector2(a.x,a.z).distance_to(p)<.70 and Vector2(b.x,b.z).distance_to(p)<.70 and Vector2(c.x,c.z).distance_to(p)<.70:stick=true
+  if stick:
+   v[i+1]=a
+   v[i+2]=a
+   continue
   if not (upper or lower):continue
   var r=2.42 if upper else .62
   for p in CENTERS:
@@ -46,23 +54,10 @@ func install(section:Node3D):
   tree_entered.connect(func(): _plant.call_deferred(),CONNECT_ONE_SHOT)
  else:_plant()
 func _plant():
- var kit=preload("res://studio.gd").new()
- add_child(kit)
- kit.keep_original_materials=true
  for i in CENTERS.size():
   var p=CENTERS[i]
-  var tree=kit.cast("TwistedTree_3" if i in [1,3,6] else "CommonTree_1",Vector3(p.x,-2.14,p.y),[6.1,7.2,6.2,7.7,6.15,8.5,6.9,8.15][i],i*1.03)
-  for m in tree.find_children("*","MeshInstance3D",true,false):
-   for j in m.mesh.get_surface_count():
-    var src=m.get_active_material(j)
-    if not src is StandardMaterial3D or not src.albedo_texture:continue
-    var mtl=src.duplicate()
-    mtl.emission_enabled=true
-    mtl.emission_texture=src.albedo_texture
-    mtl.emission=Color("aba778" if i%2 else "96aba0")
-    mtl.emission_energy_multiplier=.24
-    mtl.texture_filter=BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
-    m.set_surface_override_material(j,mtl)
+  if i in [1,2,4]:continue # an open view over the valley of mailboxes
+  preload("res://press/claude/photo_tree.gd").plant(self,Vector3(p.x,-2.3,p.y),[8.6,10.2,9.4,10.8,9.0,11.6,9.8,11.2][i],i*3+1,Color("f4e2e6"),i%2==0)
   # Seats measured against the actual gallery collision surface (x,y,z),
  # outside the camera and walking lane. A ray from above could hit the
  # upper arcade or a different active chunk and leave a mailbox suspended.

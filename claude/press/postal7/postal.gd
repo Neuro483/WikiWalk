@@ -80,7 +80,7 @@ func seek(t:float)->void:
   prop.scale=Vector3.ONE*maxf(.001,smoothstep(.00,.09,flight)*(1.-smoothstep(.85,1.,flight)))
  elif zone==8:
   get_parent().get_node("DovecoteRefs").seek(t)
-  var peek:=smoothstep(367.40,368.28,t)*(1.-smoothstep(370.62,371.36,t))
+  var peek:=smoothstep(367.40,368.28,t)*(1.-smoothstep(369.10,369.62,t))
   duo.visible=peek>.012
   duo.position.y=1.315+.121*peek
   duo.rotation.z=-.09*(1.-peek)+.035*sin(t*4.2)

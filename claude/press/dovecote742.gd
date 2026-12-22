@@ -54,9 +54,9 @@ func seek(t:float):
  # A spring door responds when the bird loops past the landing, then
  # comes to rest. Avoid continuous looping background motion.
  var open:=smoothstep(366.7,368.05,t)
- var returned:=smoothstep(371.50,372.1,t)
+ var returned:=smoothstep(378.60,379.2,t)
  var swing:=open-returned
- panel.rotation.x=1.45*swing+.07*sin((t-371.55)*23.)*returned*(1.-smoothstep(372.07,372.38,t))
+ panel.rotation.x=1.45*swing+.07*sin((t-378.65)*23.)*returned*(1.-smoothstep(379.17,379.48,t))
  warmth.light_energy=.17+.39*swing
 
 func surface(c:String,tex:Texture2D)->StandardMaterial3D:

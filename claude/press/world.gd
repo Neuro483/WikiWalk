@@ -865,7 +865,8 @@ func props():
    pass
   6:pass
   7,8:
-   mobile(Vector3(-1.3,3.98,0),Vector3(.38,.24,.63),W,"note")
+   # In the dovecote yard the capsule had no tube to fly in and hung in the open sky.
+   mobile(Vector3(-1.3,3.98,0),Vector3(.38,.24,.63),W,"note").visible=level==7
    for s in [-1,1]:text3(Vector3(7*s,3.45,.12),"A" if s<0 else "Б",.014,B)
   9:
    # A lit mortar and pestle identify the shop without a hovering sign.

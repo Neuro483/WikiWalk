@@ -26,26 +26,37 @@ const LOUSE_WALK=preload("res://press/claude/louse_walk.gd")
 var street_scan:MeshInstance3D
 var vessel_scan:MeshInstance3D
 var louse_meal:Node3D
-const HOME_YARD=preload("res://press/claude/home_yard.gd")
-var home_yard:Node3D
-var home_yard_env:Environment
-# The narrator's own yard stands in for the pond path while the pond is not yet found.
-func _home_yard(t:float)->void:
- if t<HOME_YARD.T0 or t>=HOME_YARD.T1:return
- if not is_instance_valid(home_yard):
-  home_yard=HOME_YARD.new()
-  concert.add_child(home_yard)
-  home_yard.setup()
- if eye.environment!=home_yard.env:home_yard_env=eye.environment
- if current_set<=-2 and locs.has(-current_set-2):locs[-current_set-2].hide()
- elif current_set>=0 and cutaways.has(current_set):cutaways[current_set].hide()
- home_yard.show()
- eye.environment=home_yard.env
- home_yard.sample(self,t)
-func _leave_home_yard(t:float)->void:
- if not is_instance_valid(home_yard) or not home_yard.visible or (t>=HOME_YARD.T0 and t<HOME_YARD.T1):return
- home_yard.hide()
- if home_yard_env!=null:eye.environment=home_yard_env
+# Whole places that stand in for the set of the moment: the narrator's own yard, the bridge of the pigeons.
+const INTERLUDES=[preload("res://press/claude/home_yard.gd"),preload("res://press/claude/pigeon_bridge.gd")]
+var interludes:={}
+var interlude_now:=-1
+var interlude_env:Environment
+func _interlude(t:float)->void:
+ for i in INTERLUDES.size():
+  if t<INTERLUDES[i].T0 or t>=INTERLUDES[i].T1:continue
+  var place:Node3D=interludes.get(i)
+  if not is_instance_valid(place):
+   place=INTERLUDES[i].new()
+   interludes[i]=place
+   concert.add_child(place)
+   place.setup()
+  if interlude_now!=i:
+   if interlude_now>=0:interludes[interlude_now].hide()
+   if eye.environment!=place.env:interlude_env=eye.environment
+   interlude_now=i
+  if current_set<=-2 and locs.has(-current_set-2):locs[-current_set-2].hide()
+  elif current_set>=0 and cutaways.has(current_set):cutaways[current_set].hide()
+  place.show()
+  eye.environment=place.env
+  place.sample(self,t)
+  return
+func _leave_interlude(t:float)->void:
+ if interlude_now<0:return
+ var place:GDScript=INTERLUDES[interlude_now]
+ if t>=float(place.T0) and t<float(place.T1):return
+ interludes[interlude_now].hide()
+ interlude_now=-1
+ if interlude_env!=null:eye.environment=interlude_env
  if current_set<=-2 and locs.has(-current_set-2):locs[-current_set-2].show()
  elif current_set>=0 and cutaways.has(current_set):cutaways[current_set].show()
 var scanning=false
@@ -2552,7 +2563,7 @@ func _replay_pond_phase(loc:Node3D,t:float,span_start:float)->void:
  if serving:cook.sample(t)
 
 func long_take(t):
- _leave_home_yard(t)
+ _leave_interlude(t)
  field.hide()
  chunk.hide()
  concert.show()
@@ -2580,6 +2591,23 @@ func long_take(t):
     lane_proof=preload("res://press/edits1320/exterior.gd").new()
     lane_proof.mount(locs[n])
    lane_proof.sample(t)
+  if n==1:
+   var field:=locs[n].get_node_or_null("MailField") as Node3D
+   if not field and t>=314.:
+    field=preload("res://press/claude/mail_field.gd").new()
+    locs[n].add_child(field)
+    field.setup()
+   if field:
+    field.visible=t>=314.
+    if field.visible:field.sample(t)
+   var parade:=locs[n].get_node_or_null("PostParade") as Node3D
+   if not parade and t>=338.:
+    parade=preload("res://press/claude/post_parade.gd").new()
+    locs[n].add_child(parade)
+    parade.setup()
+   if parade:
+    parade.visible=t>=338.
+    if parade.visible:parade.sample(t,eye.global_position)
   if n==5:
    _replay_pond_phase(locs[n],t,shot[0])
    var swans:=locs[n].get_node_or_null("TyreSwans") as Node3D
@@ -2674,6 +2702,8 @@ func long_take(t):
    # The first glance through the cut follows another box in the same row.
    var focus=1.-smoothstep(339.45,341.36,t)
    frame(pos,aim.lerp(Vector3(21.,1.09,-2.),focus*.83),lerpf(69.+4.*sin(PI*u),61.,focus),.016*sin(u*TAU)*(1.-focus))
+  if shot[3]=="tower" and shot[0]==712.88:preload("res://press/claude/pantheon_guests.gd").on_stairs(locs[n],t)
+  elif n==4 and locs[n].has_node("PantheonGuests"):locs[n].get_node("PantheonGuests").hide()
   var simpler:=locs[n].get_node_or_null("SimplerWays") as Node3D
   if simpler and shot[3]!="roof":simpler.hide()
   if shot[3]=="roof":
@@ -2779,12 +2809,13 @@ func long_take(t):
    var view_corridor:Vector3=eye.position
    var look_back:Vector3=view_corridor-eye.basis.z*5.
    frame(view_corridor,Vector3(0.,6.05,-10.73).lerp(look_back,reveal),lerpf(59.,eye.fov,reveal),0.)
+  if id==8 and t>=366.:preload("res://press/claude/pigeonhole.gd").on(w,self,t)
   if w.has_node("Direction"):w.get_node("Direction").perform(self,t,int(r.id))
   if id==10:preload("res://press/optics_threshold.gd").sample_on(w,t,false)
   if id==16 and w.has_node("ContinuityReel"):w.get_node("ContinuityReel").reel_frame(self,t)
   if id==21 and t>=893. and t<944.77:w.get_node("Revision915").stage(self,t)
   if id==22:w.get_node("Return915").sample(self,t)
- _home_yard(t)
+ _interlude(t)
 
 func decorate(w,id):
  if id in [11,12]:preload("res://press/paris_more/rue_glass.gd").new().setup(w,id==11)
